@@ -1,0 +1,14 @@
+# raw market data and series derived from it (provider terms of use: not redistributed)
+2_Dataset/crypto_cache*.json
+2_Dataset/market_data_with_tvl.csv
+6_Robustness_W1/market_data_with_tvl.csv
+3_Code/crypto_cache.json
+**/processed_log_returns.csv
+**/analysis_output.*
+4_Results/market_data_with_tvl.csv
+4_Results/coin_universe.csv
+# secrets and local files
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

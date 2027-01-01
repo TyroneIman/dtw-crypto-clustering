@@ -1,0 +1,14 @@
+[A] MAIN — kemiripan partisi DTW vs Euclidean per pita (average & complete, K = 2..6 = 10 sel)
+  pita 2%   radius   7 hari | Spearman(D_DTW, D_Euc) 0.9473 | ARI partisi DTW-Euclidean rata-rata 0.616 | partisi identik 1/10
+  pita 5%   radius  18 hari | Spearman(D_DTW, D_Euc) 0.9383 | ARI partisi DTW-Euclidean rata-rata 0.589 | partisi identik 1/10
+  pita 10%  radius  36 hari | Spearman(D_DTW, D_Euc) 0.9373 | ARI partisi DTW-Euclidean rata-rata 0.454 | partisi identik 0/10
+  pita 15%  radius  54 hari | Spearman(D_DTW, D_Euc) 0.9358 | ARI partisi DTW-Euclidean rata-rata 0.506 | partisi identik 0/10
+  pita 20%  radius  72 hari | Spearman(D_DTW, D_Euc) 0.9340 | ARI partisi DTW-Euclidean rata-rata 0.498 | partisi identik 0/10
+  pita 30%  radius 109 hari | Spearman(D_DTW, D_Euc) 0.9335 | ARI partisi DTW-Euclidean rata-rata 0.503 | partisi identik 0/10
+  pita none radius   - hari | Spearman(D_DTW, D_Euc) 0.9332 | ARI partisi DTW-Euclidean rata-rata 0.419 | partisi identik 0/10
+
+[B] DTW-NN — sensitivitas jumlah analog k (backtest kausal yang sama, 50 titik uji per koin)
+  main       k=3 DTW 58.0% (Euc 56.6%, 50 titik uji) | k=4 DTW 58.7% (Euc 57.8%, 50 titik uji) | k=5 DTW 59.8% (Euc 59.1%, 50 titik uji) | k=6 DTW 58.9% (Euc 58.7%, 50 titik uji) | k=7 DTW 59.1% (Euc 59.6%, 50 titik uji) | k=8 DTW 59.0% (Euc 59.2%, 50 titik uji) | k=9 DTW 58.3% (Euc 58.3%, 50 titik uji) | k=10 DTW 49.1% (Euc 49.1%, 20 titik uji)
+  main       NIR 59.9% | rentang DTW-NN atas k = 3..9 (50 titik uji penuh): 58.0-59.8% | k = 5: 59.8% | jumlah jendela kandidat per titik uji: 9-10
+  robustness k=3 DTW 40.7% (Euc 41.9%, 50 titik uji) | k=4 DTW 41.9% (Euc 40.9%, 50 titik uji) | k=5 DTW 43.3% (Euc 41.8%, 50 titik uji) | k=6 DTW 41.8% (Euc 42.3%, 50 titik uji) | k=7 DTW 44.2% (Euc 44.2%, 50 titik uji) | k=8 DTW 43.0% (Euc 43.9%, 50 titik uji) | k=9 DTW 45.4% (Euc 45.3%, 50 titik uji) | k=10 DTW 31.7% (Euc 31.7%, 20 titik uji)
+  robustness NIR 64.0% | rentang DTW-NN atas k = 3..9 (50 titik uji penuh): 40.7-45.4% | k = 5: 43.3% | jumlah jendela kandidat per titik uji: 9-10

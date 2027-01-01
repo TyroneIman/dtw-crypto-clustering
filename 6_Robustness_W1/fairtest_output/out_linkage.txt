@@ -1,0 +1,346 @@
+====================================================================================================
+EXPERIMENT 1 — DOES AVERAGE LINKAGE HANDICAP DTW?
+====================================================================================================
+
+X shape (coins x T)      : (49, 364)
+n coins                  : 49
+NaNs in X                : 0
+categories (unique)      : ['DeFi', 'Exchange/GameFi', 'Infrastructure/L1-L2', 'Large-Cap', 'Meme', 'Privacy/Pay/Storage', 'Stablecoin']
+n categories             : 7
+category sizes           : DeFi=10, Exchange/GameFi=6, Infrastructure/L1-L2=7, Large-Cap=10, Meme=6, Privacy/Pay/Storage=5, Stablecoin=5
+
+Sakoe-Chiba radius       : 36  (10% of T=364)
+Computing DTW distance matrix ...
+Distance matrices done.
+
+====================================================================================================
+FULL GRID — 3 metrics x 4 linkages x K=2..6  (60 cells)
+  sil_own    = silhouette on the metric's OWN distance matrix (NOT comparable across metrics)
+  sil_common = silhouette of the SAME partition on shared feature space X (COMPARABLE, higher better)
+  dbi_common = Davies-Bouldin on shared X (COMPARABLE, LOWER better)
+  ari_cat    = ARI vs 7 economic categories (COMPARABLE + external, higher better)
+====================================================================================================
+
+metric     linkage    K sizes                    sil_own   sil_com   dbi_com   ari_cat  degen note
+--------------------------------------------------------------------------------------------------
+DTW        average    2 48/1                      0.3041    0.2904    0.5649    0.0052  YES   
+DTW        average    3 46/2/1                    0.2807    0.2920    1.1673    0.0157  YES   
+DTW        average    4 45/2/1/1                  0.2505    0.2271    1.0202    0.0212  YES   
+DTW        average    5 45/1/1/1/1                0.2334    0.2253    0.5650    0.0215  YES   
+DTW        average    6 44/1/1/1/1/1              0.2121    0.2345    0.5374    0.0318  YES   
+
+DTW        complete   2 45/4                      0.2669    0.3032    1.8276    0.0309  no    
+DTW        complete   3 45/2/2                    0.2208    0.2873    1.3582    0.0277  no    
+DTW        complete   4 44/2/2/1                  0.2182    0.2385    1.1567    0.0335  YES   
+DTW        complete   5 44/2/1/1/1                0.2173    0.2390    0.8337    0.0315  YES   
+DTW        complete   6 43/2/1/1/1/1              0.2079    0.2484    0.7578    0.0446  YES   
+
+DTW        ward       2 28/21                     0.1077    0.1273    2.8360    0.0595  no    
+DTW        ward       3 28/17/4                   0.0958    0.1098    2.7964    0.0698  no    
+DTW        ward       4 28/17/3/1                 0.0980    0.1096    2.2079    0.0642  YES   
+DTW        ward       5 28/16/3/1/1               0.0947    0.1082    1.8993    0.0702  YES   
+DTW        ward       6 28/15/3/1/1/1             0.0919    0.1018    1.6924    0.0757  YES   
+
+DTW        single     2 48/1                      0.3041    0.2904    0.5649    0.0052  YES   
+DTW        single     3 47/1/1                    0.2968    0.2968    0.5368    0.0127  YES   
+DTW        single     4 46/1/1/1                  0.2169    0.3045    0.5175    0.0226  YES   
+DTW        single     5 45/1/1/1/1                0.2121    0.2660    0.5278    0.0261  YES   
+DTW        single     6 44/1/1/1/1/1              0.2121    0.2345    0.5374    0.0318  YES   
+
+Euclidean  average    2 48/1                      0.3282    0.3282    0.5236    0.0052  YES   
+Euclidean  average    3 45/3/1                    0.3340    0.3340    1.1532    0.0409  YES   
+Euclidean  average    4 45/2/1/1                  0.3286    0.3286    0.8517    0.0371  YES   
+Euclidean  average    5 43/2/2/1/1                0.3089    0.3089    0.9462    0.0565  YES   
+Euclidean  average    6 43/2/1/1/1/1              0.3067    0.3067    0.7422    0.0544  YES   
+
+Euclidean  complete   2 45/4                      0.3360    0.3360    1.6273    0.0467  no    
+Euclidean  complete   3 45/3/1                    0.3340    0.3340    1.1532    0.0409  YES   
+Euclidean  complete   4 43/3/2/1                  0.3091    0.3091    1.1992    0.0606  YES   
+Euclidean  complete   5 43/2/2/1/1                0.3089    0.3089    0.9462    0.0565  YES   
+Euclidean  complete   6 41/2/2/2/1/1              0.2551    0.2551    1.0503    0.0747  YES   
+
+Euclidean  ward       2 39/10                     0.2939    0.2939    2.1218    0.0831  no    
+Euclidean  ward       3 39/6/4                    0.2671    0.2671    2.1950    0.0831  no    
+Euclidean  ward       4 39/6/3/1                  0.2699    0.2699    1.7211    0.0761  YES   
+Euclidean  ward       5 39/4/3/2/1                0.2513    0.2513    1.6098    0.0770  YES   
+Euclidean  ward       6 39/4/2/2/1/1              0.2512    0.2512    1.4047    0.0722  YES   
+
+Euclidean  single     2 48/1                      0.3282    0.3282    0.5236    0.0052  YES   
+Euclidean  single     3 47/1/1                    0.3209    0.3209    0.5166    0.0127  YES   
+Euclidean  single     4 46/1/1/1                  0.3228    0.3228    0.4997    0.0226  YES   
+Euclidean  single     5 45/1/1/1/1                0.3129    0.3129    0.4964    0.0351  YES   
+Euclidean  single     6 44/1/1/1/1/1              0.3116    0.3116    0.4859    0.0507  YES   
+
+Pearson    average    2 48/1                      0.5128    0.3282    0.5236    0.0052  YES   
+Pearson    average    3 45/3/1                    0.5244    0.3340    1.1532    0.0409  YES   
+Pearson    average    4 45/2/1/1                  0.5161    0.3286    0.8517    0.0371  YES   
+Pearson    average    5 43/2/2/1/1                0.4927    0.3089    0.9462    0.0565  YES   
+Pearson    average    6 43/2/1/1/1/1              0.4883    0.3067    0.7422    0.0544  YES   
+
+Pearson    complete   2 45/4                      0.5256    0.3360    1.6273    0.0467  no    
+Pearson    complete   3 45/3/1                    0.5244    0.3340    1.1532    0.0409  YES   
+Pearson    complete   4 43/3/2/1                  0.4930    0.3091    1.1992    0.0606  YES   
+Pearson    complete   5 43/2/2/1/1                0.4927    0.3089    0.9462    0.0565  YES   
+Pearson    complete   6 41/2/2/2/1/1              0.4183    0.2551    1.0503    0.0747  YES   
+
+Pearson    ward       2 40/9                      0.4778    0.3040    2.0446    0.0936  no    
+Pearson    ward       3 40/5/4                    0.4453    0.2774    2.0721    0.0921  no    
+Pearson    ward       4 40/5/3/1                  0.4508    0.2801    1.6082    0.0853  YES   
+Pearson    ward       5 40/3/3/2/1                0.4239    0.2598    1.4485    0.0853  YES   
+Pearson    ward       6 40/3/2/2/1/1              0.4238    0.2597    1.2618    0.0808  YES   
+
+Pearson    single     2 48/1                      0.5128    0.3282    0.5236    0.0052  YES   
+Pearson    single     3 47/1/1                    0.5021    0.3209    0.5166    0.0127  YES   
+Pearson    single     4 46/1/1/1                  0.5045    0.3228    0.4997    0.0226  YES   
+Pearson    single     5 45/1/1/1/1                0.4938    0.3129    0.4964    0.0351  YES   
+Pearson    single     6 44/1/1/1/1/1              0.4923    0.3116    0.4859    0.0507  YES   
+
+====================================================================================================
+(a) DOES DTW's CHAINING DISAPPEAR WITH COMPLETE / WARD?
+====================================================================================================
+
+Chaining signature = largest cluster absorbs nearly everything; the rest are singletons.
+Reported: largest-cluster share of 49 coins, and how many singleton clusters exist.
+
+metric     linkage    K sizes                    max_share n_singleton  chaining?
+---------------------------------------------------------------------------------
+DTW        average    2 48/1                        0.9796           1        YES
+DTW        average    3 46/2/1                      0.9388           1        YES
+DTW        average    4 45/2/1/1                    0.9184           2        YES
+DTW        average    5 45/1/1/1/1                  0.9184           4        YES
+DTW        average    6 44/1/1/1/1/1                0.8980           5         no
+
+DTW        complete   2 45/4                        0.9184           0         no
+DTW        complete   3 45/2/2                      0.9184           0         no
+DTW        complete   4 44/2/2/1                    0.8980           1         no
+DTW        complete   5 44/2/1/1/1                  0.8980           3         no
+DTW        complete   6 43/2/1/1/1/1                0.8776           4         no
+
+DTW        ward       2 28/21                       0.5714           0         no
+DTW        ward       3 28/17/4                     0.5714           0         no
+DTW        ward       4 28/17/3/1                   0.5714           1         no
+DTW        ward       5 28/16/3/1/1                 0.5714           2         no
+DTW        ward       6 28/15/3/1/1/1               0.5714           3         no
+
+DTW        single     2 48/1                        0.9796           1        YES
+DTW        single     3 47/1/1                      0.9592           2        YES
+DTW        single     4 46/1/1/1                    0.9388           3        YES
+DTW        single     5 45/1/1/1/1                  0.9184           4        YES
+DTW        single     6 44/1/1/1/1/1                0.8980           5         no
+
+Euclidean  average    2 48/1                        0.9796           1        YES
+Euclidean  average    3 45/3/1                      0.9184           1        YES
+Euclidean  average    4 45/2/1/1                    0.9184           2        YES
+Euclidean  average    5 43/2/2/1/1                  0.8776           2         no
+Euclidean  average    6 43/2/1/1/1/1                0.8776           4         no
+
+Euclidean  complete   2 45/4                        0.9184           0         no
+Euclidean  complete   3 45/3/1                      0.9184           1        YES
+Euclidean  complete   4 43/3/2/1                    0.8776           1         no
+Euclidean  complete   5 43/2/2/1/1                  0.8776           2         no
+Euclidean  complete   6 41/2/2/2/1/1                0.8367           2         no
+
+Euclidean  ward       2 39/10                       0.7959           0         no
+Euclidean  ward       3 39/6/4                      0.7959           0         no
+Euclidean  ward       4 39/6/3/1                    0.7959           1         no
+Euclidean  ward       5 39/4/3/2/1                  0.7959           1         no
+Euclidean  ward       6 39/4/2/2/1/1                0.7959           2         no
+
+Euclidean  single     2 48/1                        0.9796           1        YES
+Euclidean  single     3 47/1/1                      0.9592           2        YES
+Euclidean  single     4 46/1/1/1                    0.9388           3        YES
+Euclidean  single     5 45/1/1/1/1                  0.9184           4        YES
+Euclidean  single     6 44/1/1/1/1/1                0.8980           5         no
+
+Pearson    average    2 48/1                        0.9796           1        YES
+Pearson    average    3 45/3/1                      0.9184           1        YES
+Pearson    average    4 45/2/1/1                    0.9184           2        YES
+Pearson    average    5 43/2/2/1/1                  0.8776           2         no
+Pearson    average    6 43/2/1/1/1/1                0.8776           4         no
+
+Pearson    complete   2 45/4                        0.9184           0         no
+Pearson    complete   3 45/3/1                      0.9184           1        YES
+Pearson    complete   4 43/3/2/1                    0.8776           1         no
+Pearson    complete   5 43/2/2/1/1                  0.8776           2         no
+Pearson    complete   6 41/2/2/2/1/1                0.8367           2         no
+
+Pearson    ward       2 40/9                        0.8163           0         no
+Pearson    ward       3 40/5/4                      0.8163           0         no
+Pearson    ward       4 40/5/3/1                    0.8163           1         no
+Pearson    ward       5 40/3/3/2/1                  0.8163           1         no
+Pearson    ward       6 40/3/2/2/1/1                0.8163           2         no
+
+Pearson    single     2 48/1                        0.9796           1        YES
+Pearson    single     3 47/1/1                      0.9592           2        YES
+Pearson    single     4 46/1/1/1                    0.9388           3        YES
+Pearson    single     5 45/1/1/1/1                  0.9184           4        YES
+Pearson    single     6 44/1/1/1/1/1                0.8980           5         no
+
+Chaining-cell count per metric x linkage (out of 5 K-values):
+metric        average   complete       ward     single
+DTW                 4          0          0          4
+Euclidean           3          1          0          4
+Pearson             3          1          0          4
+
+WHICH COIN IS ISOLATED IN THE DEGENERATE 48/1 PARTITION (average & single, K=2)?
+----------------------------------------------------------------------------------------------------
+  average   DTW        sizes=48/1       isolated=['frax']
+  average   Euclidean  sizes=48/1       isolated=['usd-coin']
+  average   Pearson    sizes=48/1       isolated=['usd-coin']
+  single    DTW        sizes=48/1       isolated=['frax']
+  single    Euclidean  sizes=48/1       isolated=['usd-coin']
+  single    Pearson    sizes=48/1       isolated=['usd-coin']
+
+  NOTE: the 48/1 SHAPE is produced by ALL THREE metrics, not just DTW. The identity of the
+  isolated coin differs (DTW picks frax, the baselines pick usd-coin) but both are
+  stablecoins. The degeneracy is therefore a property of the DATA + linkage, not of DTW.
+
+====================================================================================================
+(b) AT EACH METRIC'S *BEST* LINKAGE, DOES DTW BEAT THE BASELINES?
+====================================================================================================
+
+Selection rule (fixed in advance, applied identically to all 3 metrics):
+  for each (metric, linkage), take the best sil_common over K=2..6; the linkage with the
+  highest such value is that metric's best linkage. Then compare metrics at their own best.
+  Non-degenerate cells only for the 'clean' variant, all cells for the 'raw' variant.
+
+----------------------------------------------------------------------------------------------------
+VARIANT: RAW (degenerate partitions allowed)
+----------------------------------------------------------------------------------------------------
+  DTW        best linkage = single    (best over K by sil_common)  K=4  sizes=46/1/1/1
+  Euclidean  best linkage = complete  (best over K by sil_common)  K=2  sizes=45/4
+  Pearson    best linkage = complete  (best over K by sil_common)  K=2  sizes=45/4
+
+metric     linkage    K sizes                    sil_com   dbi_com   ari_cat
+----------------------------------------------------------------------------
+DTW        single     4 46/1/1/1                  0.3045    0.5175    0.0226
+Euclidean  complete   2 45/4                      0.3360    1.6273    0.0467
+Pearson    complete   2 45/4                      0.3360    1.6273    0.0467
+
+  sil_common  DTW=0.3045  vs  Euclidean=0.3360, Pearson=0.3360   -> DTW LOSES
+  dbi_common  DTW=0.5175  vs  Euclidean=1.6273, Pearson=1.6273   -> DTW WINS
+  ari_cat     DTW=0.0226  vs  Euclidean=0.0467, Pearson=0.0467   -> DTW LOSES
+
+----------------------------------------------------------------------------------------------------
+VARIANT: CLEAN (singleton clusters excluded)
+----------------------------------------------------------------------------------------------------
+  DTW        best linkage = complete  (best over K by sil_common)  K=2  sizes=45/4
+  Euclidean  best linkage = complete  (best over K by sil_common)  K=2  sizes=45/4
+  Pearson    best linkage = complete  (best over K by sil_common)  K=2  sizes=45/4
+
+metric     linkage    K sizes                    sil_com   dbi_com   ari_cat
+----------------------------------------------------------------------------
+DTW        complete   2 45/4                      0.3032    1.8276    0.0309
+Euclidean  complete   2 45/4                      0.3360    1.6273    0.0467
+Pearson    complete   2 45/4                      0.3360    1.6273    0.0467
+
+  sil_common  DTW=0.3032  vs  Euclidean=0.3360, Pearson=0.3360   -> DTW LOSES
+  dbi_common  DTW=1.8276  vs  Euclidean=1.6273, Pearson=1.6273   -> DTW LOSES
+  ari_cat     DTW=0.0309  vs  Euclidean=0.0467, Pearson=0.0467   -> DTW LOSES
+
+====================================================================================================
+(b-extra) MATCHED-CELL HEAD-TO-HEAD: DTW vs baselines at the SAME (linkage, K)
+====================================================================================================
+
+For every (linkage, K) where all 3 metrics produced a valid partition, count how often
+DTW is strictly better than BOTH baselines on each comparable index.
+
+linkage    K  DTW>both sil  DTW<both dbi  DTW>both ari
+------------------------------------------------------
+average    2            no            no            no
+average    3            no            no            no
+average    4            no            no            no
+average    5            no           YES            no
+average    6            no           YES            no
+complete   2            no            no            no
+complete   3            no            no            no
+complete   4            no           YES            no
+complete   5            no           YES            no
+complete   6            no           YES            no
+ward       2            no            no            no
+ward       3            no            no            no
+ward       4            no            no            no
+ward       5            no            no            no
+ward       6            no            no            no
+single     2            no            no            no
+single     3            no            no            no
+single     4            no            no            no
+single     5            no            no            no
+single     6            no            no            no
+
+DTW strictly beats BOTH baselines in matched cells (out of 20 comparable cells):
+  sil_common  0/20  (0.0%)
+  dbi_common  5/20  (25.0%)
+  ari_cat     0/20  (0.0%)
+
+====================================================================================================
+(c) DO EUCLIDEAN AND PEARSON GIVE IDENTICAL PARTITIONS AT EVERY LINKAGE?
+====================================================================================================
+
+Structural relation between the two distance matrices (off-diagonal, n=1176 pairs):
+  Pearson r(D_euc, D_pear)  = 0.9923
+  Spearman rho              = 1.0000
+  max|sqrt(2T*D_pear) - D_euc| = 0.000000   (0 => D_euc is a monotone transform of D_pear)
+  row sum-of-squares of X: min=364.0000 max=364.0000 (== T=364 => rows exactly z-scored)
+  max|D_euc^2 - 2T(1-corr)| = 1.364e-12  (ALGEBRAIC IDENTITY)
+  If this deviation is ~0, the two matrices are monotonically equivalent, so ANY linkage that
+  depends only on the ORDER of distances (single, complete) must give identical partitions.
+  average/ward use distance MAGNITUDES, so they may differ.
+
+linkage    K  ARI(Euc,Pear)  identical? euc sizes            pear sizes          
+---------------------------------------------------------------------------------
+average    2         1.0000         YES 48/1                 48/1                
+average    3         1.0000         YES 45/3/1               45/3/1              
+average    4         1.0000         YES 45/2/1/1             45/2/1/1            
+average    5         1.0000         YES 43/2/2/1/1           43/2/2/1/1          
+average    6         1.0000         YES 43/2/1/1/1/1         43/2/1/1/1/1        
+
+complete   2         1.0000         YES 45/4                 45/4                
+complete   3         1.0000         YES 45/3/1               45/3/1              
+complete   4         1.0000         YES 43/3/2/1             43/3/2/1            
+complete   5         1.0000         YES 43/2/2/1/1           43/2/2/1/1          
+complete   6         1.0000         YES 41/2/2/2/1/1         41/2/2/2/1/1        
+
+ward       2         0.9061          NO 39/10                40/9                
+ward       3         0.9164          NO 39/6/4               40/5/4              
+ward       4         0.9167          NO 39/6/3/1             40/5/3/1            
+ward       5         0.9212          NO 39/4/3/2/1           40/3/3/2/1          
+ward       6         0.9214          NO 39/4/2/2/1/1         40/3/2/2/1/1        
+
+single     2         1.0000         YES 48/1                 48/1                
+single     3         1.0000         YES 47/1/1               47/1/1              
+single     4         1.0000         YES 46/1/1/1             46/1/1/1            
+single     5         1.0000         YES 45/1/1/1/1           45/1/1/1/1          
+single     6         1.0000         YES 44/1/1/1/1/1         44/1/1/1/1/1        
+
+ARI(Euclidean, Pearson) == 1.0000 in EVERY linkage x K cell? -> NO
+
+====================================================================================================
+CAVEATS (must be carried into the thesis)
+====================================================================================================
+
+1. WARD ON PRECOMPUTED NON-EUCLIDEAN DISTANCE — THEORETICALLY IMPROPER.
+   scipy's ward/centroid/median assume the condensed vector holds EUCLIDEAN distances
+   between points in a real inner-product space. D_dtw is not a Euclidean embedding
+   (DTW violates the triangle inequality), and D_pear = 1-corr is not Euclidean either
+   (sqrt(1-corr) is). scipy computes these WITHOUT complaint and the numbers LOOK fine,
+   but the Lance-Williams update is then not minimising any real variance criterion.
+   -> DTW+ward and Pearson+ward rows are reported for completeness and MUST be flagged
+      as heuristic, not as a valid Ward clustering. Euclidean+ward is the only proper one.
+
+2. sil_own IS NOT COMPARABLE ACROSS METRICS. Each metric's silhouette is computed on its
+   own distance scale. A higher DTW sil_own than Euclidean sil_own proves nothing. This is
+   exactly the comparison the original paper made. Only sil_common / dbi_common / ari_cat
+   are legitimate cross-metric comparisons because they judge the PARTITION on shared X.
+
+3. sil_common and dbi_common are Euclidean-geometry criteria on X. They therefore mildly
+   FAVOUR the Euclidean baseline by construction (it optimises the same geometry).
+   ari_cat is the neutral referee: it is external and metric-agnostic.
+
+4. DTW alignment on z-scored daily log returns warps the TIME axis. Cross-sectional
+   co-movement (what crypto 'correlation' means) is destroyed by that warping: two coins
+   that crashed on DIFFERENT days can be matched. This is a modelling caveat, not a bug.
+
+5. n=49 coins, 7 categories, single window. No bootstrap / no significance test here.
+   Differences of a few thousandths in sil_common should not be read as real.
+

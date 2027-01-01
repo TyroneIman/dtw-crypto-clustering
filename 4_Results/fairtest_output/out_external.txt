@@ -1,0 +1,234 @@
+==============================================================================
+EKSPERIMEN 2 -- VALIDITAS EKSTERNAL: ARI & NMI vs 7 KATEGORI EKONOMI
+==============================================================================
+
+DATA
+------------------------------------------------------------------------------
+X shape (coins x T)      : (50, 364)
+Jumlah koin              : 50
+Panjang deret (T)        : 364
+NaN di X                 : 0
+Rentang tanggal          : 2025-07-19 .. 2026-07-17
+Jumlah kategori unik     : 7
+
+Distribusi kategori (ground truth eksternal):
+  DeFi                         n = 10
+  Large-Cap                    n = 10
+  Infrastructure/L1-L2         n = 8
+  Exchange/GameFi              n = 6
+  Meme                         n = 6
+  Privacy/Pay/Storage          n = 5
+  Stablecoin                   n = 5
+
+MATRIKS JARAK
+------------------------------------------------------------------------------
+DTW      : Sakoe-Chiba, radius = 36 (=10% dari T=364)
+Euclidean: pdist 'euclidean'
+Pearson  : 1 - corrcoef
+
+DTW        min=7.4161  max=22.4721  mean=13.4237  (diag max abs = 0.0000e+00)
+Euclidean  min=8.0300  max=28.6786  mean=18.0944  (diag max abs = 0.0000e+00)
+Pearson    min=0.0886  max=1.1298  mean=0.4857  (diag max abs = 0.0000e+00)
+
+SANITY CHECK: apakah Euclidean dan Pearson sebenarnya metrik yang sama?
+------------------------------------------------------------------------------
+row mean  min/max : -0.000000 / 0.000000
+row std   min/max : 1.000000 / 1.000000
+max |d_euc - sqrt(2T(1-r))| : 2.8422e-14
+Spearman rank corr d_euc vs (1-r) : 1.000000
+>> TERBUKTI: baris X ter-z-score sempurna, jadi d_euc = sqrt(2T(1-r)) PERSIS.
+>> Euclidean dan Pearson = SATU metrik yang sama (beda transformasi monoton).
+>> Konsekuensi: complete linkage (rank-invariant) WAJIB identik untuk keduanya.
+>> Jadi DTW sebenarnya diadu melawan SATU baseline, bukan dua.
+
+==============================================================================
+TABEL 1: ari_cat  (Adjusted Rand Index vs 7 kategori ekonomi)
+==============================================================================
+metric     linkage        K=2      K=3      K=4      K=5      K=6      K=7      K=8
+------------------------------------------------------------------------------
+DTW        average     0.0053   0.0087   0.0216   0.0219   0.0321   0.0389   0.0609
+DTW        complete    0.0308   0.0275   0.0333   0.0318   0.0337   0.0597   0.0622
+DTW        ward        0.0863   0.1001   0.1043   0.0988   0.0935   0.0878   0.0850 *
+
+Euclidean  average     0.0053   0.0405   0.0368   0.0560   0.0541   0.0544   0.0611
+Euclidean  complete    0.0460   0.0405   0.0600   0.0560   0.0742   0.0814   0.0792
+Euclidean  ward        0.0831   0.0831   0.0765   0.0773   0.1311   0.1343   0.1272
+
+Pearson    average     0.0053   0.0405   0.0368   0.0560   0.0541   0.0544   0.0611
+Pearson    complete    0.0460   0.0405   0.0600   0.0560   0.0742   0.0814   0.0792
+Pearson    ward        0.0863   0.0830   0.0768   0.0784   0.0791   0.0746   0.0723 *
+
+* = ward pada matriks precomputed non-Euclidean -> improper secara teori (lihat CAVEAT)
+
+==============================================================================
+TABEL 2: nmi_cat  (Normalized Mutual Information vs 7 kategori ekonomi)
+==============================================================================
+metric     linkage        K=2      K=3      K=4      K=5      K=6      K=7      K=8
+------------------------------------------------------------------------------
+DTW        average     0.0479   0.0871   0.1436   0.1660   0.2079   0.2501   0.3174
+DTW        complete    0.1441   0.1473   0.1810   0.1869   0.2218   0.2979   0.3247
+DTW        ward        0.2230   0.2775   0.2978   0.2979   0.3118   0.3420   0.3443 *
+
+Euclidean  average     0.0479   0.2051   0.2017   0.2788   0.2757   0.2949   0.3192
+Euclidean  complete    0.2093   0.2051   0.2833   0.2788   0.3349   0.3562   0.3526
+Euclidean  ward        0.2424   0.2961   0.2910   0.3192   0.3643   0.3922   0.3876
+
+Pearson    average     0.0479   0.2051   0.2017   0.2788   0.2757   0.2949   0.3192
+Pearson    complete    0.2093   0.2051   0.2833   0.2788   0.3349   0.3562   0.3526
+Pearson    ward        0.2714   0.3086   0.3031   0.3399   0.3534   0.3486   0.3451 *
+
+* = ward pada matriks precomputed non-Euclidean -> improper secara teori (lihat CAVEAT)
+
+==============================================================================
+PERTANYAAN UTAMA: pada K=7 (jumlah kategori sebenarnya),
+metrik mana yang paling baik memulihkan kategori ekonomi?
+==============================================================================
+metric     linkage     ari_cat   nmi_cat  #clus  ukuran cluster               flag
+------------------------------------------------------------------------------
+Euclidean  ward         0.1343    0.3922      7  24,16,3,2,2,2,1              DEGENERATE
+DTW        ward         0.0878    0.3420      7  27,9,5,4,3,1,1               IMPROPER-ward DEGENERATE
+Euclidean  complete     0.0814    0.3562      7  41,2,2,2,1,1,1               DEGENERATE
+Pearson    complete     0.0814    0.3562      7  41,2,2,2,1,1,1               DEGENERATE
+Pearson    ward         0.0746    0.3486      7  40,2,2,2,2,1,1               IMPROPER-ward DEGENERATE
+DTW        complete     0.0597    0.2979      7  30,10,5,2,1,1,1              DEGENERATE
+Euclidean  average      0.0544    0.2949      7  44,1,1,1,1,1,1               DEGENERATE
+Pearson    average      0.0544    0.2949      7  44,1,1,1,1,1,1               DEGENERATE
+DTW        average      0.0389    0.2501      7  43,2,1,1,1,1,1               DEGENERATE
+
+Terbaik per metrik pada K=7 (ari_cat):
+------------------------------------------------------------------------------
+  DTW        ari_cat = 0.0878  (linkage=ward)   nmi_cat = 0.3420
+  Euclidean  ari_cat = 0.1343  (linkage=ward)   nmi_cat = 0.3922
+  Pearson    ari_cat = 0.0814  (linkage=complete)   nmi_cat = 0.3562
+
+PEMENANG K=7 (ari_cat tertinggi): Euclidean / ward -> ari_cat = 0.1343, nmi_cat = 0.3922
+PEMENANG K=7 (nmi_cat tertinggi): Euclidean / ward -> nmi_cat = 0.3922, ari_cat = 0.1343
+
+K=7 dibatasi ke kombinasi yang SAH secara teori
+(average/complete untuk semua metrik; ward hanya untuk Euclidean):
+------------------------------------------------------------------------------
+  Euclidean  ward      ari_cat = 0.1343  nmi_cat = 0.3922
+  Euclidean  complete  ari_cat = 0.0814  nmi_cat = 0.3562
+  Pearson    complete  ari_cat = 0.0814  nmi_cat = 0.3562
+  DTW        complete  ari_cat = 0.0597  nmi_cat = 0.2979
+  Euclidean  average   ari_cat = 0.0544  nmi_cat = 0.2949
+  Pearson    average   ari_cat = 0.0544  nmi_cat = 0.2949
+  DTW        average   ari_cat = 0.0389  nmi_cat = 0.2501
+
+==============================================================================
+ari_cat TERBAIK tiap metrik DI SELURUH GRID (linkage x K=2..8)
+==============================================================================
+  DTW        best ari_cat = 0.1043  di (linkage=ward, K=4)   nmi_cat=0.2978   sizes=27,18,4,1  [IMPROPER-ward]  [DEGENERATE: ada cluster ukuran 1]
+  Euclidean  best ari_cat = 0.1343  di (linkage=ward, K=7)   nmi_cat=0.3922   sizes=24,16,3,2,2,2,1  [DEGENERATE: ada cluster ukuran 1]
+  Pearson    best ari_cat = 0.0863  di (linkage=ward, K=2)   nmi_cat=0.2714   sizes=42,8  [IMPROPER-ward]
+
+nmi_cat TERBAIK tiap metrik di seluruh grid:
+------------------------------------------------------------------------------
+  DTW        best nmi_cat = 0.3443  di (linkage=ward, K=8)   ari_cat=0.0850
+  Euclidean  best nmi_cat = 0.3922  di (linkage=ward, K=7)   ari_cat=0.1343
+  Pearson    best nmi_cat = 0.3562  di (linkage=complete, K=7)   ari_cat=0.0814
+
+ari_cat terbaik tiap metrik, HANYA kombinasi sah (tanpa ward pada DTW/Pearson):
+------------------------------------------------------------------------------
+  DTW        best ari_cat = 0.0622  di (linkage=complete, K=8)
+  Euclidean  best ari_cat = 0.1343  di (linkage=ward, K=7)
+  Pearson    best ari_cat = 0.0814  di (linkage=complete, K=7)
+
+==============================================================================
+PARTISI DEGENERATE (ada cluster berisi 1 koin)
+==============================================================================
+Total 54 dari 63 konfigurasi.
+metric     linkage     K  ukuran cluster (urut besar->kecil)
+------------------------------------------------------------------------------
+DTW        average     2  [49, 1]
+DTW        average     3  [48, 1, 1]
+DTW        average     4  [46, 2, 1, 1]
+DTW        average     5  [46, 1, 1, 1, 1]
+DTW        average     6  [45, 1, 1, 1, 1, 1]
+DTW        average     7  [43, 2, 1, 1, 1, 1, 1]
+DTW        average     8  [41, 2, 2, 1, 1, 1, 1, 1]
+DTW        complete    3  [46, 3, 1]
+DTW        complete    4  [45, 3, 1, 1]
+DTW        complete    5  [45, 2, 1, 1, 1]
+DTW        complete    6  [40, 5, 2, 1, 1, 1]
+DTW        complete    7  [30, 10, 5, 2, 1, 1, 1]
+DTW        complete    8  [30, 10, 4, 2, 1, 1, 1, 1]
+DTW        ward        4  [27, 18, 4, 1]
+DTW        ward        5  [27, 18, 3, 1, 1]
+DTW        ward        6  [27, 14, 4, 3, 1, 1]
+DTW        ward        7  [27, 9, 5, 4, 3, 1, 1]
+DTW        ward        8  [27, 9, 5, 4, 2, 1, 1, 1]
+Euclidean  average     2  [49, 1]
+Euclidean  average     3  [46, 3, 1]
+Euclidean  average     4  [46, 2, 1, 1]
+Euclidean  average     5  [44, 2, 2, 1, 1]
+Euclidean  average     6  [44, 2, 1, 1, 1, 1]
+Euclidean  average     7  [44, 1, 1, 1, 1, 1, 1]
+Euclidean  average     8  [43, 1, 1, 1, 1, 1, 1, 1]
+Euclidean  complete    3  [46, 3, 1]
+Euclidean  complete    4  [44, 3, 2, 1]
+Euclidean  complete    5  [44, 2, 2, 1, 1]
+Euclidean  complete    6  [42, 2, 2, 2, 1, 1]
+Euclidean  complete    7  [41, 2, 2, 2, 1, 1, 1]
+Euclidean  complete    8  [41, 2, 2, 1, 1, 1, 1, 1]
+Euclidean  ward        4  [40, 6, 3, 1]
+Euclidean  ward        5  [40, 4, 3, 2, 1]
+Euclidean  ward        6  [24, 16, 4, 3, 2, 1]
+Euclidean  ward        7  [24, 16, 3, 2, 2, 2, 1]
+Euclidean  ward        8  [24, 16, 2, 2, 2, 2, 1, 1]
+Pearson    average     2  [49, 1]
+Pearson    average     3  [46, 3, 1]
+Pearson    average     4  [46, 2, 1, 1]
+Pearson    average     5  [44, 2, 2, 1, 1]
+Pearson    average     6  [44, 2, 1, 1, 1, 1]
+Pearson    average     7  [44, 1, 1, 1, 1, 1, 1]
+Pearson    average     8  [43, 1, 1, 1, 1, 1, 1, 1]
+Pearson    complete    3  [46, 3, 1]
+Pearson    complete    4  [44, 3, 2, 1]
+Pearson    complete    5  [44, 2, 2, 1, 1]
+Pearson    complete    6  [42, 2, 2, 2, 1, 1]
+Pearson    complete    7  [41, 2, 2, 2, 1, 1, 1]
+Pearson    complete    8  [41, 2, 2, 1, 1, 1, 1, 1]
+Pearson    ward        4  [42, 4, 3, 1]
+Pearson    ward        5  [42, 3, 2, 2, 1]
+Pearson    ward        6  [40, 3, 2, 2, 2, 1]
+Pearson    ward        7  [40, 2, 2, 2, 2, 1, 1]
+Pearson    ward        8  [40, 2, 2, 2, 1, 1, 1, 1]
+
+Ringkasan jumlah partisi degenerate per metrik:
+  DTW        18 / 21 konfigurasi
+  Euclidean  18 / 21 konfigurasi
+  Pearson    18 / 21 konfigurasi
+
+==============================================================================
+BASELINE ACAK (konteks: seberapa besar ARI yang muncul dari kebetulan)
+==============================================================================
+Label acak dengan ukuran cluster yang sama, 2000 permutasi, K=7.
+  DTW        (average, K=7) ari_cat obs = 0.0389 | null mean = -0.0002, sd = 0.0112, p95 = 0.0195, p(perm >= obs) = 0.0020
+  Euclidean  (average, K=7) ari_cat obs = 0.0544 | null mean = -0.0004, sd = 0.0103, p95 = 0.0193, p(perm >= obs) = 0.0000
+  Pearson    (average, K=7) ari_cat obs = 0.0544 | null mean = -0.0002, sd = 0.0106, p95 = 0.0193, p(perm >= obs) = 0.0000
+
+==============================================================================
+CAVEAT
+==============================================================================
+1. ward/centroid/median linkage secara teori mengasumsikan jarak Euclidean.
+   Menerapkannya pada matriks precomputed DTW atau Pearson adalah IMPROPER:
+   scipy tetap menghitung lewat formula Lance-Williams, tapi interpretasi
+   'minimalisasi variance' tidak lagi berlaku. Baris ber-flag * di atas.
+2. ari_cat dan nmi_cat mengukur kecocokan partisi dengan kategori ekonomi.
+   Kategori ekonomi (DeFi, Layer-1, dll) BELUM TENTU tercermin di pola
+   return harian -- ARI rendah untuk SEMUA metrik bisa berarti sinyalnya
+   memang tidak ada di data, bukan cuma metriknya yang gagal.
+3. Tidak ada tuning apa pun. Grid tetap, tidak ada seleksi pasca-hoc
+   untuk memenangkan metrik tertentu.
+4. Deterministik: hierarchical clustering + DTW tidak memakai random seed.
+5. Euclidean dan Pearson BUKAN dua baseline independen di data ini
+   (lihat SANITY CHECK): karena X sudah z-scored, d_euc = sqrt(2T(1-r))
+   PERSIS. Jadi DTW efektifnya diadu melawan SATU baseline korelasi.
+   Perbedaan kecil di baris 'ward' antara Euclidean dan Pearson murni
+   karena ward memakai nilai jarak (bukan rank), dan sqrt() mengubah
+   nilainya -- bukan karena keduanya menangkap struktur yang berbeda.
+6. Pada K=7 SEMUA 9 konfigurasi degenerate (ada cluster ukuran 1).
+   Struktur yang dominan = satu blob besar + beberapa outlier singleton,
+   bukan 7 kelompok seimbang yang menyerupai kategori ekonomi.
+

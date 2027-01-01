@@ -1,0 +1,52 @@
+2021-22: 32 koin paper dipakai; kurang {'Large-Cap': 1, 'DeFi': 1, 'Infrastructure/L1-L2': 3, 'Stablecoin': 3, 'Meme': 4, 'Exchange/GameFi': 5, 'Privacy/Pay/Storage': 1}
+    validasi stellar                    XLMUSDT      n=184 rasio=1.0006 r=0.9968 LOLOS
+    validasi just                       JSTUSDT      n=184 rasio=1.0008 r=0.9982 LOLOS
+    validasi hedera-hashgraph           HBARUSDT     n=184 rasio=1.0006 r=0.9994 LOLOS
+    validasi internet-computer          ICPUSDT      n=184 rasio=1.0007 r=0.9993 LOLOS
+    validasi ethereum-classic           ETCUSDT      n=184 rasio=1.0003 r=0.999 LOLOS
+  PERINGATAN 2021-22: calon Stablecoin habis, kurang 3 (diisi cadangan)
+  PERINGATAN 2021-22: calon Meme habis, kurang 4 (diisi cadangan)
+    validasi beam-2                     BEAMUSDT     n=  0 rasio=nan r=nan gagal validasi
+    validasi decentraland               MANAUSDT     n=184 rasio=1.0006 r=0.9977 LOLOS
+    validasi the-sandbox                SANDUSDT     n=184 rasio=1.0008 r=0.9988 LOLOS
+    validasi superfarm                  SUPERUSDT    n=184 rasio=1.0006 r=0.9953 LOLOS
+    validasi cross-2                    ONEUSDT      n=184 rasio=0.016 r=0.2137 gagal validasi
+    validasi enjincoin                  ENJUSDT      n=184 rasio=1.0006 r=0.9978 LOLOS
+  PERINGATAN 2021-22: calon Exchange/GameFi habis, kurang 1 (diisi cadangan)
+    validasi dash                       DASHUSDT     n=184 rasio=1.0006 r=0.9993 LOLOS
+    validasi injective-protocol         INJUSDT      n=184 rasio=1.0006 r=0.9997 LOLOS
+    validasi lighter                    LITUSDT      n=  0 rasio=nan r=nan gagal validasi
+    validasi blockstack                 STXUSDT      n=184 rasio=1.0008 r=0.9988 LOLOS
+    validasi vechain                    VETUSDT      n=184 rasio=1.0005 r=0.9996 LOLOS
+    validasi sun-token                  SUNUSDT      n=184 rasio=1.0007 r=0.998 LOLOS
+    validasi tezos                      XTZUSDT      n=184 rasio=1.0006 r=0.9979 LOLOS
+    validasi decred                     DCRUSDT      n=184 rasio=1.0018 r=0.8675 gagal validasi
+    validasi thorchain                  RUNEUSDT     n=184 rasio=1.0005 r=0.9989 LOLOS
+    validasi arweave                    ARUSDT       n=184 rasio=1.0006 r=0.9987 LOLOS
+    validasi iota                       IOTAUSDT     n=184 rasio=1.0001 r=0.9981 LOLOS
+  2021-22: 50 koin, 18 pengganti: XLM (Large-Cap), JST (DeFi), HBAR (Infrastructure/L1-L2), ICP (Infrastructure/L1-L2), ETC (Infrastructure/L1-L2), MANA (Exchange/GameFi), SAND (Exchange/GameFi), SUPER (Exchange/GameFi), ENJ (Exchange/GameFi), DASH (Privacy/Pay/Storage), INJ (DeFi, cadangan), STX (Infrastructure/L1-L2, cadangan), VET (Infrastructure/L1-L2, cadangan), SUN (DeFi, cadangan), XTZ (Infrastructure/L1-L2, cadangan), RUNE (DeFi, cadangan), AR (Privacy/Pay/Storage, cadangan), IOTA (DeFi, cadangan)
+2022-23: 34 koin paper dipakai; kurang {'Large-Cap': 1, 'Infrastructure/L1-L2': 2, 'Stablecoin': 5, 'Meme': 4, 'Exchange/GameFi': 3, 'Privacy/Pay/Storage': 1}
+    validasi quant-network              QNTUSDT      n=184 rasio=1.0003 r=0.9998 LOLOS
+  PERINGATAN 2022-23: calon Stablecoin habis, kurang 5 (diisi cadangan)
+  PERINGATAN 2022-23: calon Meme habis, kurang 4 (diisi cadangan)
+    validasi nexo                       NEXOUSDT     n=184 rasio=1.0009 r=0.995 LOLOS
+    validasi raydium                    RAYUSDT      n=184 rasio=1.0005 r=0.9994 LOLOS
+    validasi gnosis                     GNOUSDT      n=184 rasio=1.0007 r=0.5798 gagal validasi
+  2022-23: 50 koin, 16 pengganti: XLM (Large-Cap), HBAR (Infrastructure/L1-L2), QNT (Infrastructure/L1-L2), NEXO (Exchange/GameFi), MANA (Exchange/GameFi), SAND (Exchange/GameFi), DASH (Privacy/Pay/Storage), ICP (Infrastructure/L1-L2, cadangan), ETC (Infrastructure/L1-L2, cadangan), JST (DeFi, cadangan), INJ (DeFi, cadangan), STX (Infrastructure/L1-L2, cadangan), VET (Infrastructure/L1-L2, cadangan), RAY (DeFi, cadangan), SUN (DeFi, cadangan), XTZ (Infrastructure/L1-L2, cadangan)
+2023-24: 39 koin paper dipakai; kurang {'Large-Cap': 1, 'Infrastructure/L1-L2': 1, 'Stablecoin': 3, 'Meme': 2, 'Exchange/GameFi': 3, 'Privacy/Pay/Storage': 1}
+    validasi sui                        SUIUSDT      n=184 rasio=1.0006 r=0.9997 LOLOS
+  PERINGATAN 2023-24: calon Stablecoin habis, kurang 3 (diisi cadangan)
+  PERINGATAN 2023-24: calon Meme habis, kurang 2 (diisi cadangan)
+  2023-24: 50 koin, 11 pengganti: XLM (Large-Cap), SUI (Infrastructure/L1-L2), NEXO (Exchange/GameFi), MANA (Exchange/GameFi), SAND (Exchange/GameFi), DASH (Privacy/Pay/Storage), HBAR (Infrastructure/L1-L2, cadangan), QNT (Infrastructure/L1-L2, cadangan), ICP (Infrastructure/L1-L2, cadangan), ETC (Infrastructure/L1-L2, cadangan), JST (DeFi, cadangan)
+2024-25: 41 koin paper dipakai; kurang {'Large-Cap': 1, 'Infrastructure/L1-L2': 1, 'Stablecoin': 3, 'Exchange/GameFi': 3, 'Privacy/Pay/Storage': 1}
+    validasi first-digital-usd          FDUSDUSDT    n=184 rasio=1.0005 r=0.9039 LOLOS
+  PERINGATAN 2024-25: calon Stablecoin habis, kurang 2 (diisi cadangan)
+  2024-25: 50 koin, 9 pengganti: XLM (Large-Cap), SUI (Infrastructure/L1-L2), FDUSD (Stablecoin), NEXO (Exchange/GameFi), MANA (Exchange/GameFi), SAND (Exchange/GameFi), DASH (Privacy/Pay/Storage), HBAR (Infrastructure/L1-L2, cadangan), QNT (Infrastructure/L1-L2, cadangan)
+category  DeFi  Exchange/GameFi  Infrastructure/L1-L2  Large-Cap  Meme  Privacy/Pay/Storage  Stablecoin
+window                                                                                                 
+2021-22     14                5                    11         10     2                    6           2
+2022-23     14                6                    13         10     2                    5           0
+2023-24     11                6                    12         10     4                    5           2
+2024-25     10                6                    10         10     6                    5           3
+per jendela: {'2021-22': 50, '2022-23': 50, '2023-24': 50, '2024-25': 50} | calon diperiksa di Binance: 180, divalidasi ke CoinGecko: 28
+exit 0

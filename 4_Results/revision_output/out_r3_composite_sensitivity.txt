@@ -1,0 +1,24 @@
+====================================================================================================
+MAIN (50 coins) | rekonstruksi skor dari komponen: selisih maks 1.11e-16 | top-3 paper: TRX, TUSD, DAI
+stabilitas horizon: min 1.000, max 1.000, 50 koin = 1.0
+  paper (0.30/0.25/0.20/0.15/0.10)   rho 1.000 | top-3 TRX, TUSD, DAI | top-3 sama: True | top-5 overlap 5/5 | TRX #1
+  tanpa stabilitas (dinormalisasi)   rho 1.000 | top-3 TRX, TUSD, DAI | top-3 sama: True | top-5 overlap 5/5 | TRX #1
+  bobot sama (5 komponen)            rho 0.981 | top-3 USDT, TRX, DAI | top-3 sama: False | top-5 overlap 4/5 | TRX #2
+  bobot sama tanpa stabilitas        rho 0.981 | top-3 USDT, TRX, DAI | top-3 sama: False | top-5 overlap 4/5 | TRX #2
+  hanya risk_inv                     rho 0.854 | top-3 USDT, TUSD, USDC | top-3 sama: False | top-5 overlap 4/5 | TRX #5
+  hanya sharpe_norm                  rho 0.272 | top-3 ZEC, OKB, LEO | top-3 sama: False | top-5 overlap 1/5 | TRX #5
+  hanya recovery_norm                rho 0.933 | top-3 DAI, USDC, USDT | top-3 sama: False | top-5 overlap 4/5 | TRX #7
+  hanya liquidity_norm               rho 0.449 | top-3 BTC, USDT, ETH | top-3 sama: False | top-5 overlap 1/5 | TRX #9
+  Dirichlet(1,...,1), 10000 vektor bobot: Spearman rho median 0.943 [P5 0.592, P95 0.991]; top-3 identik 10.1%; TRX #1 20.7%, TRX di top-3 48.1%; rata-rata overlap top-5 3.11/5
+====================================================================================================
+ROBUSTNESS (49 coins) | rekonstruksi skor dari komponen: selisih maks 1.11e-16 | top-3 paper: TRX, TUSD, DAI
+stabilitas horizon: min 0.333, max 1.000, 46 koin = 1.0
+  paper (0.30/0.25/0.20/0.15/0.10)   rho 1.000 | top-3 TRX, TUSD, DAI | top-3 sama: True | top-5 overlap 5/5 | TRX #1
+  tanpa stabilitas (dinormalisasi)   rho 0.978 | top-3 TRX, TUSD, DAI | top-3 sama: True | top-5 overlap 3/5 | TRX #1
+  bobot sama (5 komponen)            rho 0.979 | top-3 TRX, DAI, BTC | top-3 sama: False | top-5 overlap 4/5 | TRX #1
+  bobot sama tanpa stabilitas        rho 0.960 | top-3 USDT, TRX, DAI | top-3 sama: False | top-5 overlap 4/5 | TRX #2
+  hanya risk_inv                     rho 0.873 | top-3 USDT, TUSD, DAI | top-3 sama: False | top-5 overlap 2/5 | TRX #6
+  hanya sharpe_norm                  rho 0.248 | top-3 ZEC, TRX, OKB | top-3 sama: False | top-5 overlap 2/5 | TRX #2
+  hanya recovery_norm                rho 0.881 | top-3 DAI, USDC, USDT | top-3 sama: False | top-5 overlap 2/5 | TRX #7
+  hanya liquidity_norm               rho 0.465 | top-3 BTC, USDT, ETH | top-3 sama: False | top-5 overlap 1/5 | TRX #9
+  Dirichlet(1,...,1), 10000 vektor bobot: Spearman rho median 0.898 [P5 0.572, P95 0.975]; top-3 identik 19.3%; TRX #1 23.5%, TRX di top-3 56.3%; rata-rata overlap top-5 3.08/5

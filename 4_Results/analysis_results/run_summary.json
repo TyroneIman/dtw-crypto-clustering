@@ -1,0 +1,66 @@
+{
+  "generated_at_utc": "2026-07-17T08:33:23.738835+00:00",
+  "input_raw_file": "<local>\\Pre-Thesis\\code\\window2_pol\\market_data_with_tvl.csv",
+  "paper_alignment": {
+    "actual_data_source": "<local>\\Pre-Thesis\\code\\window2_pol\\market_data_with_tvl.csv",
+    "defillama_tvl_integration": "Detected and used as DeFi supporting liquidity variable",
+    "intended_sample_size_from_paper": 50,
+    "valid_modeling_coin_count": 50,
+    "excluded_coin_count": 0,
+    "horizons": [
+      7,
+      30,
+      90,
+      365
+    ],
+    "distance_metrics": [
+      "DTW",
+      "Euclidean",
+      "Pearson_1_minus_r"
+    ],
+    "dtw_sakoe_chiba_ratio": 0.1,
+    "forecast_query_days": 30,
+    "forecast_neighbor_k": 5,
+    "composite_weights": {
+      "one_minus_risk": 0.3,
+      "sharpe": 0.25,
+      "stability": 0.2,
+      "recovery": 0.15,
+      "liquidity": 0.1
+    }
+  },
+  "date_range": {
+    "price_start": "2025-07-18",
+    "price_end": "2026-07-17",
+    "return_observations": 364
+  },
+  "excluded_coins": [],
+  "best_k_by_metric": {
+    "DTW": 2,
+    "Euclidean": 3,
+    "Pearson_1_minus_r": 3
+  },
+  "best_baseline_rows": [
+    {
+      "metric": "DTW",
+      "k": 2,
+      "actual_cluster_count": 2,
+      "silhouette_score": 0.2954364922238972,
+      "davies_bouldin_score": 0.5695033554313724
+    },
+    {
+      "metric": "Euclidean",
+      "k": 3,
+      "actual_cluster_count": 3,
+      "silhouette_score": 0.3316089182528896,
+      "davies_bouldin_score": 1.137127877131056
+    },
+    {
+      "metric": "Pearson_1_minus_r",
+      "k": 3,
+      "actual_cluster_count": 3,
+      "silhouette_score": 0.5234084351899001,
+      "davies_bouldin_score": 1.137127877131056
+    }
+  ]
+}

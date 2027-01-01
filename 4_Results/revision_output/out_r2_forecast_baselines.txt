@@ -1,0 +1,34 @@
+====================================================================================================
+MAIN window: 50 koin, 50 titik uji per koin | reproduksi DTW-NN vs paper: selisih maks 0.00e+00 | NIR = always-DOWN
+----------------------------------------------------------------------------------------------------
+  DTW-NN (paper)               mean 59.8%  median 60.0%
+  Euclidean-NN                 mean 59.1%  median 60.0%
+  Persistence (last 7 days)    mean 46.6%  median 46.0%
+  Causal majority              mean 58.2%  median 58.0%
+  AR(1) with drift             mean 59.1%  median 60.0%
+  No-information rate          mean 59.9%  median 60.0%
+  (paper: paired t per koin DTW-NN vs NIR t = -0.10, p = 0.9241 | per tanggal uji: DM = -0.03, p = 0.9744; autokorelasi lag-1 d_t = 0.82)
+  DTW-NN dikurangi baseline (positif = DTW-NN lebih baik). UTAMA per tanggal uji: block-bootstrap CI + DM;
+  [pembanding per koin: bootstrap koin CI + Wilcoxon]
+    vs Euclidean-NN               +0.7 pp  95% CI [-0.1, +1.6]  DM +1.38 p 0.1740  No significant difference  [koin: CI -0.5..+1.8, Wilcoxon p 0.1663]
+    vs Persistence (last 7 days)  +13.2 pp  95% CI [+6.9, +24.7]  DM +2.53 p 0.0145  DTW-NN better              [koin: CI +9.3..+17.0, Wilcoxon p 0.0000]
+    vs Causal majority            +1.6 pp  95% CI [+0.1, +2.8]  DM +2.48 p 0.0164  DTW-NN better              [koin: CI -0.1..+3.6, Wilcoxon p 0.2039]
+    vs AR(1) with drift           +0.7 pp  95% CI [-0.8, +2.2]  DM +1.06 p 0.2962  No significant difference  [koin: CI -1.6..+3.0, Wilcoxon p 0.4702]
+    vs No-information rate        -0.1 pp  95% CI [-4.0, +3.7]  DM -0.03 p 0.9744  No significant difference  [koin: CI -1.7..+1.5, Wilcoxon p 0.9107]
+====================================================================================================
+ROBUSTNESS window: 49 koin, 50 titik uji per koin | reproduksi DTW-NN vs paper: selisih maks 0.00e+00 | NIR = always-DOWN
+----------------------------------------------------------------------------------------------------
+  DTW-NN (paper)               mean 43.3%  median 42.0%
+  Euclidean-NN                 mean 41.8%  median 44.0%
+  Persistence (last 7 days)    mean 52.4%  median 54.0%
+  Causal majority              mean 62.4%  median 64.0%
+  AR(1) with drift             mean 62.9%  median 64.0%
+  No-information rate          mean 64.0%  median 66.0%
+  (paper: paired t per koin DTW-NN vs NIR t = -7.40, p = 0.0000 | per tanggal uji: DM = -1.04, p = 0.3016; autokorelasi lag-1 d_t = 0.85)
+  DTW-NN dikurangi baseline (positif = DTW-NN lebih baik). UTAMA per tanggal uji: block-bootstrap CI + DM;
+  [pembanding per koin: bootstrap koin CI + Wilcoxon]
+    vs Euclidean-NN               +1.5 pp  95% CI [-0.7, +2.9]  DM +1.54 p 0.1295  No significant difference  [koin: CI -0.2..+3.3, Wilcoxon p 0.2161]
+    vs Persistence (last 7 days)  -9.1 pp  95% CI [-27.1, +12.3]  DM -0.61 p 0.5448  No significant difference  [koin: CI -13.8..-4.4, Wilcoxon p 0.0009]
+    vs Causal majority            -19.1 pp  95% CI [-40.1, +7.6]  DM -1.13 p 0.2651  No significant difference  [koin: CI -24.4..-13.3, Wilcoxon p 0.0000]
+    vs AR(1) with drift           -19.6 pp  95% CI [-40.9, +6.9]  DM -1.15 p 0.2571  No significant difference  [koin: CI -25.0..-14.3, Wilcoxon p 0.0000]
+    vs No-information rate        -20.7 pp  95% CI [-45.2, +9.9]  DM -1.04 p 0.3016  No significant difference  [koin: CI -26.1..-15.4, Wilcoxon p 0.0000]

@@ -1,0 +1,86 @@
+REVISI REVIEWER — UJI ADIL DENGAN STATISTIK INFERENSIAL (positif = DTW lebih baik untuk semua indeks)
+Baseline = Euclidean pada data z-normalised (identik dengan Pearson(1-r) untuk single/complete/average; lihat Tabel 3).
+CI koin: 1000 setengah-sampel acak koin tanpa pengembalian (m = n // 2), partisi dihitung ulang tiap replikasi;
+CI = estimasi +/- 1,96 x SE delete-d jackknife; 'sign' = porsi replikasi dengan tanda sama.
+Verdict (ditetapkan sebelum melihat hasil): 'DTW better'/'Baseline better' bila CI koin tidak memuat 0 DAN
+Wilcoxon signed-rank atas sel p < 0,05 searah; selain itu 'No significant difference'.
+
+======================================================================================================================
+[A] MAIN (50 coins) — grid utama: 4 linkage x K = 2..6 (20 sel), ruang bersama + ruang DTW
+======================================================================================================================
+index                               n      W/T/L     mean  95% CI (coins)          sign  95% CI (cells)         Wilcoxon  verdict
+Silhouette, shared space           20     1/0/19  -0.0863  [-0.1266, -0.0460]  100.0%  [-0.1083, -0.0649]     0.0001  Baseline better
+Silhouette, DTW space              20     15/0/5  +0.0270  [-0.0064, +0.0603]   81.5%  [-0.0042, +0.0564]     0.1004  No significant difference
+Davies–Bouldin, shared space       20     6/0/14  -0.1028  [-0.4077, +0.2021]   93.4%  [-0.2588, +0.0489]     0.2043  No significant difference
+External ARI vs categories         20     4/2/14  -0.0120  [-0.0465, +0.0225]   76.4%  [-0.0200, -0.0037]     0.0208  No significant difference
+  (cek tanpa Ward, yang secara teori tidak sah untuk matriks DTW: Silhouette mean -0.0721, Wilcoxon p 0.001; Silhouette mean +0.0562, Wilcoxon p 0.001; Davies–Bouldin mean +0.0112, Wilcoxon p 0.820; External ARI vs categories mean -0.0181, Wilcoxon p 0.000)
+
+======================================================================================================================
+[B] MAIN — per Sakoe-Chiba band (average & complete x K = 2..6 = 10 sel per band)
+======================================================================================================================
+band 2%   radius   7 hari | corr(D_DTW, D_Euc) = 0.9101
+    Silhouette, shared space       mean -0.0525  CI [-0.0976, -0.0075]  W/T/L 0/1/9  p 0.0039  Baseline better
+    Silhouette, DTW space          mean +0.0570  CI [+0.0181, +0.0958]  W/T/L 9/1/0  p 0.0039  DTW better
+    Davies–Bouldin, shared space   mean +0.2818  CI [-0.1071, +0.6706]  W/T/L 8/1/1  p 0.0273  No significant difference
+    External ARI vs categories     mean -0.0264  CI [-0.0575, +0.0046]  W/T/L 0/1/9  p 0.0039  No significant difference
+band 5%   radius  18 hari | corr(D_DTW, D_Euc) = 0.8981
+    Silhouette, shared space       mean -0.0645  CI [-0.1138, -0.0152]  W/T/L 0/1/9  p 0.0039  Baseline better
+    Silhouette, DTW space          mean +0.0403  CI [+0.0024, +0.0782]  W/T/L 8/1/1  p 0.0391  DTW better
+    Davies–Bouldin, shared space   mean +0.0472  CI [-0.3219, +0.4164]  W/T/L 5/1/4  p 0.7344  No significant difference
+    External ARI vs categories     mean -0.0189  CI [-0.0504, +0.0126]  W/T/L 0/1/9  p 0.0039  No significant difference
+band 10%  radius  36 hari | corr(D_DTW, D_Euc) = 0.8953
+    Silhouette, shared space       mean -0.0738  CI [-0.1246, -0.0231]  W/T/L 0/0/10  p 0.0020  Baseline better
+    Silhouette, DTW space          mean +0.0438  CI [+0.0059, +0.0816]  W/T/L 9/0/1  p 0.0059  DTW better
+    Davies–Bouldin, shared space   mean +0.0000  CI [-0.3788, +0.3789]  W/T/L 4/0/6  p 0.9219  No significant difference
+    External ARI vs categories     mean -0.0223  CI [-0.0569, +0.0124]  W/T/L 0/1/9  p 0.0039  No significant difference
+band 15%  radius  54 hari | corr(D_DTW, D_Euc) = 0.8975
+    Silhouette, shared space       mean -0.0900  CI [-0.1442, -0.0357]  W/T/L 0/0/10  p 0.0020  Baseline better
+    Silhouette, DTW space          mean +0.0333  CI [-0.0009, +0.0675]  W/T/L 8/0/2  p 0.0098  No significant difference
+    Davies–Bouldin, shared space   mean -0.3342  CI [-0.7386, +0.0702]  W/T/L 2/0/8  p 0.0137  No significant difference
+    External ARI vs categories     mean -0.0209  CI [-0.0577, +0.0159]  W/T/L 1/0/9  p 0.0059  No significant difference
+band 20%  radius  72 hari | corr(D_DTW, D_Euc) = 0.8966
+    Silhouette, shared space       mean -0.1090  CI [-0.1643, -0.0537]  W/T/L 0/0/10  p 0.0020  Baseline better
+    Silhouette, DTW space          mean +0.0232  CI [-0.0094, +0.0559]  W/T/L 8/0/2  p 0.0371  No significant difference
+    Davies–Bouldin, shared space   mean -0.3321  CI [-0.7555, +0.0912]  W/T/L 2/0/8  p 0.0840  No significant difference
+    External ARI vs categories     mean -0.0120  CI [-0.0513, +0.0273]  W/T/L 1/1/8  p 0.0742  No significant difference
+band 30%  radius 109 hari | corr(D_DTW, D_Euc) = 0.8985
+    Silhouette, shared space       mean -0.1188  CI [-0.1760, -0.0616]  W/T/L 1/0/9  p 0.0039  Baseline better
+    Silhouette, DTW space          mean +0.0188  CI [-0.0124, +0.0501]  W/T/L 7/0/3  p 0.1309  No significant difference
+    Davies–Bouldin, shared space   mean -0.5348  CI [-0.9796, -0.0901]  W/T/L 1/0/9  p 0.0645  No significant difference
+    External ARI vs categories     mean -0.0106  CI [-0.0508, +0.0296]  W/T/L 2/0/8  p 0.1309  No significant difference
+band none radius   - hari | corr(D_DTW, D_Euc) = 0.9015
+    Silhouette, shared space       mean -0.1299  CI [-0.1872, -0.0726]  W/T/L 0/0/10  p 0.0020  Baseline better
+    Silhouette, DTW space          mean +0.0149  CI [-0.0167, +0.0465]  W/T/L 7/0/3  p 0.1934  No significant difference
+    Davies–Bouldin, shared space   mean -0.6547  CI [-1.0973, -0.2121]  W/T/L 1/0/9  p 0.0371  Baseline better
+    External ARI vs categories     mean -0.0074  CI [-0.0459, +0.0312]  W/T/L 4/0/6  p 0.2754  No significant difference
+
+======================================================================================================================
+[C] MAIN — tanpa lima stablecoin (45 koin), grid 20 sel
+======================================================================================================================
+index                               n      W/T/L     mean  95% CI (coins)          sign  95% CI (cells)         Wilcoxon  verdict
+Silhouette, shared space           20     7/2/11  -0.0470  [-0.0803, -0.0136]   99.7%  [-0.0805, -0.0146]     0.0642  No significant difference
+Silhouette, DTW space              20     13/2/5  +0.0232  [+0.0017, +0.0446]   64.9%  [+0.0008, +0.0456]     0.0526  No significant difference
+Davies–Bouldin, shared space       20     4/2/14  -0.1990  [-0.5234, +0.1253]   98.1%  [-0.4494, +0.0508]     0.0249  No significant difference
+External ARI vs categories         20     3/7/10  -0.0049  [-0.0395, +0.0297]   46.1%  [-0.0132, +0.0043]     0.2808  No significant difference
+  nilai terbaik silhouette ruang bersama: DTW 0.2793 (average, K=3) vs baseline 0.3120 (average, K=2)
+
+======================================================================================================================
+[D] MAIN — k-medoids, PAM 50 restart, K = 2..8 (ARI vs kategori dan silhouette)
+======================================================================================================================
+index                               n      W/T/L     mean  95% CI (coins)          sign  95% CI (cells)         Wilcoxon  verdict
+Silhouette, shared space            7      3/0/4  -0.0199  [-0.0949, +0.0551]   88.5%  [-0.0558, +0.0130]     0.3750  No significant difference
+Silhouette, DTW space               7      5/0/2  +0.0040  [-0.0538, +0.0618]   60.5%  [-0.0240, +0.0281]     0.5781  No significant difference
+External ARI vs categories          7      3/0/4  -0.0301  [-0.1040, +0.0437]   58.0%  [-0.0684, +0.0008]     0.2969  No significant difference
+  ARI per K (DTW - Euclidean): K=2 +0.0037, K=3 -0.0129, K=4 +0.0094, K=5 +0.0023, K=6 -0.0948, K=7 -0.0087, K=8 -0.1099
+
+======================================================================================================================
+[A] ROBUSTNESS (49 coins) — grid utama: 4 linkage x K = 2..6 (20 sel), ruang bersama + ruang DTW
+======================================================================================================================
+index                               n      W/T/L     mean  95% CI (coins)          sign  95% CI (cells)         Wilcoxon  verdict
+Silhouette, shared space           20     0/0/20  -0.0772  [-0.1170, -0.0375]   99.9%  [-0.0998, -0.0561]     0.0001  Baseline better
+Silhouette, DTW space              20     14/0/6  +0.0144  [-0.0155, +0.0443]   78.2%  [-0.0123, +0.0397]     0.2627  No significant difference
+Davies–Bouldin, shared space       20     5/0/15  -0.1069  [-0.3679, +0.1541]   92.5%  [-0.2273, +0.0094]     0.1004  No significant difference
+External ARI vs categories         20     1/4/15  -0.0145  [-0.0490, +0.0200]   79.8%  [-0.0193, -0.0096]     0.0001  No significant difference
+  (cek tanpa Ward, yang secara teori tidak sah untuk matriks DTW: Silhouette mean -0.0512, Wilcoxon p 0.001; Silhouette mean +0.0451, Wilcoxon p 0.001; Davies–Bouldin mean +0.0161, Wilcoxon p 0.865; External ARI vs categories mean -0.0159, Wilcoxon p 0.001)
+
+selesai dalam 682 detik

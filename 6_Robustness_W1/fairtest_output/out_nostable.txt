@@ -1,0 +1,200 @@
+==============================================================================
+EKSPERIMEN 3 — BUANG STABLECOIN (44 koin volatil)
+==============================================================================
+
+[DATA]
+  X_full shape (49 x 364 expected) : (49, 364)
+  NaN in X_full                    : 0
+  Stablecoin dibuang               : ['dai', 'frax', 'tether', 'true-usd', 'usd-coin']
+  X subset shape (44 x 364 expected): (44, 364)
+
+[SANITY — X sudah z-normalized per koin, subset baris tidak mengubahnya]
+  mean per-coin: min=-0.0000  max=+0.0000
+  std  per-coin: min=1.0000  max=1.0000
+
+[KATEGORI EKONOMI]
+  49 koin -> 7 kategori:
+      DeFi                          10
+      Exchange/GameFi                6
+      Infrastructure/L1-L2           7
+      Large-Cap                     10
+      Meme                           6
+      Privacy/Pay/Storage            5
+      Stablecoin                     5
+  44 koin -> 6 kategori:
+      DeFi                          10
+      Exchange/GameFi                6
+      Infrastructure/L1-L2           7
+      Large-Cap                     10
+      Meme                           6
+      Privacy/Pay/Storage            5
+
+[DISTANCE MATRICES — dihitung ULANG pada subset 44 koin]
+  T = 364, sakoe_chiba_radius = 36
+  DTW        shape=(44, 44)  offdiag: min=7.0889 max=21.1587 mean=12.5408
+  Euclidean  shape=(44, 44)  offdiag: min=7.6556 max=25.0986 mean=16.1424
+  Pearson    shape=(44, 44)  offdiag: min=0.0805 max=0.8653 mean=0.3791
+
+==============================================================================
+TABEL PENUH — 3 metrik x 3 linkage x K=2..6 (44 koin volatil)
+==============================================================================
+  sil_own    = silhouette pada matriks jarak metrik SENDIRI (TIDAK comparable antar-metrik)
+  sil_common = silhouette partisi yang SAMA pada X bersama (COMPARABLE)
+  dbi_common = Davies-Bouldin pada X bersama (COMPARABLE, lebih kecil lebih baik)
+  ari_cat    = ARI vs 6 kategori ekonomi tersisa (COMPARABLE + validitas EKSTERNAL)
+
+metric     linkage    K   sil_own  sil_common  dbi_common   ari_cat  sizes                      flag
+----------------------------------------------------------------------------------------------------
+DTW        average    2    0.2913      0.2814      0.5732    0.0049  [43, 1]                    DEGEN(1 singleton); DOMINANT 98%
+DTW        average    3    0.2674      0.2858      0.5436    0.0124  [42, 1, 1]                 DEGEN(2 singleton); DOMINANT 95%
+DTW        average    4    0.1748      0.1302      0.6419    0.0060  [41, 1, 1, 1]              DEGEN(3 singleton); DOMINANT 93%
+DTW        average    5    0.1471      0.1369      0.6138    0.0132  [40, 1, 1, 1, 1]           DEGEN(4 singleton); DOMINANT 91%
+DTW        average    6    0.1462      0.1457      0.5863    0.0236  [39, 1, 1, 1, 1, 1]        DEGEN(5 singleton)
+
+DTW        complete   2    0.2913      0.2814      0.5732    0.0049  [43, 1]                    DEGEN(1 singleton); DOMINANT 98%
+DTW        complete   3    0.2674      0.2858      0.5436    0.0124  [42, 1, 1]                 DEGEN(2 singleton); DOMINANT 95%
+DTW        complete   4    0.1354      0.1360      1.8519    0.0069  [5, 37, 1, 1]              DEGEN(2 singleton)
+DTW        complete   5    0.0991      0.1014      1.9583    0.0288  [5, 28, 9, 1, 1]           DEGEN(2 singleton)
+DTW        complete   6    0.0928      0.0864      1.7020    0.0304  [5, 28, 8, 1, 1, 1]        DEGEN(3 singleton)
+
+DTW        ward       2    0.1105      0.1187      3.1285    0.0347  [28, 16]                   ward-improper
+DTW        ward       3    0.1055      0.1036      3.0606    0.0115  [28, 9, 7]                 ward-improper
+DTW        ward       4    0.1100      0.1072      2.4445    0.0114  [28, 9, 6, 1]              DEGEN(1 singleton); ward-improper
+DTW        ward       5    0.0931      0.0883      2.0209    0.0174  [28, 8, 1, 6, 1]           DEGEN(2 singleton); ward-improper
+DTW        ward       6    0.0771      0.0628      2.2456    0.0280  [22, 6, 8, 1, 6, 1]        DEGEN(2 singleton); ward-improper
+
+Euclidean  average    2    0.3190      0.3190      0.5302    0.0049  [43, 1]                    DEGEN(1 singleton); DOMINANT 98%
+Euclidean  average    3    0.2858      0.2858      0.5436    0.0124  [42, 1, 1]                 DEGEN(2 singleton); DOMINANT 95%
+Euclidean  average    4    0.2768      0.2768      0.5379    0.0201  [41, 1, 1, 1]              DEGEN(3 singleton); DOMINANT 93%
+Euclidean  average    5    0.2732      0.2732      0.5303    0.0308  [40, 1, 1, 1, 1]           DEGEN(4 singleton); DOMINANT 91%
+Euclidean  average    6    0.2542      0.2542      0.5327    0.0236  [39, 1, 1, 1, 1, 1]        DEGEN(5 singleton)
+
+Euclidean  complete   2    0.2952      0.2952      1.6825    0.0243  [41, 3]                    DOMINANT 93%
+Euclidean  complete   3    0.2804      0.2804      1.1261    0.0252  [41, 2, 1]                 DEGEN(1 singleton); DOMINANT 93%
+Euclidean  complete   4    0.2813      0.2813      0.9647    0.0332  [40, 1, 2, 1]              DEGEN(2 singleton); DOMINANT 91%
+Euclidean  complete   5    0.2547      0.2547      0.8756    0.0261  [39, 1, 1, 2, 1]           DEGEN(3 singleton)
+Euclidean  complete   6    0.2542      0.2542      0.5327    0.0236  [39, 1, 1, 1, 1, 1]        DEGEN(5 singleton)
+
+Euclidean  ward       2    0.2858      0.2858      2.1114    0.0245  [39, 5]                    
+Euclidean  ward       3    0.2717      0.2717      1.5885    0.0246  [39, 2, 3]                 
+Euclidean  ward       4    0.0825      0.0825      2.5006    0.0656  [26, 13, 2, 3]             
+Euclidean  ward       5    0.0843      0.0843      2.0515    0.0673  [26, 13, 2, 2, 1]          DEGEN(1 singleton)
+Euclidean  ward       6    0.0887      0.0887      1.6435    0.0681  [26, 13, 1, 1, 2, 1]       DEGEN(3 singleton)
+
+Pearson    average    2    0.5111      0.3190      0.5302    0.0049  [43, 1]                    DEGEN(1 singleton); DOMINANT 98%
+Pearson    average    3    0.4660      0.2858      0.5436    0.0124  [42, 1, 1]                 DEGEN(2 singleton); DOMINANT 95%
+Pearson    average    4    0.4531      0.2768      0.5379    0.0201  [41, 1, 1, 1]              DEGEN(3 singleton); DOMINANT 93%
+Pearson    average    5    0.4487      0.2732      0.5303    0.0308  [40, 1, 1, 1, 1]           DEGEN(4 singleton); DOMINANT 91%
+Pearson    average    6    0.4217      0.2542      0.5327    0.0236  [39, 1, 1, 1, 1, 1]        DEGEN(5 singleton)
+
+Pearson    complete   2    0.4789      0.2952      1.6825    0.0243  [41, 3]                    DOMINANT 93%
+Pearson    complete   3    0.4585      0.2804      1.1261    0.0252  [41, 2, 1]                 DEGEN(1 singleton); DOMINANT 93%
+Pearson    complete   4    0.4605      0.2813      0.9647    0.0332  [40, 1, 2, 1]              DEGEN(2 singleton); DOMINANT 91%
+Pearson    complete   5    0.4221      0.2547      0.8756    0.0261  [39, 1, 1, 2, 1]           DEGEN(3 singleton)
+Pearson    complete   6    0.4217      0.2542      0.5327    0.0236  [39, 1, 1, 1, 1, 1]        DEGEN(5 singleton)
+
+Pearson    ward       2    0.4789      0.2960      1.8991    0.0336  [40, 4]                    DOMINANT 91%; ward-improper
+Pearson    ward       3    0.4704      0.2891      1.3204    0.0322  [40, 3, 1]                 DEGEN(1 singleton); DOMINANT 91%; ward-improper
+Pearson    ward       4    0.4605      0.2813      0.9647    0.0332  [40, 2, 1, 1]              DEGEN(2 singleton); DOMINANT 91%; ward-improper
+Pearson    ward       5    0.4221      0.2547      0.8756    0.0261  [39, 1, 2, 1, 1]           DEGEN(3 singleton); ward-improper
+Pearson    ward       6    0.4217      0.2542      0.5327    0.0236  [39, 1, 1, 1, 1, 1]        DEGEN(5 singleton); ward-improper
+
+==============================================================================
+HEAD-TO-HEAD — hanya konfigurasi NON-DEGENERATE, indeks COMPARABLE
+==============================================================================
+
+[A] Terbaik per metrik (semua linkage & K, non-degenerate)
+metric      best sil_common cfg                 best dbi_common cfg                 best ari_cat cfg               
+----------------------------------------------------------------------------------------------------------------------
+DTW                  0.1187 ward/K=2                     3.0606 ward/K=3                  0.0347 ward/K=2          
+Euclidean            0.2952 complete/K=2                 1.5885 ward/K=3                  0.0656 ward/K=4          
+Pearson              0.2960 ward/K=2                     1.6825 complete/K=2              0.0336 ward/K=2          
+
+[B] Perbandingan berpasangan pada (linkage, K) yang IDENTIK
+    Untuk tiap sel, metrik mana yang menang pada tiap indeks comparable?
+
+linkage    K | sil_common (DTW/Euc/Pear)          win        | ari_cat (DTW/Euc/Pear)             win       
+----------------------------------------------------------------------------------------------------------
+complete   2 | nan/0.2952/0.2952                  Euclidean  | nan/0.0243/0.0243                  Euclidean 
+ward       2 | 0.1187/0.2858/0.2960               Pearson    | 0.0347/0.0245/0.0336               DTW       
+ward       3 | 0.1036/0.2717/nan                  Euclidean  | 0.0115/0.0246/nan                  Euclidean 
+
+  Total sel berpasangan yang valid: 3
+  Kemenangan sil_common : DTW=0, Euclidean=2, Pearson=1
+  Kemenangan dbi_common : DTW=0, Euclidean=2, Pearson=1
+  Kemenangan ari_cat    : DTW=1, Euclidean=2, Pearson=0
+
+==============================================================================
+AUDIT DEGENERASI
+==============================================================================
+  Total konfigurasi          : 45
+  Punya cluster ukuran 1     : 37 / 45
+  Cluster dominan >=90% data : 23 / 45
+
+  Per metrik:
+    DTW        degenerate 13/15   dominant>=90%  6/15   rata-rata #singleton 2.00
+    Euclidean  degenerate 11/15   dominant>=90%  7/15   rata-rata #singleton 2.00
+    Pearson    degenerate 13/15   dominant>=90% 10/15   rata-rata #singleton 2.47
+
+==============================================================================
+ARI vs KATEGORI EKONOMI — ringkasan (validitas eksternal)
+==============================================================================
+k                        2       3       4       5       6
+metric    linkage                                         
+DTW       average   0.0049  0.0124  0.0060  0.0132  0.0236
+          complete  0.0049  0.0124  0.0069  0.0288  0.0304
+          ward      0.0347  0.0115  0.0114  0.0174  0.0280
+Euclidean average   0.0049  0.0124  0.0201  0.0308  0.0236
+          complete  0.0243  0.0252  0.0332  0.0261  0.0236
+          ward      0.0245  0.0246  0.0656  0.0673  0.0681
+Pearson   average   0.0049  0.0124  0.0201  0.0308  0.0236
+          complete  0.0243  0.0252  0.0332  0.0261  0.0236
+          ward      0.0336  0.0322  0.0332  0.0261  0.0236
+
+  Rata-rata ari_cat per metrik (semua linkage & K):
+    DTW        mean=+0.0164  max=+0.0347  min=+0.0049
+    Euclidean  mean=+0.0316  max=+0.0681  min=+0.0049
+    Pearson    mean=+0.0249  max=+0.0336  min=+0.0049
+
+==============================================================================
+PEMBANDING — hasil 49 KOIN (dengan stablecoin), grid identik
+==============================================================================
+  Terbaik per metrik, 49 koin (non-degenerate saja):
+metric      best sil_common cfg               best ari_cat cfg             
+------------------------------------------------------------------------------
+DTW                  0.3032 complete/K=2            0.0698 ward/K=3        
+Euclidean            0.3360 complete/K=2            0.0831 ward/K=3        
+Pearson              0.3360 complete/K=2            0.0936 ward/K=2        
+
+  DELTA (44 koin volatil) - (49 koin) pada BEST sil_common & BEST ari_cat:
+metric     sil_common 49 sil_common 44     delta    ari 49    ari 44     delta
+------------------------------------------------------------------------------
+DTW               0.3032        0.1187   -0.1845    0.0698    0.0347   -0.0351
+Euclidean         0.3360        0.2952   -0.0407    0.0831    0.0656   -0.0175
+Pearson           0.3360        0.2960   -0.0400    0.0936    0.0336   -0.0600
+
+  CATATAN: sil_common 49-koin vs 44-koin dihitung pada X yang BERBEDA
+  (49 baris vs 44 baris), jadi delta-nya indikatif, bukan uji formal.
+  Yang benar-benar apple-to-apple adalah perbandingan ANTAR-METRIK
+  di dalam masing-masing universe.
+
+==============================================================================
+CAVEAT
+==============================================================================
+  1. ward/centroid/median linkage secara teoretis HANYA sah pada jarak
+     Euclidean. Menjalankannya pada matriks precomputed DTW atau Pearson
+     (1 - corr) adalah IMPROPER — scipy tetap menghitungnya, tapi kriteria
+     minimum-variance-nya kehilangan makna. Baris tersebut DIBERI FLAG
+     'ward-improper' di tabel dan tidak dipakai sebagai bukti utama.
+  2. sil_own TIDAK boleh dibandingkan antar-metrik: skalanya beda
+     (DTW punya rentang jarak sendiri). Hanya sil_common / dbi_common /
+     ari_cat yang comparable karena hanya bergantung pada PARTISI.
+  3. sil_common & dbi_common dihitung pada X Euclidean bersama. Ini secara
+     struktural menguntungkan partisi yang memang Euclidean-friendly.
+     Karena itu ari_cat (eksternal, bebas geometri) diberi bobot penting.
+  4. Kategori ekonomi adalah label ekonomi, bukan ground-truth ko-pergerakan.
+     ARI rendah untuk SEMUA metrik = kategori memang tidak tercermin di
+     korelasi harian, bukan kegagalan satu metrik saja.
+  5. Sakoe-Chiba radius 10% x T tetap sama seperti spesifikasi; tidak ada
+     tuning radius untuk menguntungkan DTW.
+

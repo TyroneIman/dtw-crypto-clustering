@@ -1,0 +1,124 @@
+VALIDASI REZIM — jendela Binance 50 koin (43 koin paper lolos validasi Binance + koin pengganti); 1000 setengah-sampel koin per jendela
+======================================================================================================================
+2021-22 | 2021-07-18..2022-07-17 | 50 koin, T = 364 return | BTC log-return -39.7% | median koin -80.7% | koin naik 20% -> BEAR
+  dikeluarkan: -
+  pengganti (18): XLM (Large-Cap), JST (DeFi), HBAR (Infrastructure/L1-L2), ICP (Infrastructure/L1-L2), ETC (Infrastructure/L1-L2), MANA (Exchange/GameFi), SAND (Exchange/GameFi), SUPER (Exchange/GameFi), ENJ (Exchange/GameFi), DASH (Privacy/Pay/Storage), INJ (DeFi, cadangan), STX (Infrastructure/L1-L2, cadangan), VET (Infrastructure/L1-L2, cadangan), SUN (DeFi, cadangan), XTZ (Infrastructure/L1-L2, cadangan), RUNE (DeFi, cadangan), AR (Privacy/Pay/Storage, cadangan), IOTA (DeFi, cadangan)
+  kategori: DeFi 14, Exchange/GameFi 5, Infrastructure/L1-L2 11, Large-Cap 10, Meme 2, Privacy/Pay/Storage 6, Stablecoin 2
+  Silhouette, shared space       mean -0.0261  95% CI [-0.0490, -0.0032]  sign  99.8%  W/T/L 4/5/11  Wilcoxon p 0.0054  Baseline better
+  Silhouette, DTW space          mean +0.0172  95% CI [-0.0006, +0.0351]  sign  97.1%  W/T/L 14/5/1  Wilcoxon p 0.0006  No significant difference
+  Davies–Bouldin, shared space   mean -0.3080  95% CI [-0.6397, +0.0236]  sign  96.5%  W/T/L 3/5/12  Wilcoxon p 0.0125  No significant difference
+  External ARI vs categories     mean +0.0160  95% CI [-0.0326, +0.0647]  sign  54.6%  W/T/L 10/5/5  Wilcoxon p 0.0946  No significant difference
+  forecasting: DTW-NN 48.9% | Euclidean-NN 52.0% | AR(1) 54.8% | causal majority 57.3% | persistence 42.2% | NIR (always-DOWN) 60.9%
+    DTW-NN vs euc_nn           -3.2 pp  95% CI [-7.4, -0.3]  DM -1.27 p 0.2107  No significant difference
+    DTW-NN vs persistence      +6.6 pp  95% CI [-6.2, +17.2]  DM +0.87 p 0.3862  No significant difference
+    DTW-NN vs causal_majority  -8.4 pp  95% CI [-20.2, +3.6]  DM -1.30 p 0.2010  No significant difference
+    DTW-NN vs ar1              -5.9 pp  95% CI [-16.6, +3.8]  DM -0.99 p 0.3289  No significant difference
+    DTW-NN vs nir              -12.0 pp  95% CI [-26.1, +3.0]  DM -1.43 p 0.1587  No significant difference
+  (86 detik)
+======================================================================================================================
+2022-23 | 2022-07-18..2023-07-17 | 50 koin, T = 364 return | BTC log-return +37.4% | median koin -18.6% | koin naik 40% -> BULL
+  dikeluarkan: -
+  pengganti (16): XLM (Large-Cap), HBAR (Infrastructure/L1-L2), QNT (Infrastructure/L1-L2), NEXO (Exchange/GameFi), MANA (Exchange/GameFi), SAND (Exchange/GameFi), DASH (Privacy/Pay/Storage), ICP (Infrastructure/L1-L2, cadangan), ETC (Infrastructure/L1-L2, cadangan), JST (DeFi, cadangan), INJ (DeFi, cadangan), STX (Infrastructure/L1-L2, cadangan), VET (Infrastructure/L1-L2, cadangan), RAY (DeFi, cadangan), SUN (DeFi, cadangan), XTZ (Infrastructure/L1-L2, cadangan)
+  kategori: DeFi 14, Exchange/GameFi 6, Infrastructure/L1-L2 13, Large-Cap 10, Meme 2, Privacy/Pay/Storage 5
+  Silhouette, shared space       mean -0.0067  95% CI [-0.0314, +0.0179]  sign  92.7%  W/T/L 7/0/13  Wilcoxon p 0.2958  No significant difference
+  Silhouette, DTW space          mean +0.0321  95% CI [+0.0069, +0.0573]  sign  93.9%  W/T/L 16/0/4  Wilcoxon p 0.0051  DTW better
+  Davies–Bouldin, shared space   mean -0.0124  95% CI [-0.4058, +0.3810]  sign  80.4%  W/T/L 8/0/12  Wilcoxon p 0.7089  No significant difference
+  External ARI vs categories     mean -0.0015  95% CI [-0.0497, +0.0466]  sign  44.4%  W/T/L 12/0/8  Wilcoxon p 0.4114  No significant difference
+  forecasting: DTW-NN 47.2% | Euclidean-NN 47.8% | AR(1) 47.2% | causal majority 48.0% | persistence 45.1% | NIR (always-UP) 52.0%
+    DTW-NN vs euc_nn           -0.6 pp  95% CI [-3.1, +1.0]  DM -0.87 p 0.3888  No significant difference
+    DTW-NN vs persistence      +2.1 pp  95% CI [-11.0, +12.0]  DM +0.33 p 0.7408  No significant difference
+    DTW-NN vs causal_majority  -0.8 pp  95% CI [-7.0, +4.3]  DM -0.22 p 0.8278  No significant difference
+    DTW-NN vs ar1              +0.0 pp  95% CI [-7.9, +7.6]  DM +0.01 p 0.9940  No significant difference
+    DTW-NN vs nir              -4.8 pp  95% CI [-26.7, +22.3]  DM -0.29 p 0.7710  No significant difference
+  (171 detik)
+======================================================================================================================
+2023-24 | 2023-07-18..2024-07-17 | 50 koin, T = 365 return | BTC log-return +76.9% | median koin +22.9% | koin naik 62% -> BULL
+  dikeluarkan: -
+  pengganti (11): XLM (Large-Cap), SUI (Infrastructure/L1-L2), NEXO (Exchange/GameFi), MANA (Exchange/GameFi), SAND (Exchange/GameFi), DASH (Privacy/Pay/Storage), HBAR (Infrastructure/L1-L2, cadangan), QNT (Infrastructure/L1-L2, cadangan), ICP (Infrastructure/L1-L2, cadangan), ETC (Infrastructure/L1-L2, cadangan), JST (DeFi, cadangan)
+  kategori: DeFi 11, Exchange/GameFi 6, Infrastructure/L1-L2 12, Large-Cap 10, Meme 4, Privacy/Pay/Storage 5, Stablecoin 2
+  Silhouette, shared space       mean -0.0657  95% CI [-0.1097, -0.0218]  sign  99.9%  W/T/L 4/0/16  Wilcoxon p 0.0015  Baseline better
+  Silhouette, DTW space          mean +0.0492  95% CI [+0.0183, +0.0801]  sign  97.5%  W/T/L 18/0/2  Wilcoxon p 0.0015  DTW better
+  Davies–Bouldin, shared space   mean -0.3360  95% CI [-0.7082, +0.0361]  sign  96.8%  W/T/L 5/0/15  Wilcoxon p 0.0152  No significant difference
+  External ARI vs categories     mean -0.0092  95% CI [-0.0624, +0.0441]  sign  44.4%  W/T/L 7/3/10  Wilcoxon p 0.2092  No significant difference
+  forecasting: DTW-NN 52.3% | Euclidean-NN 48.9% | AR(1) 39.5% | causal majority 47.0% | persistence 52.8% | NIR (always-DOWN) 68.9%
+    DTW-NN vs euc_nn           +3.4 pp  95% CI [+2.1, +6.0]  DM +2.92 p 0.0053  DTW-NN better
+    DTW-NN vs persistence      -0.5 pp  95% CI [-16.0, +7.2]  DM -0.06 p 0.9563  No significant difference
+    DTW-NN vs causal_majority  +5.3 pp  95% CI [-0.1, +8.6]  DM +2.08 p 0.0432  No significant difference
+    DTW-NN vs ar1              +12.8 pp  95% CI [+9.6, +18.0]  DM +4.52 p 0.0000  DTW-NN better
+    DTW-NN vs nir              -16.6 pp  95% CI [-32.4, -8.1]  DM -1.93 p 0.0597  No significant difference
+  (251 detik)
+======================================================================================================================
+2024-25 | 2024-07-18..2025-07-17 | 50 koin, T = 364 return | BTC log-return +61.6% | median koin -0.1% | koin naik 48% -> BULL
+  dikeluarkan: -
+  pengganti (9): XLM (Large-Cap), SUI (Infrastructure/L1-L2), FDUSD (Stablecoin), NEXO (Exchange/GameFi), MANA (Exchange/GameFi), SAND (Exchange/GameFi), DASH (Privacy/Pay/Storage), HBAR (Infrastructure/L1-L2, cadangan), QNT (Infrastructure/L1-L2, cadangan)
+  kategori: DeFi 10, Exchange/GameFi 6, Infrastructure/L1-L2 10, Large-Cap 10, Meme 6, Privacy/Pay/Storage 5, Stablecoin 3
+  Silhouette, shared space       mean -0.0416  95% CI [-0.0833, +0.0000]  sign  98.3%  W/T/L 0/4/16  Wilcoxon p 0.0004  No significant difference
+  Silhouette, DTW space          mean +0.0699  95% CI [+0.0296, +0.1101]  sign  93.7%  W/T/L 15/4/1  Wilcoxon p 0.0005  DTW better
+  Davies–Bouldin, shared space   mean -0.2010  95% CI [-0.4205, +0.0186]  sign  95.3%  W/T/L 2/4/14  Wilcoxon p 0.0083  No significant difference
+  External ARI vs categories     mean -0.0234  95% CI [-0.0629, +0.0161]  sign  88.2%  W/T/L 1/9/10  Wilcoxon p 0.0020  No significant difference
+  forecasting: DTW-NN 46.6% | Euclidean-NN 46.3% | AR(1) 52.2% | causal majority 53.2% | persistence 48.7% | NIR (always-DOWN) 53.6%
+    DTW-NN vs euc_nn           +0.3 pp  95% CI [-1.0, +1.6]  DM +0.52 p 0.6045  No significant difference
+    DTW-NN vs persistence      -2.1 pp  95% CI [-23.6, +16.0]  DM -0.17 p 0.8694  No significant difference
+    DTW-NN vs causal_majority  -6.6 pp  95% CI [-39.4, +19.8]  DM -0.30 p 0.7621  No significant difference
+    DTW-NN vs ar1              -5.6 pp  95% CI [-28.0, +12.0]  DM -0.39 p 0.7013  No significant difference
+    DTW-NN vs nir              -6.9 pp  95% CI [-47.1, +25.9]  DM -0.26 p 0.7957  No significant difference
+  (333 detik)
+======================================================================================================================
+2025-26 main (paper, CoinGecko) | 2025-07-18..2026-07-17 | 50 koin, T = 364 return | BTC log-return -63.1% | median koin -105.5% | koin naik 8% -> BEAR
+  dikeluarkan: -
+  kategori: DeFi 10, Exchange/GameFi 6, Infrastructure/L1-L2 8, Large-Cap 10, Meme 6, Privacy/Pay/Storage 5, Stablecoin 5
+  Silhouette, shared space       mean -0.0863  95% CI [-0.1266, -0.0460]  sign 100.0%  W/T/L 1/0/19  Wilcoxon p 0.0001  Baseline better
+  Silhouette, DTW space          mean +0.0270  95% CI [-0.0064, +0.0603]  sign  81.5%  W/T/L 15/0/5  Wilcoxon p 0.1004  No significant difference
+  Davies–Bouldin, shared space   mean -0.1028  95% CI [-0.4077, +0.2021]  sign  93.4%  W/T/L 6/0/14  Wilcoxon p 0.2043  No significant difference
+  External ARI vs categories     mean -0.0120  95% CI [-0.0465, +0.0225]  sign  76.4%  W/T/L 4/2/14  Wilcoxon p 0.0208  No significant difference
+  forecasting: DTW-NN 59.8% | Euclidean-NN 59.1% | AR(1) 59.1% | causal majority 58.2% | persistence 46.6% | NIR (always-DOWN) 59.9%
+    DTW-NN vs euc_nn           +0.7 pp  95% CI [-0.1, +1.6]  DM +1.38 p 0.1740  No significant difference
+    DTW-NN vs persistence      +13.2 pp  95% CI [+6.9, +24.7]  DM +2.53 p 0.0145  DTW-NN better
+    DTW-NN vs causal_majority  +1.6 pp  95% CI [+0.1, +2.8]  DM +2.48 p 0.0164  DTW-NN better
+    DTW-NN vs ar1              +0.7 pp  95% CI [-0.8, +2.2]  DM +1.06 p 0.2962  No significant difference
+    DTW-NN vs nir              -0.1 pp  95% CI [-4.0, +3.7]  DM -0.03 p 0.9744  No significant difference
+  (414 detik)
+======================================================================================================================
+2025-26 source check: Binance prices | 2025-07-18..2026-07-17 | 41 koin, T = 364 return | BTC log-return -62.4% | median koin -116.4% | koin naik 10% -> BEAR
+  dikeluarkan: maker, the-open-network
+  kategori: DeFi 9, Exchange/GameFi 3, Infrastructure/L1-L2 8, Large-Cap 9, Meme 6, Privacy/Pay/Storage 4, Stablecoin 2
+  Silhouette, shared space       mean -0.1158  95% CI [-0.1643, -0.0673]  sign  99.5%  W/T/L 0/4/16  Wilcoxon p 0.0004  Baseline better
+  Silhouette, DTW space          mean -0.0118  95% CI [-0.0302, +0.0067]  sign  47.1%  W/T/L 8/4/8  Wilcoxon p 0.4379  No significant difference
+  Davies–Bouldin, shared space   mean -0.8022  95% CI [-1.1274, -0.4770]  sign  99.6%  W/T/L 0/4/16  Wilcoxon p 0.0004  Baseline better
+  External ARI vs categories     mean -0.0093  95% CI [-0.0473, +0.0286]  sign  48.4%  W/T/L 5/7/8  Wilcoxon p 0.2439  No significant difference
+  forecasting: DTW-NN 59.8% | Euclidean-NN 59.2% | AR(1) 59.2% | causal majority 60.1% | persistence 47.2% | NIR (always-DOWN) 60.7%
+    DTW-NN vs euc_nn           +0.6 pp  95% CI [-0.9, +2.0]  DM +1.16 p 0.2515  No significant difference
+    DTW-NN vs persistence      +12.5 pp  95% CI [+5.5, +25.2]  DM +2.18 p 0.0341  DTW-NN better
+    DTW-NN vs causal_majority  -0.3 pp  95% CI [-2.7, +1.5]  DM -0.28 p 0.7838  No significant difference
+    DTW-NN vs ar1              +0.6 pp  95% CI [-2.2, +2.9]  DM +0.38 p 0.7054  No significant difference
+    DTW-NN vs nir              -0.9 pp  95% CI [-5.0, +2.8]  DM -0.37 p 0.7164  No significant difference
+  (492 detik)
+======================================================================================================================
+2025-26 source check: CoinGecko prices | 2025-07-18..2026-07-17 | 41 koin, T = 364 return | BTC log-return -63.1% | median koin -116.5% | koin naik 5% -> BEAR
+  dikeluarkan: crypto-com-chain, dai, frax, leo-token, maker, monero, okb, tether, the-open-network
+  kategori: DeFi 9, Exchange/GameFi 3, Infrastructure/L1-L2 8, Large-Cap 9, Meme 6, Privacy/Pay/Storage 4, Stablecoin 2
+  Silhouette, shared space       mean -0.0754  95% CI [-0.1127, -0.0380]  sign  98.5%  W/T/L 0/6/14  Wilcoxon p 0.0001  Baseline better
+  Silhouette, DTW space          mean -0.0097  95% CI [-0.0279, +0.0086]  sign  34.1%  W/T/L 5/6/9  Wilcoxon p 0.2676  No significant difference
+  Davies–Bouldin, shared space   mean -0.4587  95% CI [-0.7716, -0.1459]  sign  98.1%  W/T/L 1/6/13  Wilcoxon p 0.0031  Baseline better
+  External ARI vs categories     mean -0.0056  95% CI [-0.0404, +0.0293]  sign  48.6%  W/T/L 2/7/11  Wilcoxon p 0.1099  No significant difference
+  forecasting: DTW-NN 60.4% | Euclidean-NN 59.9% | AR(1) 59.9% | causal majority 60.0% | persistence 47.2% | NIR (always-DOWN) 60.7%
+    DTW-NN vs euc_nn           +0.5 pp  95% CI [-0.6, +1.8]  DM +1.42 p 0.1633  No significant difference
+    DTW-NN vs persistence      +13.2 pp  95% CI [+6.0, +25.7]  DM +2.29 p 0.0262  DTW-NN better
+    DTW-NN vs causal_majority  +0.4 pp  95% CI [-2.3, +2.5]  DM +0.29 p 0.7713  No significant difference
+    DTW-NN vs ar1              +0.5 pp  95% CI [-2.2, +2.5]  DM +0.38 p 0.7069  No significant difference
+    DTW-NN vs nir              -0.3 pp  95% CI [-4.8, +3.8]  DM -0.12 p 0.9054  No significant difference
+  (571 detik)
+======================================================================================================================
+GABUNGAN lima jendela tak tumpang tindih (2021-22; 2022-23; 2023-24; 2024-25; 2025-26 main (paper, CoinGecko))
+  uji adil: rata-rata tertimbang invers-varians selisih per jendela (SE dari setengah-sampel), 95% CI normal
+  Silhouette, shared space       pooled -0.0327  95% CI [-0.0465, -0.0189]  p 0.0000 | tanda per jendela: - - - - -
+  Silhouette, DTW space          pooled +0.0307  95% CI [+0.0190, +0.0424]  p 0.0000 | tanda per jendela: + + + + +
+  Davies–Bouldin, shared space   pooled -0.1950  95% CI [-0.3307, -0.0592]  p 0.0049 | tanda per jendela: - - - - -
+  External ARI vs categories     pooled -0.0083  95% CI [-0.0275, +0.0110]  p 0.4016 | tanda per jendela: + - - - -
+  forecasting: deret selisih hit per tanggal uji digabung (5 x 50 tanggal); varians = jumlah varians long-run per jendela
+    DTW-NN vs euc_nn           pooled +0.1 pp  95% CI [-0.9, +1.1]  p 0.7899 | per jendela: -3.2 -0.6 +3.4 +0.3 +0.7
+    DTW-NN vs persistence      pooled +3.9 pp  95% CI [-2.6, +10.3]  p 0.2388 | per jendela: +6.6 +2.1 -0.5 -2.1 +13.2
+    DTW-NN vs causal_majority  pooled -1.8 pp  95% CI [-9.6, +6.0]  p 0.6548 | per jendela: -8.4 -0.8 +5.3 -6.6 +1.6
+    DTW-NN vs ar1              pooled +0.4 pp  95% CI [-5.3, +6.1]  p 0.8869 | per jendela: -5.9 +0.0 +12.8 -5.6 +0.7
+    DTW-NN vs nir              pooled -8.1 pp  95% CI [-19.5, +3.4]  p 0.1664 | per jendela: -12.0 -4.8 -16.6 -6.9 -0.1
+exit r4 0

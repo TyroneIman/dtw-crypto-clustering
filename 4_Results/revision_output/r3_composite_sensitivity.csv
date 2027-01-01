@@ -1,0 +1,19 @@
+window,scheme,rho,top3,top3_same,top5_overlap,trx_rank,rho_p5,rho_p95,trx_top1,trx_top3,stab_min,stab_n1
+MAIN (50 coins),paper (0.30/0.25/0.20/0.15/0.10),0.9999999999999999,"TRX, TUSD, DAI",True,5.0,1.0,,,,,,
+MAIN (50 coins),tanpa stabilitas (dinormalisasi),0.9999999999999999,"TRX, TUSD, DAI",True,5.0,1.0,,,,,,
+MAIN (50 coins),bobot sama (5 komponen),0.9812725090036014,"USDT, TRX, DAI",False,4.0,2.0,,,,,,
+MAIN (50 coins),bobot sama tanpa stabilitas,0.9812725090036014,"USDT, TRX, DAI",False,4.0,2.0,,,,,,
+MAIN (50 coins),hanya risk_inv,0.8543097238895558,"USDT, TUSD, USDC",False,4.0,5.0,,,,,,
+MAIN (50 coins),hanya sharpe_norm,0.2717406962785114,"ZEC, OKB, LEO",False,1.0,5.0,,,,,,
+MAIN (50 coins),hanya recovery_norm,0.9330612244897959,"DAI, USDC, USDT",False,4.0,7.0,,,,,,
+MAIN (50 coins),hanya liquidity_norm,0.44912364945978384,"BTC, USDT, ETH",False,1.0,9.0,,,,,,
+MAIN (50 coins),"Dirichlet(1,...,1) x 10000",0.9427611044417766,,0.1009,3.1074,,0.592408163265306,0.99078031212485,0.2068,0.4815,1.0,50.0
+ROBUSTNESS (49 coins),paper (0.30/0.25/0.20/0.15/0.10),0.9999999999999999,"TRX, TUSD, DAI",True,5.0,1.0,,,,,,
+ROBUSTNESS (49 coins),tanpa stabilitas (dinormalisasi),0.9775510204081632,"TRX, TUSD, DAI",True,3.0,1.0,,,,,,
+ROBUSTNESS (49 coins),bobot sama (5 komponen),0.9787755102040816,"TRX, DAI, BTC",False,4.0,1.0,,,,,,
+ROBUSTNESS (49 coins),bobot sama tanpa stabilitas,0.9597959183673468,"USDT, TRX, DAI",False,4.0,2.0,,,,,,
+ROBUSTNESS (49 coins),hanya risk_inv,0.8730612244897958,"USDT, TUSD, DAI",False,2.0,6.0,,,,,,
+ROBUSTNESS (49 coins),hanya sharpe_norm,0.2483673469387755,"ZEC, TRX, OKB",False,2.0,2.0,,,,,,
+ROBUSTNESS (49 coins),hanya recovery_norm,0.8810204081632652,"DAI, USDC, USDT",False,2.0,7.0,,,,,,
+ROBUSTNESS (49 coins),hanya liquidity_norm,0.4651020408163265,"BTC, USDT, ETH",False,1.0,9.0,,,,,,
+ROBUSTNESS (49 coins),"Dirichlet(1,...,1) x 10000",0.8980102040816325,,0.1929,3.0814,,0.5723418367346937,0.975,0.2353,0.5632,0.3333333333333333,46.0

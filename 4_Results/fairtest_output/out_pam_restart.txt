@@ -1,0 +1,30 @@
+n=50 koin | T=364 | kategori=7
+
+PAM alternating, 50 restart seeded per (metrik, K); partisi = best-cost.
+ K |  DTW ari sizes                |  Euc ari sizes                | Pear ari sizes                | menang
+----------------------------------------------------------------------------------------------------------------------
+ 2 |   0.0342 [31, 19]             |   0.0306 [33, 17]             |   0.0306 [33, 17]             | DTW
+ 3 |   0.0378 [31, 17, 2]          |   0.0507 [33, 14, 3]          |   0.0507 [33, 14, 3]          | seri
+ 4 |   0.0734 [22, 15, 12, 1]      |   0.0640 [32, 14, 3, 1]       |   0.0640 [32, 14, 3, 1]       | DTW
+ 5 |   0.0607 [27, 14, 6, 2, 1]    |   0.0584 [32, 14, 2, 1, 1]    |   0.0601 [31, 13, 3, 2, 1]    | DTW
+ 6 |   0.0748 [21, 11, 11, 4, 2, 1] |   0.1695 [18, 16, 11, 3, 1, 1] |   0.1642 [23, 12, 10, 3, 1, 1] | Euclidean
+ 7 |   0.1164 [20, 13, 10, 4, 1, 1, 1] |   0.1251 [26, 13, 6, 2, 1, 1, 1] |   0.1251 [26, 13, 6, 2, 1, 1, 1] | seri
+ 8 |   0.0466 [27, 11, 4, 3, 2, 1, 1, 1] |   0.1565 [18, 16, 10, 2, 1, 1, 1, 1] |   0.1565 [18, 16, 10, 2, 1, 1, 1, 1] | seri
+
+sil_common (ruang bersama) pada partisi best-cost:
+  K=2: DTW=0.1130  Euc=0.1082  Pear=0.1082
+  K=3: DTW=0.1007  Euc=0.0872  Pear=0.0872
+  K=4: DTW=-0.0125  Euc=0.0939  Pear=0.0939
+  K=5: DTW=0.0712  Euc=0.0974  Pear=0.0831
+  K=6: DTW=-0.0318  Euc=0.0227  Pear=0.0052
+  K=7: DTW=-0.0420  Euc=-0.0230  Pear=-0.0230
+  K=8: DTW=0.0678  Euc=0.0191  Pear=0.0191
+
+Kemenangan ari_cat lintas K=2..8: {'DTW': 3, 'Euclidean': 1, 'Pearson': 0, 'seri': 3}
+Catatan metode: alternating-PAM (Voronoi) best-of-50-restart; cost dioptimalkan di matriks jarak
+masing-masing metrik (adil), penilaian lintas-metrik hanya lewat indeks berbasis partisi.
+
+CATATAN INTERPRETASI: baris "seri" = Euclidean & Pearson seri SATU SAMA LAIN sambil MENGALAHKAN DTW.
+Skor benar lintas K=2..8: DTW 3 kemenangan (margin <=0.0094), baseline 4 kemenangan (termasuk dua terbesar:
+K=6 +0.095 dan K=8 +0.110). ARI tertinggi seluruh studi = Euclidean K=6 0.1695; plafon DTW = 0.1164 (K=7).
+Kesimpulan: sinyal pro-DTW k-medoids TIDAK bertahan di bawah kontrol inisialisasi.

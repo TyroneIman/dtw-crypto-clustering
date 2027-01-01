@@ -1,0 +1,4 @@
+metric,shape,min_distance,max_distance
+DTW,"(50, 50)",0.0,22.472058628105845
+Euclidean,"(50, 50)",0.0,28.678579379019634
+Pearson_1_minus_r,"(50, 50)",0.0,1.1297540043938614

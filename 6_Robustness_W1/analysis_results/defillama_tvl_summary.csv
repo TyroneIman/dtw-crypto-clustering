@@ -1,0 +1,11 @@
+coin_id,symbol,coin_name,category,included_in_model,has_tvl_column,tvl_days,tvl_min_date,tvl_max_date,defillama_slug,tvl_source_url,tvl_value_scope,tvl_validation_note
+uniswap,UNI,Uniswap,DeFi,True,True,365,2025-06-13,2026-06-12,uniswap,https://api.llama.fi/tvl/uniswap,,OK
+aave,AAVE,Aave,DeFi,True,True,365,2025-06-13,2026-06-12,aave-v3,https://api.llama.fi/tvl/aave-v3,,OK
+curve-dao-token,CRV,Curve DAO Token,DeFi,True,True,365,2025-06-13,2026-06-12,curve-dex,https://defillama.com/protocol/curve-dex,,OK
+maker,MKR,Maker,DeFi,True,True,365,2025-06-13,2026-06-12,makerdao,https://api.llama.fi/tvl/makerdao,,OK
+compound-governance-token,COMP,Compound,DeFi,True,True,365,2025-06-13,2026-06-12,compound-finance,https://defillama.com/protocol/compound-finance,,OK
+lido-dao,LDO,Lido DAO,DeFi,True,True,365,2025-06-13,2026-06-12,lido,https://api.llama.fi/tvl/lido,,OK
+pancakeswap-token,CAKE,PancakeSwap,DeFi,True,True,365,2025-06-13,2026-06-12,pancakeswap,https://api.llama.fi/tvl/pancakeswap,,OK
+havven,SNX,Synthetix,DeFi,True,True,365,2025-06-13,2026-06-12,synthetix,https://defillama.com/protocol/synthetix,,OK
+sushi,SUSHI,Sushi,DeFi,True,True,365,2025-06-13,2026-06-12,sushiswap,https://defillama.com/protocol/sushiswap,,OK
+1inch,1INCH,1inch,DeFi,True,True,365,2025-06-13,2026-06-12,1inch,https://defillama.com/protocol/1inch,,OK

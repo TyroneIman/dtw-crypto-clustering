@@ -1,0 +1,389 @@
+====================================================================================================
+EKSPERIMEN 4 — SENSITIVITAS SAKOE-CHIBA BAND
+====================================================================================================
+X shape (coins x T) : (50, 364)
+NaN in X            : 0
+n coins             : 50
+n categories        : 7  -> ['DeFi', 'Exchange/GameFi', 'Infrastructure/L1-L2', 'Large-Cap', 'Meme', 'Privacy/Pay/Storage', 'Stablecoin']
+category sizes      : {'DeFi': 10, 'Exchange/GameFi': 6, 'Infrastructure/L1-L2': 8, 'Large-Cap': 10, 'Meme': 6, 'Privacy/Pay/Storage': 5, 'Stablecoin': 5}
+
+----------------------------------------------------------------------------------------------------
+BUILDING DISTANCE MATRICES (all on the SAME X)
+----------------------------------------------------------------------------------------------------
+  DTW sakoe_chiba band=2%  radius=  7 days ... 
+  DTW sakoe_chiba band=5%  radius= 18 days ... 
+  DTW sakoe_chiba band=10%  radius= 36 days ... 
+  DTW sakoe_chiba band=15%  radius= 54 days ... 
+  DTW sakoe_chiba band=20%  radius= 72 days ... 
+  DTW sakoe_chiba band=30%  radius=109 days ... 
+  DTW full (no constraint) ...
+
+SANITY: rows of X are z-scored (max|mean|=5.37e-17, sd in [1.000000,1.000000])
+        => D_euc == sqrt(2T*(1-corr)) exactly; max deviation = 2.842e-14
+        => euclidean and pearson are the SAME ordering, not two independent baselines.
+
+radius per band (T=364): 2%->7d, 5%->18d, 10%->36d, 15%->54d, 20%->72d, 30%->109d, full->unconstrained
+
+====================================================================================================
+FULL RESULTS — sil_own (metric's OWN D, NOT comparable across metrics)
+               sil_common / dbi_common / ari_cat (shared X, COMPARABLE)
+====================================================================================================
+
+### LINKAGE = AVERAGE
+metric        rad  K sizes                sil_own  sil_common  dbi_common   ari_cat
+----------------------------------------------------------------------------------------------------
+dtw_2pct        7  2 49/1                  0.3254      0.3254      0.5269    0.0053
+dtw_2pct        7  3 48/1/1                0.3165      0.2928      0.5416    0.0128
+dtw_2pct        7  4 47/1/1/1              0.2776      0.2525      0.5581    0.0163
+dtw_2pct        7  5 46/1/1/1/1            0.2622      0.2207      0.5710    0.0219
+dtw_2pct        7  6 45/1/1/1/1/1          0.2067      0.2299      0.5494    0.0321
+----------------------------------------------------------------------------------------------------
+dtw_5pct       18  2 49/1                  0.3096      0.3254      0.5269    0.0053
+dtw_5pct       18  3 48/1/1                0.3008      0.2928      0.5416    0.0128
+dtw_5pct       18  4 47/1/1/1              0.2605      0.2198      0.5807    0.0163
+dtw_5pct       18  5 46/1/1/1/1            0.2488      0.2207      0.5710    0.0219
+dtw_5pct       18  6 45/1/1/1/1/1          0.1829      0.2299      0.5430    0.0321
+----------------------------------------------------------------------------------------------------
+dtw_10pct      36  2 49/1                  0.2954      0.2864      0.5695    0.0053
+dtw_10pct      36  3 48/1/1                0.2568      0.2115      0.6220    0.0087
+dtw_10pct      36  4 46/2/1/1              0.2552      0.2224      1.0272    0.0216
+dtw_10pct      36  5 46/1/1/1/1            0.2320      0.2207      0.5710    0.0219
+dtw_10pct      36  6 45/1/1/1/1/1          0.1814      0.2299      0.5494    0.0321
+----------------------------------------------------------------------------------------------------
+dtw_15pct      54  2 47/3                  0.2671      0.2924      1.7756    0.0175
+dtw_15pct      54  3 47/2/1                0.2490      0.2743      1.1819    0.0160
+dtw_15pct      54  4 45/2/2/1              0.2116      0.1598      1.4479    0.0157
+dtw_15pct      54  5 45/2/1/1/1            0.1993      0.1591      1.0750    0.0160
+dtw_15pct      54  6 44/2/1/1/1/1          0.1779      0.1689      0.9638    0.0260
+----------------------------------------------------------------------------------------------------
+dtw_20pct      72  2 49/1                  0.2495      0.2864      0.5695    0.0053
+dtw_20pct      72  3 47/2/1                0.2124      0.2984      1.1134    0.0244
+dtw_20pct      72  4 45/2/2/1              0.2032      0.1632      1.4265    0.0224
+dtw_20pct      72  5 43/2/2/2/1            0.1896      0.1790      1.3609    0.0406
+dtw_20pct      72  6 43/2/2/1/1/1          0.1770      0.1768      1.1197    0.0409
+----------------------------------------------------------------------------------------------------
+dtw_30pct     109  2 48/2                  0.2075      0.3256      1.3904    0.0145
+dtw_30pct     109  3 46/2/2                0.2020      0.1574      1.7290    0.0126
+dtw_30pct     109  4 44/2/2/2              0.1914      0.1638      1.6597    0.0277
+dtw_30pct     109  5 42/2/2/2/2            0.1853      0.1806      1.5626    0.0462
+dtw_30pct     109  6 42/2/2/2/1/1          0.1745      0.1786      1.2751    0.0466
+----------------------------------------------------------------------------------------------------
+dtw_full        -  2 46/4                  0.2092      0.2467      2.2304    0.0113
+dtw_full        -  3 46/2/2                0.2002      0.1574      1.7290    0.0126
+dtw_full        -  4 43/3/2/2              0.1863      0.1721      1.7268    0.0423
+dtw_full        -  5 42/3/2/2/1            0.1788      0.1777      1.5131    0.0483
+dtw_full        -  6 42/2/2/2/1/1          0.1718      0.1786      1.2751    0.0466
+----------------------------------------------------------------------------------------------------
+euclidean       -  2 49/1                  0.3254      0.3254      0.5269    0.0053
+euclidean       -  3 46/3/1                0.3316      0.3316      1.1371    0.0405
+euclidean       -  4 46/2/1/1              0.3119      0.3119      0.8342    0.0368
+euclidean       -  5 44/2/2/1/1            0.3035      0.3035      0.9387    0.0560
+euclidean       -  6 44/2/1/1/1/1          0.3018      0.3018      0.7448    0.0541
+----------------------------------------------------------------------------------------------------
+pearson         -  2 49/1                  0.5109      0.3254      0.5269    0.0053
+pearson         -  3 46/3/1                0.5234      0.3316      1.1371    0.0405
+pearson         -  4 46/2/1/1              0.4959      0.3119      0.8342    0.0368
+pearson         -  5 44/2/2/1/1            0.4868      0.3035      0.9387    0.0560
+pearson         -  6 44/2/1/1/1/1          0.4835      0.3018      0.7448    0.0541
+----------------------------------------------------------------------------------------------------
+
+### LINKAGE = COMPLETE
+metric        rad  K sizes                sil_own  sil_common  dbi_common   ari_cat
+----------------------------------------------------------------------------------------------------
+dtw_2pct        7  2 48/2                  0.3257      0.3092      1.4495    0.0145
+dtw_2pct        7  3 48/1/1                0.3165      0.2928      0.5416    0.0128
+dtw_2pct        7  4 47/1/1/1              0.2666      0.2198      0.5807    0.0163
+dtw_2pct        7  5 46/1/1/1/1            0.2622      0.2207      0.5710    0.0219
+dtw_2pct        7  6 39/7/1/1/1/1          0.1550      0.2091      1.3957    0.0513
+----------------------------------------------------------------------------------------------------
+dtw_5pct       18  2 46/4                  0.2679      0.2986      1.8553    0.0308
+dtw_5pct       18  3 46/3/1                0.2557      0.2939      1.3473    0.0275
+dtw_5pct       18  4 45/3/1/1              0.2500      0.2303      1.1813    0.0333
+dtw_5pct       18  5 45/2/1/1/1            0.2253      0.2341      0.8422    0.0318
+dtw_5pct       18  6 31/14/2/1/1/1         0.0942      0.1071      1.6416    0.0685
+----------------------------------------------------------------------------------------------------
+dtw_10pct      36  2 46/4                  0.2559      0.2986      1.8553    0.0308
+dtw_10pct      36  3 46/3/1                0.2422      0.2939      1.3473    0.0275
+dtw_10pct      36  4 45/3/1/1              0.2403      0.2303      1.1813    0.0333
+dtw_10pct      36  5 45/2/1/1/1            0.2143      0.2341      0.8422    0.0318
+dtw_10pct      36  6 40/5/2/1/1/1          0.1150      0.1318      1.5376    0.0337
+----------------------------------------------------------------------------------------------------
+dtw_15pct      54  2 46/4                  0.2459      0.2986      1.8553    0.0308
+dtw_15pct      54  3 45/4/1                0.2339      0.2312      1.4848    0.0368
+dtw_15pct      54  4 45/3/1/1              0.2199      0.2332      1.1381    0.0333
+dtw_15pct      54  5 45/2/1/1/1            0.1946      0.2341      0.8422    0.0318
+dtw_15pct      54  6 39/6/2/1/1/1          0.1181      0.1462      1.6805    0.0368
+----------------------------------------------------------------------------------------------------
+dtw_20pct      72  2 49/1                  0.2598      0.2085      0.6658    0.0034
+dtw_20pct      72  3 43/6/1                0.2010      0.2390      1.6376    0.0602
+dtw_20pct      72  4 43/4/2/1              0.1968      0.2414      1.4928    0.0536
+dtw_20pct      72  5 38/5/4/2/1            0.1191      0.1073      2.1358    0.0500
+dtw_20pct      72  6 38/5/2/2/2/1          0.1194      0.1080      1.9025    0.0489
+----------------------------------------------------------------------------------------------------
+dtw_30pct     109  2 49/1                  0.2522      0.2085      0.6658    0.0034
+dtw_30pct     109  3 43/6/1                0.1954      0.2390      1.6376    0.0602
+dtw_30pct     109  4 43/4/2/1              0.1907      0.2414      1.4928    0.0536
+dtw_30pct     109  5 38/5/4/2/1            0.1186      0.1073      2.1358    0.0500
+dtw_30pct     109  6 38/5/2/2/2/1          0.1197      0.1080      1.9025    0.0489
+----------------------------------------------------------------------------------------------------
+dtw_full        -  2 49/1                  0.2444      0.2085      0.6658    0.0034
+dtw_full        -  3 44/5/1                0.1921      0.2310      1.6538    0.0415
+dtw_full        -  4 44/3/2/1              0.1805      0.2311      1.4518    0.0390
+dtw_full        -  5 29/15/3/2/1           0.0988      0.1010      2.1563    0.0789
+dtw_full        -  6 29/10/5/3/2/1         0.1005      0.0949      2.2481    0.0721
+----------------------------------------------------------------------------------------------------
+euclidean       -  2 46/4                  0.3334      0.3334      1.6268    0.0460
+euclidean       -  3 46/3/1                0.3316      0.3316      1.1371    0.0405
+euclidean       -  4 44/3/2/1              0.3048      0.3048      1.1762    0.0600
+euclidean       -  5 44/2/2/1/1            0.3035      0.3035      0.9387    0.0560
+euclidean       -  6 42/2/2/2/1/1          0.2502      0.2502      1.0424    0.0742
+----------------------------------------------------------------------------------------------------
+pearson         -  2 46/4                  0.5242      0.3334      1.6268    0.0460
+pearson         -  3 46/3/1                0.5234      0.3316      1.1371    0.0405
+pearson         -  4 44/3/2/1              0.4893      0.3048      1.1762    0.0600
+pearson         -  5 44/2/2/1/1            0.4868      0.3035      0.9387    0.0560
+pearson         -  6 42/2/2/2/1/1          0.4125      0.2502      1.0424    0.0742
+----------------------------------------------------------------------------------------------------
+
+====================================================================================================
+DEGENERATE PARTITIONS (>=1 cluster of size 1)
+====================================================================================================
+  dtw_2pct     average  K=2  sizes=49/1  (1 singleton cluster(s))
+  dtw_2pct     average  K=3  sizes=48/1/1  (2 singleton cluster(s))
+  dtw_2pct     average  K=4  sizes=47/1/1/1  (3 singleton cluster(s))
+  dtw_2pct     average  K=5  sizes=46/1/1/1/1  (4 singleton cluster(s))
+  dtw_2pct     average  K=6  sizes=45/1/1/1/1/1  (5 singleton cluster(s))
+  dtw_2pct     complete K=3  sizes=48/1/1  (2 singleton cluster(s))
+  dtw_2pct     complete K=4  sizes=47/1/1/1  (3 singleton cluster(s))
+  dtw_2pct     complete K=5  sizes=46/1/1/1/1  (4 singleton cluster(s))
+  dtw_2pct     complete K=6  sizes=39/7/1/1/1/1  (4 singleton cluster(s))
+  dtw_5pct     average  K=2  sizes=49/1  (1 singleton cluster(s))
+  dtw_5pct     average  K=3  sizes=48/1/1  (2 singleton cluster(s))
+  dtw_5pct     average  K=4  sizes=47/1/1/1  (3 singleton cluster(s))
+  dtw_5pct     average  K=5  sizes=46/1/1/1/1  (4 singleton cluster(s))
+  dtw_5pct     average  K=6  sizes=45/1/1/1/1/1  (5 singleton cluster(s))
+  dtw_5pct     complete K=3  sizes=46/3/1  (1 singleton cluster(s))
+  dtw_5pct     complete K=4  sizes=45/3/1/1  (2 singleton cluster(s))
+  dtw_5pct     complete K=5  sizes=45/2/1/1/1  (3 singleton cluster(s))
+  dtw_5pct     complete K=6  sizes=31/14/2/1/1/1  (3 singleton cluster(s))
+  dtw_10pct    average  K=2  sizes=49/1  (1 singleton cluster(s))
+  dtw_10pct    average  K=3  sizes=48/1/1  (2 singleton cluster(s))
+  dtw_10pct    average  K=4  sizes=46/2/1/1  (2 singleton cluster(s))
+  dtw_10pct    average  K=5  sizes=46/1/1/1/1  (4 singleton cluster(s))
+  dtw_10pct    average  K=6  sizes=45/1/1/1/1/1  (5 singleton cluster(s))
+  dtw_10pct    complete K=3  sizes=46/3/1  (1 singleton cluster(s))
+  dtw_10pct    complete K=4  sizes=45/3/1/1  (2 singleton cluster(s))
+  dtw_10pct    complete K=5  sizes=45/2/1/1/1  (3 singleton cluster(s))
+  dtw_10pct    complete K=6  sizes=40/5/2/1/1/1  (3 singleton cluster(s))
+  dtw_15pct    average  K=3  sizes=47/2/1  (1 singleton cluster(s))
+  dtw_15pct    average  K=4  sizes=45/2/2/1  (1 singleton cluster(s))
+  dtw_15pct    average  K=5  sizes=45/2/1/1/1  (3 singleton cluster(s))
+  dtw_15pct    average  K=6  sizes=44/2/1/1/1/1  (4 singleton cluster(s))
+  dtw_15pct    complete K=3  sizes=45/4/1  (1 singleton cluster(s))
+  dtw_15pct    complete K=4  sizes=45/3/1/1  (2 singleton cluster(s))
+  dtw_15pct    complete K=5  sizes=45/2/1/1/1  (3 singleton cluster(s))
+  dtw_15pct    complete K=6  sizes=39/6/2/1/1/1  (3 singleton cluster(s))
+  dtw_20pct    average  K=2  sizes=49/1  (1 singleton cluster(s))
+  dtw_20pct    average  K=3  sizes=47/2/1  (1 singleton cluster(s))
+  dtw_20pct    average  K=4  sizes=45/2/2/1  (1 singleton cluster(s))
+  dtw_20pct    average  K=5  sizes=43/2/2/2/1  (1 singleton cluster(s))
+  dtw_20pct    average  K=6  sizes=43/2/2/1/1/1  (3 singleton cluster(s))
+  dtw_20pct    complete K=2  sizes=49/1  (1 singleton cluster(s))
+  dtw_20pct    complete K=3  sizes=43/6/1  (1 singleton cluster(s))
+  dtw_20pct    complete K=4  sizes=43/4/2/1  (1 singleton cluster(s))
+  dtw_20pct    complete K=5  sizes=38/5/4/2/1  (1 singleton cluster(s))
+  dtw_20pct    complete K=6  sizes=38/5/2/2/2/1  (1 singleton cluster(s))
+  dtw_30pct    average  K=6  sizes=42/2/2/2/1/1  (2 singleton cluster(s))
+  dtw_30pct    complete K=2  sizes=49/1  (1 singleton cluster(s))
+  dtw_30pct    complete K=3  sizes=43/6/1  (1 singleton cluster(s))
+  dtw_30pct    complete K=4  sizes=43/4/2/1  (1 singleton cluster(s))
+  dtw_30pct    complete K=5  sizes=38/5/4/2/1  (1 singleton cluster(s))
+  dtw_30pct    complete K=6  sizes=38/5/2/2/2/1  (1 singleton cluster(s))
+  dtw_full     average  K=5  sizes=42/3/2/2/1  (1 singleton cluster(s))
+  dtw_full     average  K=6  sizes=42/2/2/2/1/1  (2 singleton cluster(s))
+  dtw_full     complete K=2  sizes=49/1  (1 singleton cluster(s))
+  dtw_full     complete K=3  sizes=44/5/1  (1 singleton cluster(s))
+  dtw_full     complete K=4  sizes=44/3/2/1  (1 singleton cluster(s))
+  dtw_full     complete K=5  sizes=29/15/3/2/1  (1 singleton cluster(s))
+  dtw_full     complete K=6  sizes=29/10/5/3/2/1  (1 singleton cluster(s))
+  euclidean    average  K=2  sizes=49/1  (1 singleton cluster(s))
+  euclidean    average  K=3  sizes=46/3/1  (1 singleton cluster(s))
+  euclidean    average  K=4  sizes=46/2/1/1  (2 singleton cluster(s))
+  euclidean    average  K=5  sizes=44/2/2/1/1  (2 singleton cluster(s))
+  euclidean    average  K=6  sizes=44/2/1/1/1/1  (4 singleton cluster(s))
+  euclidean    complete K=3  sizes=46/3/1  (1 singleton cluster(s))
+  euclidean    complete K=4  sizes=44/3/2/1  (1 singleton cluster(s))
+  euclidean    complete K=5  sizes=44/2/2/1/1  (2 singleton cluster(s))
+  euclidean    complete K=6  sizes=42/2/2/2/1/1  (2 singleton cluster(s))
+  pearson      average  K=2  sizes=49/1  (1 singleton cluster(s))
+  pearson      average  K=3  sizes=46/3/1  (1 singleton cluster(s))
+  pearson      average  K=4  sizes=46/2/1/1  (2 singleton cluster(s))
+  pearson      average  K=5  sizes=44/2/2/1/1  (2 singleton cluster(s))
+  pearson      average  K=6  sizes=44/2/1/1/1/1  (4 singleton cluster(s))
+  pearson      complete K=3  sizes=46/3/1  (1 singleton cluster(s))
+  pearson      complete K=4  sizes=44/3/2/1  (1 singleton cluster(s))
+  pearson      complete K=5  sizes=44/2/2/1/1  (2 singleton cluster(s))
+  pearson      complete K=6  sizes=42/2/2/2/1/1  (2 singleton cluster(s))
+  TOTAL: 76 of 90 configurations are degenerate.
+
+====================================================================================================
+(a) DOES ANY BAND MAKE DTW BEAT THE BASELINES?
+====================================================================================================
+
+BEST-CASE per metric (max over linkage x K), on COMPARABLE indices:
+metric        best sil_common @cfg                best ari_cat @cfg                best dbi_common @cfg              
+----------------------------------------------------------------------------------------------------------------------
+dtw_2pct               0.3254 aver/K=2                  0.0513 comp/K=6                     0.5269 aver/K=2          
+dtw_5pct               0.3254 aver/K=2                  0.0685 comp/K=6                     0.5269 aver/K=2          
+dtw_10pct              0.2986 comp/K=2                  0.0337 comp/K=6                     0.5494 aver/K=6          
+dtw_15pct              0.2986 comp/K=2                  0.0368 comp/K=3                     0.8422 comp/K=5          
+dtw_20pct              0.2984 aver/K=3                  0.0602 comp/K=3                     0.5695 aver/K=2          
+dtw_30pct              0.3256 aver/K=2                  0.0602 comp/K=3                     0.6658 comp/K=2          
+dtw_full               0.2467 aver/K=2                  0.0789 comp/K=5                     0.6658 comp/K=2          
+euclidean              0.3334 comp/K=2                  0.0742 comp/K=6                     0.5269 aver/K=2          
+pearson                0.3334 comp/K=2                  0.0742 comp/K=6                     0.5269 aver/K=2          
+
+Baseline best-of (euclidean, pearson): sil_common=0.3334  ari_cat=0.0742  dbi_common=0.5269 (lower better)
+
+VERDICT per DTW band (best-case DTW vs best-case baseline):
+band          sil_common     vs bl   win?   ari_cat     vs bl   win?  dbi_common     vs bl   win?
+----------------------------------------------------------------------------------------------------------
+dtw_2pct          0.3254   -0.0081     no    0.0513   -0.0229     no      0.5269   +0.0000     no
+dtw_5pct          0.3254   -0.0081     no    0.0685   -0.0057     no      0.5269   +0.0000     no
+dtw_10pct         0.2986   -0.0348     no    0.0337   -0.0405     no      0.5494   +0.0225     no
+dtw_15pct         0.2986   -0.0348     no    0.0368   -0.0374     no      0.8422   +0.3153     no
+dtw_20pct         0.2984   -0.0351     no    0.0602   -0.0140     no      0.5695   +0.0426     no
+dtw_30pct         0.3256   -0.0078     no    0.0602   -0.0140     no      0.6658   +0.1389     no
+dtw_full          0.2467   -0.0868     no    0.0789   +0.0047    YES      0.6658   +0.1389     no
+
+HEAD-TO-HEAD, matched config (same linkage & K) — count of DTW wins over EUCLIDEAN:
+band           sil_common W-L    ari_cat W-L   dbi_common W-L /10 configs
+--------------------------------------------------------------------------------
+dtw_2pct                 0-10           0-10              8-2
+dtw_5pct                 0-10           0-10              5-5
+dtw_10pct                0-10           0-10              4-6
+dtw_15pct                0-10            1-9              2-8
+dtw_20pct                0-10            1-9              2-8
+dtw_30pct                 1-9            2-8              1-9
+dtw_full                 0-10            4-6              1-9
+
+====================================================================================================
+(a2) ROBUSTNESS: same verdict using ONLY NON-DEGENERATE partitions (no singleton cluster)
+====================================================================================================
+Rationale: most best-case rows above are degenerate (e.g. 48/1, 47/1/1). A singleton
+cluster inflates silhouette/DBI without describing any real structure, so the
+'best-case' comparison can be decided by an artifact. Here we drop every config with a
+cluster of size 1 and recompute the best case.
+
+Non-degenerate configs surviving: 14 of 90
+
+metric       n_cfg  best sil_common @cfg            best ari_cat @cfg            best dbi_common @cfg          
+----------------------------------------------------------------------------------------------------------
+dtw_2pct         1           0.3092 comp/K=2              0.0145 comp/K=2                 1.4495 comp/K=2      
+dtw_5pct         1           0.2986 comp/K=2              0.0308 comp/K=2                 1.8553 comp/K=2      
+dtw_10pct        1           0.2986 comp/K=2              0.0308 comp/K=2                 1.8553 comp/K=2      
+dtw_15pct        2           0.2986 comp/K=2              0.0308 comp/K=2                 1.7756 aver/K=2      
+dtw_20pct        0   (no non-degenerate configuration)
+dtw_30pct        4           0.3256 aver/K=2              0.0462 aver/K=5                 1.3904 aver/K=2      
+dtw_full         3           0.2467 aver/K=2              0.0423 aver/K=4                 1.7268 aver/K=4      
+euclidean        1           0.3334 comp/K=2              0.0460 comp/K=2                 1.6268 comp/K=2      
+pearson          1           0.3334 comp/K=2              0.0460 comp/K=2                 1.6268 comp/K=2      
+
+Baseline best-of (non-degenerate): sil_common=0.3334  ari_cat=0.0460  dbi_common=1.6268
+
+band          sil_common   win?   ari_cat   win?  dbi_common   win?
+----------------------------------------------------------------------
+dtw_2pct          0.3092     no    0.0145     no      1.4495    YES
+dtw_5pct          0.2986     no    0.0308     no      1.8553     no
+dtw_10pct         0.2986     no    0.0308     no      1.8553     no
+dtw_15pct         0.2986     no    0.0308     no      1.7756     no
+dtw_20pct      (no non-degenerate configuration)
+dtw_30pct         0.3256     no    0.0462    YES      1.3904    YES
+dtw_full          0.2467     no    0.0423     no      1.7268     no
+
+====================================================================================================
+(b) DOES DTW CONVERGE TO EUCLIDEAN AS THE BAND SHRINKS?
+====================================================================================================
+Test: correlation of the off-diagonal distance vectors D_dtw(band) vs D_euc.
+At radius=0 DTW is EXACTLY Euclidean-on-squared-diffs (sqrt of SSD) -> corr must be 1.
+
+config                  radius   pearson r   spearman r  max|dtw-euc|  mean dtw/euc
+------------------------------------------------------------------------------------------
+dtw sakoe r=0                0    1.000000     1.000000      0.000000      1.000000
+dtw sakoe r=1                1    0.974179     0.982657      7.436398      0.871812
+dtw sakoe r=2                2    0.948201     0.969557     11.593966      0.834769
+dtw sakoe r=4                4    0.930268     0.957943     12.312121      0.807025
+dtw band 2%                  7    0.910081     0.947316     13.901256      0.787958
+dtw band 5%                 18    0.898111     0.938254     14.631188      0.770533
+dtw band 10%                36    0.895298     0.937326     14.631188      0.762240
+dtw band 15%                54    0.897455     0.935802     14.631188      0.758363
+dtw band 20%                72    0.896635     0.933953     14.631188      0.754479
+dtw band 30%               109    0.898506     0.933536     14.631188      0.752255
+dtw full                     -    0.901496     0.933241     14.631188      0.750805
+
+Monotonicity check (pearson r vs radius, ascending radius):
+   radius=  0  pearson_r=1.000000
+   radius=  1  pearson_r=0.974179
+   radius=  2  pearson_r=0.948201
+   radius=  4  pearson_r=0.930268
+   radius=  7  pearson_r=0.910081
+   radius= 18  pearson_r=0.898111
+   radius= 36  pearson_r=0.895298
+   radius= 54  pearson_r=0.897455  <-- r INCREASED vs smaller radius (non-monotone)
+   radius= 72  pearson_r=0.896635
+   radius=109  pearson_r=0.898506  <-- r INCREASED vs smaller radius (non-monotone)
+   monotone decreasing as radius grows: False
+
+Partition-level convergence: ARI( DTW(band) partition , Euclidean partition ) same linkage/K
+band         aver/K=2 aver/K=3 aver/K=4 aver/K=5 aver/K=6 comp/K=2 comp/K=3 comp/K=4 comp/K=5 comp/K=6
+------------------------------------------------------------------------------------------
+radius_0       1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+radius_1       1.0000   0.6305   0.5322   0.8889   0.7953   0.6178   0.6305   0.6134   0.5408   0.7439
+radius_2       1.0000   0.6305   0.5322   0.5408   0.6776   0.8266   0.8324   0.5358   0.6717   0.5366
+radius_4       1.0000   0.6305   0.5322   0.5408   0.6776   0.6178   0.6305   0.6134   0.5408   0.4675
+band 2%        1.0000   0.6305   0.5322   0.5408   0.6776   0.6178   0.6305   0.3763   0.5408   0.6153
+band 5%        1.0000   0.6305   0.5322   0.5408   0.6776   0.4116   0.4320   0.6698   0.6816   0.3121
+band 10%      -0.0204   0.2767   0.4432   0.5408   0.6776   0.4116   0.4320   0.6698   0.6816   0.4306
+band 15%       0.4628   0.5181   0.3773   0.4743   0.6045   0.4116   0.3528   0.6698   0.6816   0.5029
+band 20%      -0.0204   0.8254   0.6173   0.7166   0.7173  -0.0308   0.4354   0.6968   0.4328   0.5895
+band 30%       0.6432   0.4364   0.5340   0.6436   0.6443  -0.0308   0.4354   0.6968   0.4328   0.5895
+full           0.3540   0.4364   0.4659   0.6369   0.6443  -0.0308   0.5079   0.5827   0.2567   0.3329
+
+====================================================================================================
+CAVEAT RUN — ward/centroid/median on precomputed NON-EUCLIDEAN D
+THEORETICALLY IMPROPER (these linkages assume Euclidean coordinates; scipy will
+compute them anyway on a condensed non-Euclidean matrix -> results NOT trustworthy).
+Reported only for completeness; NOT used for any verdict above.
+====================================================================================================
+metric       linkage    K sizes               sil_common   ari_cat
+----------------------------------------------------------------------
+dtw_10pct    ward       3 27/19/4                 0.1002    0.1001   [IMPROPER]
+dtw_10pct    ward       5 27/18/3/1/1             0.0992    0.0988   [IMPROPER]
+dtw_10pct    centroid   3 48/1/1                  0.2928    0.0128   [IMPROPER]
+dtw_10pct    centroid   5 46/1/1/1/1              0.2207    0.0219   [IMPROPER]
+dtw_10pct    median     3 48/1/1                  0.2115    0.0087   [IMPROPER]
+dtw_10pct    median     5 46/1/1/1/1              0.2207    0.0219   [IMPROPER]
+dtw_full     ward       3 29/16/5                 0.1018    0.0772   [IMPROPER]
+dtw_full     ward       5 29/10/6/3/2             0.1008    0.0728   [IMPROPER]
+dtw_full     centroid   3 48/1/1                  0.2165    0.0087   [IMPROPER]
+dtw_full     centroid   5 46/1/1/1/1              0.2207    0.0219   [IMPROPER]
+dtw_full     median     3 48/1/1                  0.2083    0.0087   [IMPROPER]
+dtw_full     median     5 46/1/1/1/1              0.2207    0.0219   [IMPROPER]
+euclidean    ward       3 40/6/4                  0.2633    0.0831   [improper-on-precomputed]
+euclidean    ward       5 40/4/3/2/1              0.2488    0.0773   [improper-on-precomputed]
+euclidean    centroid   3 50                         nan    0.0000   [improper-on-precomputed]
+euclidean    centroid   5 46/1/1/1/1              0.3086    0.0349   [improper-on-precomputed]
+euclidean    median     3 48/1/1                  0.3181    0.0128   [improper-on-precomputed]
+euclidean    median     5 46/1/1/1/1              0.3086    0.0349   [improper-on-precomputed]
+
+====================================================================================================
+SUMMARY
+====================================================================================================
+(a) Any band where best-case DTW > best-case baseline?
+      sil_common : NO
+      ari_cat    : YES
+      dbi_common : NO
+(b) pearson corr(D_dtw(radius=0), D_euc) = 1.000000
+    corr at band 2%% (radius 7) = 0.910081
+    corr at band 10%% (radius 36) = 0.895298
+    corr full DTW = 0.901496

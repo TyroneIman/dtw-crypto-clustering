@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "DTW for cryptocurrency movement-pattern clustering: code and derived results"
+type: software
+version: 1.0.0
+date-released: 2026-10-31
+license: MIT
+authors:
+  - family-names: Iman
+    given-names: Tyrone Yutanesy
+    affiliation: Bina Nusantara University
+  - family-names: Kemala
+    given-names: Ade Putera
+    affiliation: Bina Nusantara University
+preferred-citation:
+  type: conference-paper
+  title: "Effectiveness of Dynamic Time Warping for Cryptocurrency Movement Pattern Clustering: A Multi-horizon Comparative Study"
+  authors:
+    - family-names: Iman
+      given-names: Tyrone Yutanesy
+    - family-names: Kemala
+      given-names: Ade Putera
+  collection-title: "Proceedings of the 1st International Conference on Computing and Digital Technology (ICoDiT 2026)"
+  collection-type: proceedings
+  year: 2026
+  notes: "To appear; proceedings planned for Springer Communications in Computer and Information Science"

@@ -1,0 +1,14 @@
+Partisi tetap: Euclidean average linkage, K=3 | ukuran cluster [46, 3, 1]
+silhouette partisi yang SAMA pada D_euc  = 0.3316
+silhouette partisi yang SAMA pada D_pear = 0.5234
+
+Uji invariansi skala: silhouette(c * D_euc) untuk c = 1e-3 ... 1e3 (enam orde besaran)
+  c = 1e-3  ->  silhouette = 0.331608918253
+  c = 1e-2  ->  silhouette = 0.331608918253
+  c = 1e-1  ->  silhouette = 0.331608918253
+  c = 1e+0  ->  silhouette = 0.331608918253
+  c = 1e+1  ->  silhouette = 0.331608918253
+  c = 1e+2  ->  silhouette = 0.331608918253
+  c = 1e+3  ->  silhouette = 0.331608918253
+selisih maksimum terhadap c = 1: 5.551e-17
+KESIMPULAN: silhouette tidak berubah oleh skala (invarian); selisih 0.332 vs 0.523 bukan efek skala.

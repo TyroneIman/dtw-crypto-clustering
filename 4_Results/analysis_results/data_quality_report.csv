@@ -1,0 +1,51 @@
+coin_id,symbol,coin_name,category,unique_days,min_date,max_date,missing_price,zero_or_negative_price,expected_days,coverage_ratio,passes_coverage,global_min_date,global_max_date,validation_note
+1inch,1INCH,1inch,DeFi,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+aave,AAVE,Aave,DeFi,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+algorand,ALGO,Algorand,Infrastructure/L1-L2,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+arbitrum,ARB,Arbitrum,Infrastructure/L1-L2,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+avalanche-2,AVAX,Avalanche,Large-Cap,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+axie-infinity,AXS,Axie Infinity,Exchange/GameFi,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+binancecoin,BNB,BNB,Large-Cap,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+bitcoin,BTC,Bitcoin,Large-Cap,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+bitcoin-cash,BCH,Bitcoin Cash,Privacy/Pay/Storage,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+bonk,BONK,Bonk,Meme,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+cardano,ADA,Cardano,Large-Cap,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+chainlink,LINK,Chainlink,Infrastructure/L1-L2,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+compound-governance-token,COMP,Compound,DeFi,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+cosmos,ATOM,Cosmos Hub,Infrastructure/L1-L2,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+crypto-com-chain,CRO,Cronos,Exchange/GameFi,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+curve-dao-token,CRV,Curve DAO Token,DeFi,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+dai,DAI,Dai,Stablecoin,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+dogecoin,DOGE,Dogecoin,Meme,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+dogwifcoin,WIF,dogwifhat,Meme,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+ethereum,ETH,Ethereum,Large-Cap,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+filecoin,FIL,Filecoin,Privacy/Pay/Storage,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+floki,FLOKI,FLOKI,Meme,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+frax,FRAX,Frax,Stablecoin,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+gala,GALA,Gala,Exchange/GameFi,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+havven,SNX,Synthetix,DeFi,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+immutable-x,IMX,Immutable,Exchange/GameFi,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+leo-token,LEO,LEO Token,Exchange/GameFi,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+lido-dao,LDO,Lido DAO,DeFi,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+litecoin,LTC,Litecoin,Privacy/Pay/Storage,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+maker,MKR,Maker,DeFi,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+monero,XMR,Monero,Privacy/Pay/Storage,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+near,NEAR,NEAR Protocol,Infrastructure/L1-L2,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+okb,OKB,OKB,Exchange/GameFi,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+optimism,OP,Optimism,Infrastructure/L1-L2,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+pancakeswap-token,CAKE,PancakeSwap,DeFi,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+pepe,PEPE,Pepe,Meme,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+polkadot,DOT,Polkadot,Large-Cap,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+polygon-ecosystem-token,POL,Polygon Ecosystem Token,Infrastructure/L1-L2,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+ripple,XRP,XRP,Large-Cap,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+shiba-inu,SHIB,Shiba Inu,Meme,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+solana,SOL,Solana,Large-Cap,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+sushi,SUSHI,Sushi,DeFi,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+tether,USDT,Tether,Stablecoin,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+the-graph,GRT,The Graph,Infrastructure/L1-L2,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+the-open-network,TON,Toncoin,Large-Cap,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+tron,TRX,TRON,Large-Cap,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+true-usd,TUSD,TrueUSD,Stablecoin,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+uniswap,UNI,Uniswap,DeFi,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+usd-coin,USDC,USDC,Stablecoin,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK
+zcash,ZEC,Zcash,Privacy/Pay/Storage,365,2025-07-18,2026-07-17,0,0,365,1.0,True,2025-07-18,2026-07-17,OK

@@ -1,0 +1,38 @@
+========================================================================
+JENDELA UTAMA - 50 koin (18 Jul 2025 - 17 Jul 2026)
+========================================================================
+koin                          : 50
+akurasi DTW-NN rata-rata      : 59.8 %  (median 60.0, rentang 32-78)
+NIR (selalu DOWN) rata-rata   : 59.9 %
+selisih                       : -0.1 pp
+paired t-test (lintas koin)   : t = -0.10, p = 0.9241
+
+distribusi akurasi per koin:
+  >= 55 %            : 40 koin
+     di pita 55-65 % : 25 koin
+     di atas 65 %    : 15 koin
+  < 50 %             : 7 koin
+
+menurut arah prediksi TERKINI (bukan panggilan backtest):
+  DOWN  : 45 koin, rata-rata akurasi backtest 60.3 %
+  UP    :  5 koin, rata-rata akurasi backtest 55.2 %
+
+========================================================================
+JENDELA ROBUSTNESS - 49 koin (13 Jun 2025 - 12 Jun 2026)
+========================================================================
+koin                          : 49
+akurasi DTW-NN rata-rata      : 43.3 %  (median 42.0, rentang 22-74)
+NIR (selalu DOWN) rata-rata   : 64.0 %
+selisih                       : -20.7 pp
+paired t-test (lintas koin)   : t = -7.40, p = 0.0000
+
+distribusi akurasi per koin:
+  >= 55 %            : 8 koin
+     di pita 55-65 % : 4 koin
+     di atas 65 %    : 4 koin
+  < 50 %             : 38 koin
+
+menurut arah prediksi TERKINI (bukan panggilan backtest):
+  DOWN  : 15 koin, rata-rata akurasi backtest 50.8 %
+  UP    : 34 koin, rata-rata akurasi backtest 40.0 %
+

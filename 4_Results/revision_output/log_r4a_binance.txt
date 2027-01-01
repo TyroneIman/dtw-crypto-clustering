@@ -1,0 +1,51 @@
+bitcoin                    BTCUSDT     2021-06-02..2026-10-01  n=400  rasio=1.0002  r=0.9989  OK
+ethereum                   ETHUSDT     2021-06-02..2026-10-01  n=400  rasio=1.0003  r=0.9989  OK
+solana                     SOLUSDT     2021-06-02..2026-10-01  n=400  rasio=1.0002  r=0.9982  OK
+binancecoin                BNBUSDT     2021-06-02..2026-10-01  n=400  rasio=1.0003  r=0.9985  OK
+ripple                     XRPUSDT     2021-06-02..2026-10-01  n=400  rasio=1.0001  r=0.9988  OK
+cardano                    ADAUSDT     2021-06-02..2026-10-01  n=400  rasio=1.0002  r=0.9983  OK
+avalanche-2                AVAXUSDT    2021-06-02..2026-10-01  n=400  rasio=1.0003  r=0.9974  OK
+polkadot                   DOTUSDT     2021-06-02..2026-10-01  n=400  rasio=1.0001  r=0.9980  OK
+tron                       TRXUSDT     2021-06-02..2026-10-01  n=400  rasio=1.0002  r=0.9971  OK
+the-open-network           TONUSDT     2024-08-09..2026-07-01  n=384  rasio=1.0000  r=0.9952  OK
+uniswap                    UNIUSDT     2021-06-02..2026-10-01  n=400  rasio=1.0002  r=0.9979  OK
+aave                       AAVEUSDT    2021-06-02..2026-10-01  n=400  rasio=1.0003  r=0.9974  OK
+curve-dao-token            CRVUSDT     2021-06-02..2026-10-01  n=400  rasio=1.0002  r=0.9966  OK
+maker                      MKRUSDT     2021-06-02..2025-09-16  n= 96  rasio=0.9996  r=0.9884  OK
+compound-governance-token  COMPUSDT    2021-06-02..2026-10-01  n=400  rasio=1.0004  r=0.9965  OK
+lido-dao                   LDOUSDT     2022-05-10..2026-10-01  n=400  rasio=1.0003  r=0.9981  OK
+pancakeswap-token          CAKEUSDT    2021-06-02..2026-10-01  n=400  rasio=1.0003  r=0.9986  OK
+havven                     SNXUSDT     2021-06-02..2026-10-01  n=400  rasio=1.0003  r=0.9979  OK
+sushi                      SUSHIUSDT   2021-06-02..2026-10-01  n=400  rasio=1.0005  r=0.9980  OK
+1inch                      1INCHUSDT   2021-06-02..2026-10-01  n=400  rasio=1.0002  r=0.9984  OK
+chainlink                  LINKUSDT    2021-06-02..2026-10-01  n=400  rasio=1.0003  r=0.9977  OK
+the-graph                  GRTUSDT     2021-06-02..2026-10-01  n=400  rasio=1.0003  r=0.9977  OK
+arbitrum                   ARBUSDT     2023-03-24..2026-10-01  n=400  rasio=1.0004  r=0.9979  OK
+optimism                   OPUSDT      2022-06-02..2026-10-01  n=400  rasio=1.0003  r=0.9981  OK
+polygon-ecosystem-token    POLUSDT     2024-09-14..2026-10-01  n=365  rasio=1.0003  r=0.9978  OK
+near                       NEARUSDT    2021-06-02..2026-10-01  n=400  rasio=1.0003  r=0.9981  OK
+cosmos                     ATOMUSDT    2021-06-02..2026-10-01  n=400  rasio=1.0003  r=0.9978  OK
+algorand                   ALGOUSDT    2021-06-02..2026-10-01  n=400  rasio=1.0001  r=0.9970  OK
+dai                        DAIUSDT     tidak ada di Binance
+usd-coin                   USDCUSDT    2021-06-02..2026-10-01  n=400  rasio=1.0001  r=0.0608  OK
+tether                     USDTUSDT    tidak ada di Binance
+true-usd                   TUSDUSDT    2021-06-02..2026-10-01  n=400  rasio=1.0001  r=0.5727  OK
+frax                       FRAXUSDT    2026-01-16..2026-10-01  n=183  rasio=0.4583  r=0.0938  GAGAL
+dogecoin                   DOGEUSDT    2021-06-02..2026-10-01  n=400  rasio=1.0003  r=0.9984  OK
+shiba-inu                  SHIBUSDT    2021-06-02..2026-10-01  n=400  rasio=1.0002  r=0.9975  OK
+pepe                       PEPEUSDT    2023-05-06..2026-10-01  n=400  rasio=1.0002  r=0.9973  OK
+bonk                       BONKUSDT    2023-12-16..2026-10-01  n=400  rasio=1.0003  r=0.9978  OK
+dogwifcoin                 WIFUSDT     2024-03-06..2026-10-01  n=400  rasio=1.0002  r=0.9964  OK
+floki                      FLOKIUSDT   2023-05-06..2026-10-01  n=400  rasio=1.0004  r=0.9982  OK
+leo-token                  LEOUSDT     tidak ada di Binance
+okb                        OKBUSDT     tidak ada di Binance
+crypto-com-chain           CROUSDT     tidak ada di Binance
+gala                       GALAUSDT    2021-09-14..2026-10-01  n=400  rasio=1.0001  r=0.9981  OK
+axie-infinity              AXSUSDT     2021-06-02..2026-10-01  n=400  rasio=1.0003  r=0.9976  OK
+immutable-x                IMXUSDT     2022-01-11..2026-10-01  n=400  rasio=1.0002  r=0.9974  OK
+monero                     XMRUSDT     2021-06-02..2024-02-21  n=  0  rasio=nan  r=nan  GAGAL
+zcash                      ZECUSDT     2021-06-02..2026-10-01  n=400  rasio=1.0004  r=0.9977  OK
+litecoin                   LTCUSDT     2021-06-02..2026-10-01  n=400  rasio=1.0002  r=0.9965  OK
+bitcoin-cash               BCHUSDT     2021-06-02..2026-10-01  n=400  rasio=1.0001  r=0.9968  OK
+filecoin                   FILUSDT     2021-06-02..2026-10-01  n=400  rasio=1.0002  r=0.9982  OK
+valid: 43 / 50 (ada di Binance: 45)

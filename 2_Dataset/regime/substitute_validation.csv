@@ -1,0 +1,181 @@
+coin_id,symbol,name,category,pair,first_date,last_date,overlap_days,median_price_ratio,logret_corr,valid,note
+stellar,XLM,Stellar,Infrastructure/L1-L2,XLMUSDT,2021-06-02,2026-10-01,184,1.0006,0.9968,True,
+rain,RAIN,Rain,DeFi,RAINUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+ethena,ENA,Ethena,DeFi,ENAUSDT,2024-04-03,2026-10-01,0,,,,
+ondo-finance,ONDO,Ondo,DeFi,ONDOUSDT,2025-04-12,2026-10-01,0,,,,
+aster-2,ASTER,Aster,DeFi,ASTERUSDT,2025-10-07,2026-10-01,0,,,,
+bitway,BTW,Bitway,DeFi,BTWUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+sky,SKY,Sky,DeFi,SKYUSDT,2025-09-18,2026-10-01,0,,,,
+morpho,MORPHO,Morpho,DeFi,MORPHOUSDT,2025-10-04,2026-10-01,0,,,,
+just,JST,JUST,DeFi,JSTUSDT,2021-06-02,2026-10-01,184,1.0008,0.9982,True,
+canton-network,CC,Canton,Infrastructure/L1-L2,CCUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+sui,SUI,Sui,Infrastructure/L1-L2,SUIUSDT,2023-05-04,2026-10-01,184,1.0006,0.9997,True,
+hedera-hashgraph,HBAR,Hedera,Infrastructure/L1-L2,HBARUSDT,2021-06-02,2026-10-01,184,1.0006,0.9994,True,
+quant-network,QNT,Quant,Infrastructure/L1-L2,QNTUSDT,2021-07-30,2026-10-01,184,1.0003,0.9998,True,
+bittensor,TAO,Bittensor,Infrastructure/L1-L2,TAOUSDT,2024-04-12,2026-10-01,0,,,,
+mantle,MNT,Mantle,Infrastructure/L1-L2,MNTUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+internet-computer,ICP,Internet Computer,Infrastructure/L1-L2,ICPUSDT,2021-06-02,2026-10-01,184,1.0007,0.9993,True,
+ethereum-classic,ETC,Ethereum Classic,Infrastructure/L1-L2,ETCUSDT,2021-06-02,2026-10-01,184,1.0003,0.999,True,
+usds,USDS,USDS,Stablecoin,USDSUSDT,2026-04-10,2026-10-01,0,,,,
+ethena-usde,USDE,Ethena USDe,Stablecoin,USDEUSDT,2025-09-10,2026-10-01,0,,,,
+usd1-wlfi,USD1,USD1,Stablecoin,USD1USDT,2025-05-23,2026-10-01,0,,,,
+global-dollar,USDG,Global Dollar,Stablecoin,USDGUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+paypal-usd,PYUSD,PayPal USD,Stablecoin,PYUSDUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+ripple-usd,RLUSD,Ripple USD,Stablecoin,RLUSDUSDT,2026-01-23,2026-10-01,0,,,,
+falcon-finance,USDF,Falcon USD,Stablecoin,USDFUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+united-stables,U,United Stables,Stablecoin,UUSDT,2026-01-14,2026-10-01,0,,,,
+usdd,USDD,USDD,Stablecoin,USDDUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+bfusd,BFUSD,BFUSD,Stablecoin,BFUSDUSDT,2025-08-14,2026-10-01,0,,,,
+usdgo,USDGO,USDGO,Stablecoin,USDGOUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+open-usd,OUSD,Open USD,Stablecoin,OUSDUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+gho,GHO,GHO,Stablecoin,GHOUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+usual-usd,USD0,Usual USD,Stablecoin,USD0USDT,,,0,,,,tidak ada pasangan USDT di Binance
+euro-coin,EURC,EURC,Stablecoin,EURCUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+ylds,YLDS,YLDS,Stablecoin,YLDSUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+a7a5,A7A5,A7A5,Stablecoin,A7A5USDT,,,0,,,,tidak ada pasangan USDT di Binance
+re-protocol-reusd,REUSD,Re Protocol reUSD,Stablecoin,REUSDUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+apxusd,APXUSD,apxUSD,Stablecoin,APXUSDUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+sofiusd,SOFID,SoFiUSD,Stablecoin,SOFIDUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+first-digital-usd,FDUSD,First Digital USD,Stablecoin,FDUSDUSDT,2023-07-27,2026-10-01,184,1.0005,0.9039,True,
+usx,USX,USX,Stablecoin,USXUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+societe-generale-forge-eurcv,EURCV,EUR CoinVertible,Stablecoin,EURCVUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+usa,USAT,USAT,Stablecoin,USATUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+crvusd,CRVUSD,crvUSD,Stablecoin,CRVUSDUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+agora-dollar,AUSD,AUSD,Stablecoin,AUSDUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+gusd,GUSD,GUSD,Stablecoin,GUSDUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+jpycoin,JPYC,JPY Coin,Stablecoin,JPYCUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+jpysc,JPYSC,JPYSC,Stablecoin,JPYSCUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+cash-4,CASH,CASH,Stablecoin,CASHUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+avant-usd,AVUSD,Avant USD,Stablecoin,AVUSDUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+astherus-usdf,USDF,Aster USDF,Stablecoin,USDFUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+saturn-dollar,USDAT,Saturn Dollar,Stablecoin,USDATUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+unity-usd,UUSD,Unity USD,Stablecoin,UUSDUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+frax-usd,FRXUSD,Frax USD,Stablecoin,FRXUSDUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+usda-2,USDA,USDa,Stablecoin,USDAUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+usda-3,USDA,USDA,Stablecoin,USDAUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+helio-protocol-hay,LISUSD,Lista USD,Stablecoin,LISUSDUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+cygnus-finance-global-usd,CGUSD,Cygnus Finance Global USD,Stablecoin,CGUSDUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+felix-feusd,FEUSD,Felix feUSD,Stablecoin,FEUSDUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+f-x-protocol-fxusd,FXUSD,f(x) Protocol fxUSD,Stablecoin,FXUSDUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+usdsui,USDSUI,USDsui,Stablecoin,USDSUIUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+tori-trusd,TRUSD,Tori trUSD,Stablecoin,TRUSDUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+dola-usd,DOLA,DOLA,Stablecoin,DOLAUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+crown-brlv,BRLV,Crown BRLV,Stablecoin,BRLVUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+axis-usd,USDX,Axis USD,Stablecoin,USDXUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+ondo-u-s-dollar-token,USDON,Ondo U.S. Dollar Token,Stablecoin,USDONUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+cap-usd,CUSD,Cap USD,Stablecoin,CUSDUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+royal-euro,REUR,Royal Euro,Stablecoin,REURUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+nusd-2,NUSD,Neutrl USD,Stablecoin,NUSDUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+precious-metals-usd,PMUSD,Precious Metals USD,Stablecoin,PMUSDUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+alloy-tether,AUSDT,Alloy Tether,Stablecoin,AUSDTUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+usdkg,USDKG,USDKG,Stablecoin,USDKGUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+brz,BRZ,Brazilian Digital,Stablecoin,BRZUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+fidelity-digital-dollar,FIDD,Fidelity Digital Dollar,Stablecoin,FIDDUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+resupply-usd,REUSD,Resupply USD,Stablecoin,REUSDUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+metronome-synth-usd,MSUSD,Metronome Synth USD,Stablecoin,MSUSDUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+allunity-chf,CHFAU,AllUnity CHF,Stablecoin,CHFAUUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+memecore,M,MemeCore,Meme,MUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+pump-fun,PUMP,Pump.fun,Meme,PUMPUSDT,2025-09-12,2026-10-01,0,,,,
+bianrensheng,币安人生,币安人生 (BinanceLife),Meme,币安人生USDT,,,0,,,,tidak ada pasangan USDT di Binance
+pudgy-penguins,PENGU,Pudgy Penguins,Meme,PENGUUSDT,2024-12-18,2026-10-01,0,,,,
+official-trump,TRUMP,Official Trump,Meme,TRUMPUSDT,2025-01-20,2026-10-01,0,,,,
+spx6900,SPX,SPX6900,Meme,SPXUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+ape-and-pepe,APEPE,Ape and Pepe,Meme,APEPEUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+coco-2,COCO,coco,Meme,COCOUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+build-on,B,BUILDon,Meme,BUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+non-playable-coin,NPC,Non-Playable Coin,Meme,NPCUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+useless-3,USELESS,Useless Coin,Meme,USELESSUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+fartcoin,FARTCOIN,Fartcoin,Meme,FARTCOINUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+cash-cat,CASHCAT,Cash Cat,Meme,CASHCATUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+baby-claw,BABYCLAW,Baby Claw,Meme,BABYCLAWUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+yzy,YZY,YZY,Meme,YZYUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+cheems-token,CHEEMS,Cheems Token,Meme,CHEEMSUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+dog-go-to-the-moon-rune,DOG,Dog (Bitcoin),Meme,DOGUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+melania-meme,MELANIA,Melania Meme,Meme,MELANIAUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+ordinals,ORDI,ORDI,Meme,ORDIUSDT,2023-11-08,2026-10-01,0,,,,
+apes-2-2,APES,APES,Meme,APESUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+purr-2,PURR,Purr,Meme,PURRUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+moolah,MOOLAH,Moolah,Meme,MOOLAHUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+artificial-inu-3,AI,Artificial Inu,Meme,AIUSDT,2024-01-05,2026-10-01,0,,,,
+baby-doge-coin,BABYDOGE,Baby Doge Coin,Meme,BABYDOGEUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+banana-for-scale-2,BANANAS31,Banana For Scale,Meme,BANANAS31USDT,2025-03-28,2026-10-01,0,,,,
+niu-lai,牛来,牛来 (Niu Lai),Meme,牛来USDT,,,0,,,,tidak ada pasangan USDT di Binance
+turbo,TURBO,Turbo,Meme,TURBOUSDT,2024-09-17,2026-10-01,0,,,,
+comedian,BAN,Comedian,Meme,BANUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+marscoin-4,MARSCOIN,MarsCoin,Meme,MARSCOINUSDT,2026-09-05,2026-10-01,0,,,,
+memetoon,MEME,MEMETOON,Meme,MEMEUSDT,2023-11-04,2026-10-01,0,,,,
+mubarak,MUBARAK,Mubarak,Meme,MUBARAKUSDT,2025-03-28,2026-10-01,0,,,,
+toshi,TOSHI,Toshi,Meme,TOSHIUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+whitebit,WBT,WhiteBIT Coin,Exchange/GameFi,WBTUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+htx-dao,HTX,HTX DAO,Exchange/GameFi,HTXUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+bitget-token,BGB,Bitget Token,Exchange/GameFi,BGBUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+gatechain-token,GT,Gate,Exchange/GameFi,GTUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+kucoin-shares,KCS,KuCoin,Exchange/GameFi,KCSUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+nexo,NEXO,NEXO,Exchange/GameFi,NEXOUSDT,2022-04-30,2026-10-01,184,1.0009,0.995,True,
+beam-2,BEAM,Beam,Exchange/GameFi,BEAMUSDT,2021-06-02,2023-01-27,0,,,False,gagal validasi
+backpack,BP,Backpack,Exchange/GameFi,BPUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+btse-token,BTSE,BTSE Token,Exchange/GameFi,BTSEUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+geodnet,GEOD,Geodnet,Exchange/GameFi,GEODUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+gmt-token,GOMINING,GoMining Token,Exchange/GameFi,GOMININGUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+mx-token,MX,MX,Exchange/GameFi,MXUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+decentraland,MANA,Decentraland,Exchange/GameFi,MANAUSDT,2021-06-02,2026-10-01,184,1.0006,0.9977,True,
+the-sandbox,SAND,The Sandbox,Exchange/GameFi,SANDUSDT,2021-06-02,2026-10-01,184,1.0008,0.9988,True,
+apecoin,APE,ApeCoin,Exchange/GameFi,APEUSDT,2022-03-18,2026-10-01,0,,,,
+rollbit-coin,RLB,Rollbit Coin,Exchange/GameFi,RLBUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+superfarm,SUPER,SuperVerse,Exchange/GameFi,SUPERUSDT,2021-06-02,2026-10-01,184,1.0006,0.9953,True,
+arkham,ARKM,Arkham,Exchange/GameFi,ARKMUSDT,2023-07-19,2026-10-01,0,,,,
+four,FORM,Four,Exchange/GameFi,FORMUSDT,2025-03-20,2026-10-01,0,,,,
+wemix-token,WEMIX,WEMIX,Exchange/GameFi,WEMIXUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+ecomi,OMI,ECOMI,Exchange/GameFi,OMIUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+cross-2,ONE,ONEchain,Exchange/GameFi,ONEUSDT,2021-06-02,2026-10-01,184,0.016,0.2137,False,gagal validasi
+nexpace,NXPC,Nexpace,Exchange/GameFi,NXPCUSDT,2025-05-16,2026-10-01,0,,,,
+unipoly,UNP,Unipoly,Exchange/GameFi,UNPUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+enjincoin,ENJ,Enjin Coin,Exchange/GameFi,ENJUSDT,2021-06-02,2026-10-01,184,1.0006,0.9978,True,
+infinity-gaming,$INF8,Infinity Gaming,Exchange/GameFi,$INF8USDT,,,0,,,,tidak ada pasangan USDT di Binance
+dash,DASH,Dash,Privacy/Pay/Storage,DASHUSDT,2021-06-02,2026-10-01,184,1.0006,0.9993,True,
+kaspa,KAS,Kaspa,Infrastructure/L1-L2,KASUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+pi-network,PI,Pi Network,Infrastructure/L1-L2,PIUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+jupiter-exchange-solana,JUP,Jupiter,DeFi,JUPUSDT,2024-02-01,2026-10-01,0,,,,
+injective-protocol,INJ,Injective,DeFi,INJUSDT,2021-06-02,2026-10-01,184,1.0006,0.9997,True,
+lighter,LIT,Lighter,DeFi,LITUSDT,2021-06-02,2025-02-11,0,,,False,gagal validasi
+midnight-3,NIGHT,Midnight,Infrastructure/L1-L2,NIGHTUSDT,2026-03-12,2026-10-01,0,,,,
+xdce-crowd-sale,XDC,XDC Network,Infrastructure/L1-L2,XDCUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+ether-fi,ETHFI,Ether.fi,DeFi,ETHFIUSDT,2024-03-19,2026-10-01,0,,,,
+blockstack,STX,Stacks,Infrastructure/L1-L2,STXUSDT,2021-06-02,2026-10-01,184,1.0008,0.9988,True,
+aptos,APT,Aptos,Infrastructure/L1-L2,APTUSDT,2022-10-20,2026-10-01,0,,,,
+beldex,BDX,Beldex,Infrastructure/L1-L2,BDXUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+flare-networks,FLR,Flare,Infrastructure/L1-L2,FLRUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+pearl-2,PEARL,Pearl,Infrastructure/L1-L2,PEARLUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+vechain,VET,VeChain,Infrastructure/L1-L2,VETUSDT,2021-06-02,2026-10-01,184,1.0005,0.9996,True,
+aerodrome-finance,AERO,Aerodrome Finance,DeFi,AEROUSDT,2026-07-18,2026-10-01,0,,,,
+pyth-network,PYTH,Pyth Network,DeFi,PYTHUSDT,2024-02-03,2026-10-01,0,,,,
+celestia,TIA,Celestia,Infrastructure/L1-L2,TIAUSDT,2023-11-01,2026-10-01,0,,,,
+stable-2,STABLE,​​Stable,Privacy/Pay/Storage,STABLEUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+raydium,RAY,Raydium,DeFi,RAYUSDT,2021-08-11,2026-10-01,184,1.0005,0.9994,True,
+hash-2,HASH,Provenance Blockchain,Infrastructure/L1-L2,HASHUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+plasma,XPL,Plasma,Infrastructure/L1-L2,XPLUSDT,2025-09-26,2026-10-01,0,,,,
+bittorrent,BTT,BitTorrent,Privacy/Pay/Storage,BTTUSDT,2021-06-02,2022-01-18,0,,,,
+derive,DRV,Derive,DeFi,DRVUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+starknet,STRK,Starknet,Infrastructure/L1-L2,STRKUSDT,2024-02-21,2026-10-01,0,,,,
+pendle,PENDLE,Pendle,DeFi,PENDLEUSDT,2023-07-04,2026-10-01,0,,,,
+sei-network,SEI,Sei,DeFi,SEIUSDT,2023-08-16,2026-10-01,0,,,,
+falcon-finance-ff,FF,Falcon Finance,DeFi,FFUSDT,2025-09-30,2026-10-01,0,,,,
+sun-token,SUN,Sun Token,DeFi,SUNUSDT,2021-06-02,2026-10-01,184,1.0007,0.998,True,
+unibase,UB,Unibase,Infrastructure/L1-L2,UBUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+olympus,OHM,Olympus,DeFi,OHMUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+gnosis,GNO,Gnosis,DeFi,GNOUSDT,2021-08-31,2026-10-01,184,1.0007,0.5798,False,gagal validasi
+tezos,XTZ,Tezos,Infrastructure/L1-L2,XTZUSDT,2021-06-02,2026-10-01,184,1.0006,0.9979,True,
+kite-2,KITE,Kite,Infrastructure/L1-L2,KITEUSDT,2025-11-04,2026-10-01,0,,,,
+safo,SAFO,Spiko Amundi Overnight Swap Fund,DeFi,SAFOUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+terra-luna,LUNC,Terra Luna Classic,DeFi,LUNCUSDT,2022-09-10,2026-10-01,0,,,,
+decred,DCR,Decred,Privacy/Pay/Storage,DCRUSDT,2021-06-02,2026-10-01,184,1.0018,0.8675,False,gagal validasi
+thorchain,RUNE,THORChain,DeFi,RUNEUSDT,2021-06-02,2026-10-01,184,1.0005,0.9989,True,
+monad,MON,Monad,Infrastructure/L1-L2,MONUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+kaia,KAIA,Kaia,Infrastructure/L1-L2,KAIAUSDT,2024-11-01,2026-10-01,0,,,,
+arweave,AR,Arweave,Privacy/Pay/Storage,ARUSDT,2021-06-02,2026-10-01,184,1.0006,0.9987,True,
+zebec-network,ZBCN,Zebec Network,DeFi,ZBCNUSDT,,,0,,,,tidak ada pasangan USDT di Binance
+jito-governance-token,JTO,Jito,DeFi,JTOUSDT,2023-12-08,2026-10-01,0,,,,
+eigenlayer,EIGEN,EigenCloud (prev. EigenLayer),Infrastructure/L1-L2,EIGENUSDT,2024-10-02,2026-10-01,0,,,,
+kamino,KMNO,Kamino,DeFi,KMNOUSDT,2025-05-07,2026-10-01,0,,,,
+convex-finance,CVX,Convex Finance,DeFi,CVXUSDT,2021-12-24,2026-10-01,0,,,,
+iota,IOTA,IOTA,DeFi,IOTAUSDT,2021-06-02,2026-10-01,184,1.0001,0.9981,True,

@@ -1,0 +1,361 @@
+category,pool_rank,coin_id,symbol,name,snapshot_date
+Large-Cap,1,stellar,XLM,Stellar,2026-10-31
+Large-Cap,2,canton-network,CC,Canton,2026-10-31
+Large-Cap,3,sui,SUI,Sui,2026-10-31
+Large-Cap,4,hedera-hashgraph,HBAR,Hedera,2026-10-31
+Large-Cap,5,bittensor,TAO,Bittensor,2026-10-31
+Large-Cap,6,internet-computer,ICP,Internet Computer,2026-10-31
+Large-Cap,7,ethereum-classic,ETC,Ethereum Classic,2026-10-31
+Large-Cap,8,kaspa,KAS,Kaspa,2026-10-31
+Large-Cap,9,pi-network,PI,Pi Network,2026-10-31
+Large-Cap,10,injective-protocol,INJ,Injective,2026-10-31
+Large-Cap,11,midnight-3,NIGHT,Midnight,2026-10-31
+Large-Cap,12,xdce-crowd-sale,XDC,XDC Network,2026-10-31
+Large-Cap,13,aptos,APT,Aptos,2026-10-31
+Large-Cap,14,beldex,BDX,Beldex,2026-10-31
+Large-Cap,15,flare-networks,FLR,Flare,2026-10-31
+Large-Cap,16,pearl-2,PEARL,Pearl,2026-10-31
+Large-Cap,17,vechain,VET,VeChain,2026-10-31
+Large-Cap,18,celestia,TIA,Celestia,2026-10-31
+Large-Cap,19,stable-2,STABLE,​​Stable,2026-10-31
+Large-Cap,20,hash-2,HASH,Provenance Blockchain,2026-10-31
+Large-Cap,21,plasma,XPL,Plasma,2026-10-31
+Large-Cap,22,sei-network,SEI,Sei,2026-10-31
+Large-Cap,23,gnosis,GNO,Gnosis,2026-10-31
+Large-Cap,24,tezos,XTZ,Tezos,2026-10-31
+Large-Cap,25,kite-2,KITE,Kite,2026-10-31
+Large-Cap,26,decred,DCR,Decred,2026-10-31
+Large-Cap,27,thorchain,RUNE,THORChain,2026-10-31
+Large-Cap,28,monad,MON,Monad,2026-10-31
+Large-Cap,29,kaia,KAIA,Kaia,2026-10-31
+Large-Cap,30,arweave,AR,Arweave,2026-10-31
+Large-Cap,31,iota,IOTA,IOTA,2026-10-31
+Large-Cap,32,theta-token,THETA,Theta Network,2026-10-31
+Large-Cap,33,sonic-3,S,Sonic,2026-10-31
+Large-Cap,34,chain-2,XCN,Onyxcoin,2026-10-31
+Large-Cap,35,vaulta,A,Vaulta,2026-10-31
+Large-Cap,36,chiliz,CHZ,Chiliz,2026-10-31
+Large-Cap,37,ecash,XEC,eCash,2026-10-31
+Large-Cap,38,ozone-chain,OZO,Ozone Chain,2026-10-31
+Large-Cap,39,aioz-network,AIOZ,AIOZ Network,2026-10-31
+Large-Cap,40,elrond-erd-2,EGLD,MultiversX,2026-10-31
+Large-Cap,41,plume,PLUME,Plume,2026-10-31
+Large-Cap,42,zero-gravity,0G,0G,2026-10-31
+Large-Cap,43,ultima,ULTIMA,Ultima,2026-10-31
+Large-Cap,44,dydx-chain,DYDX,dYdX,2026-10-31
+Large-Cap,45,peaq-2,PEAQ,peaq,2026-10-31
+Large-Cap,46,mina-protocol,MINA,Mina Protocol,2026-10-31
+Large-Cap,47,pharos-network,PROS,Pharos,2026-10-31
+Large-Cap,48,kava,KAVA,Kava,2026-10-31
+Large-Cap,49,wemix-token,WEMIX,WEMIX,2026-10-31
+Large-Cap,50,apex-4,AP3X,APEX,2026-10-31
+Large-Cap,51,zetachain,ZETA,ZetaChain,2026-10-31
+Large-Cap,52,vethor-token,VTHO,VeThor,2026-10-31
+Large-Cap,53,digibyte,DGB,DigiByte,2026-10-31
+Large-Cap,54,zignaly,ZIG,ZIG Finance,2026-10-31
+Large-Cap,55,cross-2,ONE,ONEchain,2026-10-31
+Large-Cap,56,qubic-network,QUBIC,Qubic,2026-10-31
+Large-Cap,57,zano,ZANO,Zano,2026-10-31
+Large-Cap,58,nexpace,NXPC,Nexpace,2026-10-31
+Large-Cap,59,unipoly,UNP,Unipoly,2026-10-31
+Large-Cap,60,dusk-network,DUSK,DUSK,2026-10-31
+Large-Cap,61,astar,ASTR,Astar,2026-10-31
+Large-Cap,62,oasis-network,ROSE,Oasis,2026-10-31
+Large-Cap,63,aelf,ELF,aelf,2026-10-31
+Large-Cap,64,creditcoin-2,CTC,Creditcoin,2026-10-31
+Large-Cap,65,berachain-bera,BERA,Berachain,2026-10-31
+Large-Cap,66,enjincoin,ENJ,Enjin Coin,2026-10-31
+Large-Cap,67,irys,IRYS,Irys,2026-10-31
+Large-Cap,68,story-2,DATA,Data Network,2026-10-31
+Large-Cap,69,aria-chain,ARIAX,ARIA NETWORK,2026-10-31
+Large-Cap,70,aleo,ALEO,ALEO,2026-10-31
+Large-Cap,71,polymesh,POLYX,Polymesh,2026-10-31
+Large-Cap,72,nano,XNO,Nano,2026-10-31
+DeFi,1,rain,RAIN,Rain,2026-10-31
+DeFi,2,ethena,ENA,Ethena,2026-10-31
+DeFi,3,ondo-finance,ONDO,Ondo,2026-10-31
+DeFi,4,aster-2,ASTER,Aster,2026-10-31
+DeFi,5,bitway,BTW,Bitway,2026-10-31
+DeFi,6,sky,SKY,Sky,2026-10-31
+DeFi,7,morpho,MORPHO,Morpho,2026-10-31
+DeFi,8,just,JST,JUST,2026-10-31
+DeFi,9,jupiter-exchange-solana,JUP,Jupiter,2026-10-31
+DeFi,10,injective-protocol,INJ,Injective,2026-10-31
+DeFi,11,lighter,LIT,Lighter,2026-10-31
+DeFi,12,ether-fi,ETHFI,Ether.fi,2026-10-31
+DeFi,13,aerodrome-finance,AERO,Aerodrome Finance,2026-10-31
+DeFi,14,pyth-network,PYTH,Pyth Network,2026-10-31
+DeFi,15,raydium,RAY,Raydium,2026-10-31
+DeFi,16,derive,DRV,Derive,2026-10-31
+DeFi,17,pendle,PENDLE,Pendle,2026-10-31
+DeFi,18,falcon-finance-ff,FF,Falcon Finance,2026-10-31
+DeFi,19,sei-network,SEI,Sei,2026-10-31
+DeFi,20,sun-token,SUN,Sun Token,2026-10-31
+DeFi,21,olympus,OHM,Olympus,2026-10-31
+DeFi,22,gnosis,GNO,Gnosis,2026-10-31
+DeFi,23,safo,SAFO,Spiko Amundi Overnight Swap Fund,2026-10-31
+DeFi,24,terra-luna,LUNC,Terra Luna Classic,2026-10-31
+DeFi,25,thorchain,RUNE,THORChain,2026-10-31
+DeFi,26,zebec-network,ZBCN,Zebec Network,2026-10-31
+DeFi,27,jito-governance-token,JTO,Jito,2026-10-31
+DeFi,28,kamino,KMNO,Kamino,2026-10-31
+DeFi,29,convex-finance,CVX,Convex Finance,2026-10-31
+DeFi,30,iota,IOTA,IOTA,2026-10-31
+DeFi,31,kinetiq,KNTQ,Kinetiq,2026-10-31
+DeFi,32,anvil,ANVL,Anvil,2026-10-31
+DeFi,33,meteora,MET,Meteora,2026-10-31
+DeFi,34,instadapp,FLUID,Fluid,2026-10-31
+DeFi,35,bedrock-token,BR,Bedrock,2026-10-31
+DeFi,36,vision-3,VSN,Vision,2026-10-31
+DeFi,37,stp-network,AWE,AWE Network,2026-10-31
+DeFi,38,edgex,EDGE,edgeX,2026-10-31
+DeFi,39,cap-4,CAP,Cap,2026-10-31
+DeFi,40,sosovalue,SOSO,SoSoValue,2026-10-31
+DeFi,41,hastra-auto,AUTO,Hastra AUTO,2026-10-31
+DeFi,42,ultima,ULTIMA,Ultima,2026-10-31
+DeFi,43,orca,ORCA,Orca,2026-10-31
+DeFi,44,reserve-rights-token,RSR,Reserve Rights,2026-10-31
+DeFi,45,nxm,NXM,Nexus Mutual,2026-10-31
+DeFi,46,dydx-chain,DYDX,dYdX,2026-10-31
+DeFi,47,gmx,GMX,GMX,2026-10-31
+DeFi,48,chip-2,CHIP,USD.AI,2026-10-31
+DeFi,49,mag7-ssi,MAG7.SSI,MAG7.ssi,2026-10-31
+DeFi,50,cow-protocol,COW,CoW Protocol,2026-10-31
+DeFi,51,0x,ZRX,0x Protocol,2026-10-31
+DeFi,52,magma-finance,MAGMA,Magma Finance,2026-10-31
+DeFi,53,ore,ORE,ORE,2026-10-31
+DeFi,54,numeraire,NMR,Numeraire,2026-10-31
+DeFi,55,noxo,NOXO,NOXO,2026-10-31
+DeFi,56,yearn-finance,YFI,yearn.finance,2026-10-31
+DeFi,57,o1-exchange,O,o1.exchange,2026-10-31
+DeFi,58,amp-token,AMP,Amp,2026-10-31
+DeFi,59,spark-2,SPK,Spark,2026-10-31
+DeFi,60,babylon,BABY,Babylon,2026-10-31
+DeFi,61,velo,VELO,Velo,2026-10-31
+DeFi,62,spiko-amundi-overnight-swap-fund-gbp,GBPSAFO,Spiko Amundi Overnight Swap Fund (GBP),2026-10-31
+DeFi,63,flying-tulip,FT,Flying Tulip,2026-10-31
+DeFi,64,dexe,DEXE,DeXe,2026-10-31
+DeFi,65,threshold-network-token,T,Threshold Network,2026-10-31
+DeFi,66,berachain-bera,BERA,Berachain,2026-10-31
+DeFi,67,huma-finance,HUMA,Huma Finance,2026-10-31
+DeFi,68,venus,XVS,Venus,2026-10-31
+DeFi,69,yellow,YELLOW,Yellow,2026-10-31
+DeFi,70,tellor,TRB,Tellor Tributes,2026-10-31
+DeFi,71,lombard-protocol,BARD,Lombard,2026-10-31
+DeFi,72,cortex-2,CX,Cortex,2026-10-31
+DeFi,73,bim-2,BIM,BIM,2026-10-31
+Infrastructure/L1-L2,1,stellar,XLM,Stellar,2026-10-31
+Infrastructure/L1-L2,2,canton-network,CC,Canton,2026-10-31
+Infrastructure/L1-L2,3,sui,SUI,Sui,2026-10-31
+Infrastructure/L1-L2,4,hedera-hashgraph,HBAR,Hedera,2026-10-31
+Infrastructure/L1-L2,5,quant-network,QNT,Quant,2026-10-31
+Infrastructure/L1-L2,6,bittensor,TAO,Bittensor,2026-10-31
+Infrastructure/L1-L2,7,mantle,MNT,Mantle,2026-10-31
+Infrastructure/L1-L2,8,internet-computer,ICP,Internet Computer,2026-10-31
+Infrastructure/L1-L2,9,ethereum-classic,ETC,Ethereum Classic,2026-10-31
+Infrastructure/L1-L2,10,kaspa,KAS,Kaspa,2026-10-31
+Infrastructure/L1-L2,11,pi-network,PI,Pi Network,2026-10-31
+Infrastructure/L1-L2,12,midnight-3,NIGHT,Midnight,2026-10-31
+Infrastructure/L1-L2,13,xdce-crowd-sale,XDC,XDC Network,2026-10-31
+Infrastructure/L1-L2,14,blockstack,STX,Stacks,2026-10-31
+Infrastructure/L1-L2,15,aptos,APT,Aptos,2026-10-31
+Infrastructure/L1-L2,16,beldex,BDX,Beldex,2026-10-31
+Infrastructure/L1-L2,17,flare-networks,FLR,Flare,2026-10-31
+Infrastructure/L1-L2,18,pearl-2,PEARL,Pearl,2026-10-31
+Infrastructure/L1-L2,19,vechain,VET,VeChain,2026-10-31
+Infrastructure/L1-L2,20,celestia,TIA,Celestia,2026-10-31
+Infrastructure/L1-L2,21,hash-2,HASH,Provenance Blockchain,2026-10-31
+Infrastructure/L1-L2,22,plasma,XPL,Plasma,2026-10-31
+Infrastructure/L1-L2,23,starknet,STRK,Starknet,2026-10-31
+Infrastructure/L1-L2,24,unibase,UB,Unibase,2026-10-31
+Infrastructure/L1-L2,25,tezos,XTZ,Tezos,2026-10-31
+Infrastructure/L1-L2,26,kite-2,KITE,Kite,2026-10-31
+Infrastructure/L1-L2,27,monad,MON,Monad,2026-10-31
+Infrastructure/L1-L2,28,kaia,KAIA,Kaia,2026-10-31
+Infrastructure/L1-L2,29,eigenlayer,EIGEN,EigenCloud (prev. EigenLayer),2026-10-31
+Infrastructure/L1-L2,30,theta-token,THETA,Theta Network,2026-10-31
+Infrastructure/L1-L2,31,sonic-3,S,Sonic,2026-10-31
+Infrastructure/L1-L2,32,chain-2,XCN,Onyxcoin,2026-10-31
+Infrastructure/L1-L2,33,railgun,RAIL,Railgun,2026-10-31
+Infrastructure/L1-L2,34,doublezero,2Z,DoubleZero,2026-10-31
+Infrastructure/L1-L2,35,vaulta,A,Vaulta,2026-10-31
+Infrastructure/L1-L2,36,chiliz,CHZ,Chiliz,2026-10-31
+Infrastructure/L1-L2,37,ecash,XEC,eCash,2026-10-31
+Infrastructure/L1-L2,38,ozone-chain,OZO,Ozone Chain,2026-10-31
+Infrastructure/L1-L2,39,humanity,H,Humanity,2026-10-31
+Infrastructure/L1-L2,40,dgrid-ai,DGAI,DGrid AI,2026-10-31
+Infrastructure/L1-L2,41,zksync,ZK,ZKsync,2026-10-31
+Infrastructure/L1-L2,42,elrond-erd-2,EGLD,MultiversX,2026-10-31
+Infrastructure/L1-L2,43,plume,PLUME,Plume,2026-10-31
+Infrastructure/L1-L2,44,zero-gravity,0G,0G,2026-10-31
+Infrastructure/L1-L2,45,aethir,ATH,Aethir,2026-10-31
+Infrastructure/L1-L2,46,prometeus,PROM,Prom,2026-10-31
+Infrastructure/L1-L2,47,seeker,SKR,Seeker,2026-10-31
+Infrastructure/L1-L2,48,soon-2,SOON,SOON,2026-10-31
+Infrastructure/L1-L2,49,peaq-2,PEAQ,peaq,2026-10-31
+Infrastructure/L1-L2,50,gas,GAS,Gas,2026-10-31
+Infrastructure/L1-L2,51,mina-protocol,MINA,Mina Protocol,2026-10-31
+Infrastructure/L1-L2,52,adi-token,ADI,ADI,2026-10-31
+Infrastructure/L1-L2,53,redstone-oracles,RED,RedStone,2026-10-31
+Infrastructure/L1-L2,54,pharos-network,PROS,Pharos,2026-10-31
+Infrastructure/L1-L2,55,kava,KAVA,Kava,2026-10-31
+Infrastructure/L1-L2,56,apex-4,AP3X,APEX,2026-10-31
+Infrastructure/L1-L2,57,safe,SAFE,Safe,2026-10-31
+Infrastructure/L1-L2,58,lisk,LSK,Lisk,2026-10-31
+Infrastructure/L1-L2,59,zetachain,ZETA,ZetaChain,2026-10-31
+Infrastructure/L1-L2,60,nervos-network,CKB,Nervos Network,2026-10-31
+Infrastructure/L1-L2,61,wink,WIN,WINkLink,2026-10-31
+Infrastructure/L1-L2,62,espresso,ESP,Espresso,2026-10-31
+Infrastructure/L1-L2,63,vethor-token,VTHO,VeThor,2026-10-31
+Infrastructure/L1-L2,64,digibyte,DGB,DigiByte,2026-10-31
+Infrastructure/L1-L2,65,zignaly,ZIG,ZIG Finance,2026-10-31
+Infrastructure/L1-L2,66,qubic-network,QUBIC,Qubic,2026-10-31
+Infrastructure/L1-L2,67,linea,LINEA,Linea,2026-10-31
+Infrastructure/L1-L2,68,axelar,AXL,Axelar,2026-10-31
+Infrastructure/L1-L2,69,exod,EXOD,EXOD,2026-10-31
+Infrastructure/L1-L2,70,dusk-network,DUSK,DUSK,2026-10-31
+Infrastructure/L1-L2,71,astar,ASTR,Astar,2026-10-31
+Infrastructure/L1-L2,72,oasis-network,ROSE,Oasis,2026-10-31
+Infrastructure/L1-L2,73,aelf,ELF,aelf,2026-10-31
+Infrastructure/L1-L2,74,megaeth,MEGA,MegaETH,2026-10-31
+Infrastructure/L1-L2,75,creditcoin-2,CTC,Creditcoin,2026-10-31
+Infrastructure/L1-L2,76,manadia,UMXM,Manadia,2026-10-31
+Infrastructure/L1-L2,77,holoworld,HOLO,Holoworld,2026-10-31
+Infrastructure/L1-L2,78,irys,IRYS,Irys,2026-10-31
+Infrastructure/L1-L2,79,story-2,DATA,Data Network,2026-10-31
+Infrastructure/L1-L2,80,altlayer,ALT,AltLayer,2026-10-31
+Infrastructure/L1-L2,81,aria-chain,ARIAX,ARIA NETWORK,2026-10-31
+Infrastructure/L1-L2,82,celo,CELO,Celo,2026-10-31
+Infrastructure/L1-L2,83,aleo,ALEO,ALEO,2026-10-31
+Infrastructure/L1-L2,84,polymesh,POLYX,Polymesh,2026-10-31
+Infrastructure/L1-L2,85,aztec,AZTEC,Aztec,2026-10-31
+Infrastructure/L1-L2,86,merlin-chain,MERL,Merlin Chain,2026-10-31
+Stablecoin,1,usds,USDS,USDS,2026-10-31
+Stablecoin,2,ethena-usde,USDE,Ethena USDe,2026-10-31
+Stablecoin,3,usd1-wlfi,USD1,USD1,2026-10-31
+Stablecoin,4,global-dollar,USDG,Global Dollar,2026-10-31
+Stablecoin,5,paypal-usd,PYUSD,PayPal USD,2026-10-31
+Stablecoin,6,ripple-usd,RLUSD,Ripple USD,2026-10-31
+Stablecoin,7,falcon-finance,USDF,Falcon USD,2026-10-31
+Stablecoin,8,united-stables,U,United Stables,2026-10-31
+Stablecoin,9,usdd,USDD,USDD,2026-10-31
+Stablecoin,10,bfusd,BFUSD,BFUSD,2026-10-31
+Stablecoin,11,usdgo,USDGO,USDGO,2026-10-31
+Stablecoin,12,open-usd,OUSD,Open USD,2026-10-31
+Stablecoin,13,gho,GHO,GHO,2026-10-31
+Stablecoin,14,usual-usd,USD0,Usual USD,2026-10-31
+Stablecoin,15,euro-coin,EURC,EURC,2026-10-31
+Stablecoin,16,ylds,YLDS,YLDS,2026-10-31
+Stablecoin,17,a7a5,A7A5,A7A5,2026-10-31
+Stablecoin,18,re-protocol-reusd,REUSD,Re Protocol reUSD,2026-10-31
+Stablecoin,19,apxusd,APXUSD,apxUSD,2026-10-31
+Stablecoin,20,sofiusd,SOFID,SoFiUSD,2026-10-31
+Stablecoin,21,first-digital-usd,FDUSD,First Digital USD,2026-10-31
+Stablecoin,22,usx,USX,USX,2026-10-31
+Stablecoin,23,societe-generale-forge-eurcv,EURCV,EUR CoinVertible,2026-10-31
+Stablecoin,24,usa,USAT,USAT,2026-10-31
+Stablecoin,25,crvusd,CRVUSD,crvUSD,2026-10-31
+Stablecoin,26,agora-dollar,AUSD,AUSD,2026-10-31
+Stablecoin,27,gusd,GUSD,GUSD,2026-10-31
+Stablecoin,28,jpycoin,JPYC,JPY Coin,2026-10-31
+Stablecoin,29,jpysc,JPYSC,JPYSC,2026-10-31
+Stablecoin,30,cash-4,CASH,CASH,2026-10-31
+Stablecoin,31,avant-usd,AVUSD,Avant USD,2026-10-31
+Stablecoin,32,astherus-usdf,USDF,Aster USDF,2026-10-31
+Stablecoin,33,saturn-dollar,USDAT,Saturn Dollar,2026-10-31
+Stablecoin,34,unity-usd,UUSD,Unity USD,2026-10-31
+Stablecoin,35,frax-usd,FRXUSD,Frax USD,2026-10-31
+Stablecoin,36,usda-2,USDA,USDa,2026-10-31
+Stablecoin,37,usda-3,USDA,USDA,2026-10-31
+Stablecoin,38,helio-protocol-hay,LISUSD,Lista USD,2026-10-31
+Stablecoin,39,cygnus-finance-global-usd,CGUSD,Cygnus Finance Global USD,2026-10-31
+Stablecoin,40,felix-feusd,FEUSD,Felix feUSD,2026-10-31
+Stablecoin,41,f-x-protocol-fxusd,FXUSD,f(x) Protocol fxUSD,2026-10-31
+Stablecoin,42,usdsui,USDSUI,USDsui,2026-10-31
+Stablecoin,43,tori-trusd,TRUSD,Tori trUSD,2026-10-31
+Stablecoin,44,dola-usd,DOLA,DOLA,2026-10-31
+Stablecoin,45,crown-brlv,BRLV,Crown BRLV,2026-10-31
+Stablecoin,46,axis-usd,USDX,Axis USD,2026-10-31
+Stablecoin,47,ondo-u-s-dollar-token,USDON,Ondo U.S. Dollar Token,2026-10-31
+Stablecoin,48,cap-usd,CUSD,Cap USD,2026-10-31
+Stablecoin,49,royal-euro,REUR,Royal Euro,2026-10-31
+Stablecoin,50,nusd-2,NUSD,Neutrl USD,2026-10-31
+Stablecoin,51,precious-metals-usd,PMUSD,Precious Metals USD,2026-10-31
+Stablecoin,52,alloy-tether,AUSDT,Alloy Tether,2026-10-31
+Stablecoin,53,usdkg,USDKG,USDKG,2026-10-31
+Stablecoin,54,brz,BRZ,Brazilian Digital,2026-10-31
+Stablecoin,55,fidelity-digital-dollar,FIDD,Fidelity Digital Dollar,2026-10-31
+Stablecoin,56,resupply-usd,REUSD,Resupply USD,2026-10-31
+Stablecoin,57,metronome-synth-usd,MSUSD,Metronome Synth USD,2026-10-31
+Stablecoin,58,allunity-chf,CHFAU,AllUnity CHF,2026-10-31
+Meme,1,memecore,M,MemeCore,2026-10-31
+Meme,2,pump-fun,PUMP,Pump.fun,2026-10-31
+Meme,3,bianrensheng,币安人生,币安人生 (BinanceLife),2026-10-31
+Meme,4,pudgy-penguins,PENGU,Pudgy Penguins,2026-10-31
+Meme,5,official-trump,TRUMP,Official Trump,2026-10-31
+Meme,6,spx6900,SPX,SPX6900,2026-10-31
+Meme,7,ape-and-pepe,APEPE,Ape and Pepe,2026-10-31
+Meme,8,coco-2,COCO,coco,2026-10-31
+Meme,9,build-on,B,BUILDon,2026-10-31
+Meme,10,non-playable-coin,NPC,Non-Playable Coin,2026-10-31
+Meme,11,useless-3,USELESS,Useless Coin,2026-10-31
+Meme,12,fartcoin,FARTCOIN,Fartcoin,2026-10-31
+Meme,13,cash-cat,CASHCAT,Cash Cat,2026-10-31
+Meme,14,baby-claw,BABYCLAW,Baby Claw,2026-10-31
+Meme,15,yzy,YZY,YZY,2026-10-31
+Meme,16,cheems-token,CHEEMS,Cheems Token,2026-10-31
+Meme,17,dog-go-to-the-moon-rune,DOG,Dog (Bitcoin),2026-10-31
+Meme,18,melania-meme,MELANIA,Melania Meme,2026-10-31
+Meme,19,ordinals,ORDI,ORDI,2026-10-31
+Meme,20,apes-2-2,APES,APES,2026-10-31
+Meme,21,purr-2,PURR,Purr,2026-10-31
+Meme,22,moolah,MOOLAH,Moolah,2026-10-31
+Meme,23,artificial-inu-3,AI,Artificial Inu,2026-10-31
+Meme,24,baby-doge-coin,BABYDOGE,Baby Doge Coin,2026-10-31
+Meme,25,banana-for-scale-2,BANANAS31,Banana For Scale,2026-10-31
+Meme,26,niu-lai,牛来,牛来 (Niu Lai),2026-10-31
+Meme,27,turbo,TURBO,Turbo,2026-10-31
+Meme,28,comedian,BAN,Comedian,2026-10-31
+Meme,29,marscoin-4,MARSCOIN,MarsCoin,2026-10-31
+Meme,30,memetoon,MEME,MEMETOON,2026-10-31
+Meme,31,mubarak,MUBARAK,Mubarak,2026-10-31
+Meme,32,toshi,TOSHI,Toshi,2026-10-31
+Exchange/GameFi,1,whitebit,WBT,WhiteBIT Coin,2026-10-31
+Exchange/GameFi,2,htx-dao,HTX,HTX DAO,2026-10-31
+Exchange/GameFi,3,bitget-token,BGB,Bitget Token,2026-10-31
+Exchange/GameFi,4,gatechain-token,GT,Gate,2026-10-31
+Exchange/GameFi,5,kucoin-shares,KCS,KuCoin,2026-10-31
+Exchange/GameFi,6,nexo,NEXO,NEXO,2026-10-31
+Exchange/GameFi,7,beam-2,BEAM,Beam,2026-10-31
+Exchange/GameFi,8,backpack,BP,Backpack,2026-10-31
+Exchange/GameFi,9,btse-token,BTSE,BTSE Token,2026-10-31
+Exchange/GameFi,10,geodnet,GEOD,Geodnet,2026-10-31
+Exchange/GameFi,11,gmt-token,GOMINING,GoMining Token,2026-10-31
+Exchange/GameFi,12,mx-token,MX,MX,2026-10-31
+Exchange/GameFi,13,decentraland,MANA,Decentraland,2026-10-31
+Exchange/GameFi,14,the-sandbox,SAND,The Sandbox,2026-10-31
+Exchange/GameFi,15,apecoin,APE,ApeCoin,2026-10-31
+Exchange/GameFi,16,rollbit-coin,RLB,Rollbit Coin,2026-10-31
+Exchange/GameFi,17,superfarm,SUPER,SuperVerse,2026-10-31
+Exchange/GameFi,18,arkham,ARKM,Arkham,2026-10-31
+Exchange/GameFi,19,four,FORM,Four,2026-10-31
+Exchange/GameFi,20,wemix-token,WEMIX,WEMIX,2026-10-31
+Exchange/GameFi,21,ecomi,OMI,ECOMI,2026-10-31
+Exchange/GameFi,22,cross-2,ONE,ONEchain,2026-10-31
+Exchange/GameFi,23,nexpace,NXPC,Nexpace,2026-10-31
+Exchange/GameFi,24,unipoly,UNP,Unipoly,2026-10-31
+Exchange/GameFi,25,enjincoin,ENJ,Enjin Coin,2026-10-31
+Exchange/GameFi,26,infinity-gaming,$INF8,Infinity Gaming,2026-10-31
+Privacy/Pay/Storage,1,dash,DASH,Dash,2026-10-31
+Privacy/Pay/Storage,2,stable-2,STABLE,​​Stable,2026-10-31
+Privacy/Pay/Storage,3,bittorrent,BTT,BitTorrent,2026-10-31
+Privacy/Pay/Storage,4,decred,DCR,Decred,2026-10-31
+Privacy/Pay/Storage,5,arweave,AR,Arweave,2026-10-31
+Privacy/Pay/Storage,6,aioz-network,AIOZ,AIOZ Network,2026-10-31
+Privacy/Pay/Storage,7,walrus-2,WAL,Walrus,2026-10-31
+Privacy/Pay/Storage,8,holotoken,HOT,Holo,2026-10-31
+Privacy/Pay/Storage,9,swop-2,SWOP,Swop,2026-10-31
+Privacy/Pay/Storage,10,zano,ZANO,Zano,2026-10-31
+Privacy/Pay/Storage,11,ai-analysis-token,AIAT,AI Analysis Token,2026-10-31
+Privacy/Pay/Storage,12,impossible-cloud-network-token,ICNT,Impossible Cloud Network Token,2026-10-31
+Privacy/Pay/Storage,13,nano,XNO,Nano,2026-10-31

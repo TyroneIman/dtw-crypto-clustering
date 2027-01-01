@@ -1,0 +1,221 @@
+==============================================================================
+EKSPERIMEN 5 - K-MEDOIDS + YARDSTICK BERSAMA
+==============================================================================
+
+DATA
+------------------------------------------------------------------------------
+X shape                 : (49, 364)   (coins x T)
+n coins                 : 49
+NaN in X                : 0
+kategori ekonomi unik   : 7  -> ['DeFi', 'Exchange/GameFi', 'Infrastructure/L1-L2', 'Large-Cap', 'Meme', 'Privacy/Pay/Storage', 'Stablecoin']
+distribusi kategori     : DeFi=10, Exchange/GameFi=6, Infrastructure/L1-L2=7, Large-Cap=10, Meme=6, Privacy/Pay/Storage=5, Stablecoin=5
+
+Sakoe-Chiba radius      : 36  (10% dari T=364)
+Menghitung D_dtw ... (bisa makan waktu)
+
+SKALA MATRIKS JARAK (inilah sebab sil_own tidak sebanding antar metrik)
+------------------------------------------------------------------------------
+matrix             min        mean         max         std
+dtw             7.0889     13.4350     22.4796      2.9435
+euclidean       7.6556     18.0375     28.3054      5.2308
+pearson         0.0805      0.4845      1.1005      0.2700
+
+==============================================================================
+BAGIAN (a)  K-MEDOIDS DETERMINISTIK  (alternating, init = k titik pertama)
+==============================================================================
+Tanpa RNG sama sekali. Init IDENTIK untuk ketiga metrik -> perbandingan adil.
+
+
+##############################################################################
+# INIT = first-k
+##############################################################################
+
+metric       K    sil_own  sil_common  dbi_common   ari_cat        cost  sizes                       flag
+--------------------------------------------------------------------------------------------------------------
+dtw          2     0.0247      0.0199      4.1797    0.0422      522.33  [22, 27]                    
+dtw          3     0.0799      0.0978      2.9770    0.0298      506.79  [4, 16, 29]                 
+dtw          4     0.0734      0.0932      2.7045    0.0422      496.56  [3, 16, 3, 27]              
+dtw          5    -0.0061     -0.0213      3.1587    0.1517      484.90  [3, 9, 4, 17, 16]           
+dtw          6    -0.0015     -0.0249      2.9419    0.1540      471.99  [2, 8, 4, 16, 16, 3]        
+
+euclidean    2     0.1104      0.1104      3.5990    0.0152      683.06  [8, 41]                     
+euclidean    3     0.0440      0.0440      3.1116    0.0749      656.55  [2, 21, 26]                 
+euclidean    4     0.0980      0.0980      2.7065    0.0482      631.63  [2, 14, 5, 28]              
+euclidean    5     0.0418      0.0418      2.5534    0.1162      612.79  [2, 2, 4, 25, 16]           
+euclidean    6     0.0408      0.0408      2.2432    0.1219      597.95  [2, 2, 4, 24, 16, 1]        SINGLETON x1
+
+pearson      2     0.1846      0.1075      3.2756    0.0273       14.50  [17, 32]                    
+pearson      3     0.1821      0.1051      2.7481    0.0302       14.20  [2, 17, 30]                 
+pearson      4     0.1721      0.0980      2.7065    0.0482       13.82  [2, 14, 5, 28]              
+pearson      5    -0.0534     -0.0212      2.1607    0.0842       13.03  [2, 1, 4, 29, 13]           SINGLETON x1
+pearson      6    -0.0445     -0.0169      1.9260    0.0910       12.73  [2, 1, 4, 28, 13, 1]        SINGLETON x2
+
+
+##############################################################################
+# INIT = det++
+##############################################################################
+
+metric       K    sil_own  sil_common  dbi_common   ari_cat        cost  sizes                       flag
+--------------------------------------------------------------------------------------------------------------
+dtw          2     0.3090      0.3131      1.4305    0.0145      528.65  [47, 2]                     
+dtw          3     0.2968      0.2968      0.5368    0.0127      510.49  [47, 1, 1]                  SINGLETON x2
+dtw          4     0.2476      0.2241      0.5755    0.0160      493.02  [46, 1, 1, 1]               SINGLETON x3
+dtw          5     0.2153      0.2330      0.5466    0.0261      476.38  [45, 1, 1, 1, 1]            SINGLETON x4
+dtw          6     0.2121      0.2345      0.5374    0.0318      460.04  [44, 1, 1, 1, 1, 1]         SINGLETON x5
+
+euclidean    2     0.3278      0.3278      1.6035    0.0467      666.16  [45, 4]                     
+euclidean    3     0.3344      0.3344      1.2691    0.0626      639.72  [44, 4, 1]                  SINGLETON x1
+euclidean    4     0.3299      0.3299      1.0273    0.0566      615.20  [44, 3, 1, 1]               SINGLETON x2
+euclidean    5     0.3089      0.3089      0.9462    0.0565      590.42  [43, 2, 1, 1, 2]            SINGLETON x2
+euclidean    6     0.3067      0.3067      0.7422    0.0544      566.64  [43, 1, 1, 1, 2, 1]         SINGLETON x4
+
+pearson      2     0.5150      0.3278      1.6035    0.0467       14.55  [45, 4]                     
+pearson      3     0.5252      0.3344      1.2691    0.0626       13.59  [44, 4, 1]                  SINGLETON x1
+pearson      4     0.5185      0.3299      1.0273    0.0566       12.77  [44, 3, 1, 1]               SINGLETON x2
+pearson      5     0.4927      0.3089      0.9462    0.0565       11.93  [43, 2, 1, 1, 2]            SINGLETON x2
+pearson      6     0.4883      0.3067      0.7422    0.0544       11.15  [43, 1, 1, 1, 2, 1]         SINGLETON x4
+
+==============================================================================
+RINGKASAN (a) - siapa menang menurut YARDSTICK BERSAMA?
+==============================================================================
+
+init = first-k
+------------------------------------------------------------------------------
+K=2  sil_own_terbaik=pearson   (0.1846)   sil_common_terbaik=euclidean (0.1104)   dbi_common_terbaik=pearson   (3.2756)   ari_terbaik=dtw       (0.0422)
+K=3  sil_own_terbaik=pearson   (0.1821)   sil_common_terbaik=pearson   (0.1051)   dbi_common_terbaik=pearson   (2.7481)   ari_terbaik=euclidean (0.0749)
+K=4  sil_own_terbaik=pearson   (0.1721)   sil_common_terbaik=euclidean (0.0980)   dbi_common_terbaik=dtw       (2.7045)   ari_terbaik=euclidean (0.0482)
+K=5  sil_own_terbaik=euclidean (0.0418)   sil_common_terbaik=euclidean (0.0418)   dbi_common_terbaik=pearson   (2.1607)   ari_terbaik=dtw       (0.1517)
+K=6  sil_own_terbaik=euclidean (0.0408)   sil_common_terbaik=euclidean (0.0408)   dbi_common_terbaik=pearson   (1.9260)   ari_terbaik=dtw       (0.1540)
+
+  Jumlah kemenangan (K=2..6, 5 kesempatan tiap indeks):
+    sil_own   (TIDAK SEBANDING)       dtw=0  euclidean=2  pearson=3
+    sil_common(sebanding)             dtw=0  euclidean=4  pearson=1
+    dbi_common(sebanding)             dtw=1  euclidean=0  pearson=4
+    ari_cat   (sebanding+eksternal)   dtw=3  euclidean=2  pearson=0
+
+init = det++
+------------------------------------------------------------------------------
+K=2  sil_own_terbaik=pearson   (0.5150)   sil_common_terbaik=euclidean (0.3278)   dbi_common_terbaik=dtw       (1.4305)   ari_terbaik=euclidean (0.0467)
+K=3  sil_own_terbaik=pearson   (0.5252)   sil_common_terbaik=euclidean (0.3344)   dbi_common_terbaik=dtw       (0.5368)   ari_terbaik=euclidean (0.0626)
+K=4  sil_own_terbaik=pearson   (0.5185)   sil_common_terbaik=euclidean (0.3299)   dbi_common_terbaik=dtw       (0.5755)   ari_terbaik=euclidean (0.0566)
+K=5  sil_own_terbaik=pearson   (0.4927)   sil_common_terbaik=euclidean (0.3089)   dbi_common_terbaik=dtw       (0.5466)   ari_terbaik=euclidean (0.0565)
+K=6  sil_own_terbaik=pearson   (0.4883)   sil_common_terbaik=euclidean (0.3067)   dbi_common_terbaik=dtw       (0.5374)   ari_terbaik=euclidean (0.0544)
+
+  Jumlah kemenangan (K=2..6, 5 kesempatan tiap indeks):
+    sil_own   (TIDAK SEBANDING)       dtw=0  euclidean=0  pearson=5
+    sil_common(sebanding)             dtw=0  euclidean=5  pearson=0
+    dbi_common(sebanding)             dtw=5  euclidean=0  pearson=0
+    ari_cat   (sebanding+eksternal)   dtw=0  euclidean=5  pearson=0
+
+==============================================================================
+BAGIAN (b)  BUKTI FORMAL: sil_own mengukur SKALA JARAK, bukan kualitas partisi
+==============================================================================
+
+Metode: ambil SATU partisi tetap, hitung silhouette-nya pada 3 matriks jarak
+berbeda + pada ruang fitur bersama X. Partisi TIDAK berubah sama sekali.
+
+------------------------------------------------------------------------------
+PARTISI: DTW average linkage, K=2  (partisi yang diminta soal)
+  ukuran cluster        : [48, 1]   (n_cluster=2)
+  !! DEGENERATE         : ada 1 cluster berukuran 1
+
+  Partisi yang SAMA PERSIS, dinilai dengan 4 cara:
+    silhouette_score(D_dtw , lab, 'precomputed')  =    0.3041   <- sil_own DTW
+    silhouette_score(D_euc , lab, 'precomputed')  =    0.2904   <- sil_own Euclidean
+    silhouette_score(D_pear, lab, 'precomputed')  =    0.4566   <- sil_own Pearson
+    silhouette_score(X     , lab, 'euclidean'  )  =    0.2904   <- YARDSTICK BERSAMA
+
+  rentang 3 sil_own      : 0.2904 .. 0.4566   (selisih = 0.1662)
+  |sil_own_euc - sil_common| = 0.0000000000   -> IDENTIK (sanity check LULUS)
+
+------------------------------------------------------------------------------
+PARTISI: Euclidean average linkage, K=2  (pembanding)
+  ukuran cluster        : [48, 1]   (n_cluster=2)
+  !! DEGENERATE         : ada 1 cluster berukuran 1
+
+  Partisi yang SAMA PERSIS, dinilai dengan 4 cara:
+    silhouette_score(D_dtw , lab, 'precomputed')  =    0.2942   <- sil_own DTW
+    silhouette_score(D_euc , lab, 'precomputed')  =    0.3282   <- sil_own Euclidean
+    silhouette_score(D_pear, lab, 'precomputed')  =    0.5128   <- sil_own Pearson
+    silhouette_score(X     , lab, 'euclidean'  )  =    0.3282   <- YARDSTICK BERSAMA
+
+  rentang 3 sil_own      : 0.2942 .. 0.5128   (selisih = 0.2185)
+  |sil_own_euc - sil_common| = 0.0000000000   -> IDENTIK (sanity check LULUS)
+
+------------------------------------------------------------------------------
+PARTISI: k-medoids DTW, K=3  (pembanding)
+  ukuran cluster        : [4, 16, 29]   (n_cluster=3)
+
+  Partisi yang SAMA PERSIS, dinilai dengan 4 cara:
+    silhouette_score(D_dtw , lab, 'precomputed')  =    0.0799   <- sil_own DTW
+    silhouette_score(D_euc , lab, 'precomputed')  =    0.0978   <- sil_own Euclidean
+    silhouette_score(D_pear, lab, 'precomputed')  =    0.1672   <- sil_own Pearson
+    silhouette_score(X     , lab, 'euclidean'  )  =    0.0978   <- YARDSTICK BERSAMA
+
+  rentang 3 sil_own      : 0.0799 .. 0.1672   (selisih = 0.0873)
+  |sil_own_euc - sil_common| = 0.0000000000   -> IDENTIK (sanity check LULUS)
+
+------------------------------------------------------------------------------
+TABEL RANGKUMAN BUKTI (b)
+------------------------------------------------------------------------------
+partisi                             sil_own   sil_own   sil_own  sil_common
+                                    (D_dtw)   (D_euc)  (D_pear) (X, euclid)
+DTW average K=2                      0.3041    0.2904    0.4566      0.2904
+Euclidean average K=2                0.2942    0.3282    0.5128      0.3282
+k-medoids DTW K=3                    0.0799    0.0978    0.1672      0.0978
+
+BACA TABEL INI SECARA HORIZONTAL:
+  Satu baris = SATU partisi yang tidak berubah. Tiga kolom pertama toh berbeda
+  jauh. Kalau angka-angka itu benar mengukur 'kualitas partisi', mereka harus
+  sama - partisinya kan sama. Mereka berbeda karena yang mereka ukur adalah
+  bentuk/skala matriks jaraknya, BUKAN kualitas pengelompokannya.
+  Konsekuensi: membandingkan sil_own DTW vs sil_own Euclidean untuk menyimpulkan
+  'DTW lebih baik' adalah kesimpulan yang TIDAK SAH.
+
+------------------------------------------------------------------------------
+CAVEAT JUJUR TENTANG YARDSTICK BERSAMA ITU SENDIRI
+------------------------------------------------------------------------------
+  silhouette_score(D_euc, lab, 'precomputed') == silhouette_score(X, lab, 'euclidean')
+  secara identik (dibuktikan numerik di atas, selisih ~0). Artinya: yardstick
+  bersama sil_common SECARA DEFINISI adalah sil_own milik Euclidean.
+  Jadi sil_common/dbi_common CONDONG ke metode Euclidean - metode itu dinilai
+  dengan penggaris buatannya sendiri. Ini harus diakui, bukan disembunyikan.
+  -> Karena itu ari_cat (validitas EKSTERNAL vs 7 kategori ekonomi) adalah
+     indeks yang paling netral di sini: ia tidak memihak metrik mana pun.
+
+==============================================================================
+VERDICT (a) - APAKAH DTW MENANG?
+==============================================================================
+
+init = first-k
+  sil_common   DTW mengalahkan Euclidean di 1/5 nilai K ; mengalahkan Pearson di 0/5 nilai K
+  dbi_common   DTW mengalahkan Euclidean di 2/5 nilai K ; mengalahkan Pearson di 1/5 nilai K
+  ari_cat      DTW mengalahkan Euclidean di 3/5 nilai K ; mengalahkan Pearson di 3/5 nilai K
+
+init = det++
+  sil_common   DTW mengalahkan Euclidean di 0/5 nilai K ; mengalahkan Pearson di 0/5 nilai K
+  dbi_common   DTW mengalahkan Euclidean di 5/5 nilai K ; mengalahkan Pearson di 5/5 nilai K
+  ari_cat      DTW mengalahkan Euclidean di 0/5 nilai K ; mengalahkan Pearson di 0/5 nilai K
+
+ARI tertinggi keseluruhan : 0.1540  (dtw, K=6, init=first-k)
+ARI DTW terbaik           : 0.1540
+ARI Euclidean terbaik     : 0.1219
+ARI Pearson terbaik       : 0.0910
+(ARI = 0 berarti partisi tidak lebih informatif dari tebakan acak terhadap kategori)
+
+CATATAN METODOLOGIS / CAVEAT
+------------------------------------------------------------------------------
+  1. ward/centroid/median linkage TIDAK dipakai di eksperimen ini. k-medoids
+     bekerja langsung pada matriks jarak dan sah untuk metrik non-Euclidean,
+     jadi keberatan teoretis 'ward pada matriks precomputed non-Euclidean itu
+     tidak sah' TIDAK berlaku di sini. Di bagian (b) dipakai AVERAGE linkage,
+     yang juga sah untuk matriks jarak sembarang.
+  2. Sepenuhnya deterministik: tidak ada RNG. Init medoid = k indeks pertama
+     (dan sebagai uji ketahanan, k-medoids++ deterministik/maximin). Keduanya
+     dilaporkan apa adanya.
+  3. Init IDENTIK untuk ketiga metrik -> tidak ada metrik yang di-tuning.
+  4. D_pear = 1 - corr bukan metrik sejati (tidak memenuhi pertidaksamaan
+     segitiga); nilai negatif kecil di-clip ke 0 agar silhouette precomputed
+     mau menerimanya. Dilaporkan sebagai baseline apa adanya.
+  5. sil_common bias ke Euclidean (lihat caveat di bagian b). ari_cat netral.
+

@@ -1,0 +1,201 @@
+window,coin_id,symbol,category,role,pair,coverage
+2021-22,bitcoin,BTC,Large-Cap,paper,BTCUSDT,1.0
+2021-22,ethereum,ETH,Large-Cap,paper,ETHUSDT,1.0
+2021-22,solana,SOL,Large-Cap,paper,SOLUSDT,1.0
+2021-22,binancecoin,BNB,Large-Cap,paper,BNBUSDT,1.0
+2021-22,ripple,XRP,Large-Cap,paper,XRPUSDT,1.0
+2021-22,cardano,ADA,Large-Cap,paper,ADAUSDT,1.0
+2021-22,avalanche-2,AVAX,Large-Cap,paper,AVAXUSDT,1.0
+2021-22,polkadot,DOT,Large-Cap,paper,DOTUSDT,1.0
+2021-22,tron,TRX,Large-Cap,paper,TRXUSDT,1.0
+2021-22,uniswap,UNI,DeFi,paper,UNIUSDT,1.0
+2021-22,aave,AAVE,DeFi,paper,AAVEUSDT,1.0
+2021-22,curve-dao-token,CRV,DeFi,paper,CRVUSDT,1.0
+2021-22,maker,MKR,DeFi,paper,MKRUSDT,1.0
+2021-22,compound-governance-token,COMP,DeFi,paper,COMPUSDT,1.0
+2021-22,pancakeswap-token,CAKE,DeFi,paper,CAKEUSDT,1.0
+2021-22,havven,SNX,DeFi,paper,SNXUSDT,1.0
+2021-22,sushi,SUSHI,DeFi,paper,SUSHIUSDT,1.0
+2021-22,1inch,1INCH,DeFi,paper,1INCHUSDT,1.0
+2021-22,chainlink,LINK,Infrastructure/L1-L2,paper,LINKUSDT,1.0
+2021-22,the-graph,GRT,Infrastructure/L1-L2,paper,GRTUSDT,1.0
+2021-22,near,NEAR,Infrastructure/L1-L2,paper,NEARUSDT,1.0
+2021-22,cosmos,ATOM,Infrastructure/L1-L2,paper,ATOMUSDT,1.0
+2021-22,algorand,ALGO,Infrastructure/L1-L2,paper,ALGOUSDT,1.0
+2021-22,usd-coin,USDC,Stablecoin,paper,USDCUSDT,1.0
+2021-22,true-usd,TUSD,Stablecoin,paper,TUSDUSDT,1.0
+2021-22,dogecoin,DOGE,Meme,paper,DOGEUSDT,1.0
+2021-22,shiba-inu,SHIB,Meme,paper,SHIBUSDT,1.0
+2021-22,axie-infinity,AXS,Exchange/GameFi,paper,AXSUSDT,1.0
+2021-22,zcash,ZEC,Privacy/Pay/Storage,paper,ZECUSDT,1.0
+2021-22,litecoin,LTC,Privacy/Pay/Storage,paper,LTCUSDT,1.0
+2021-22,bitcoin-cash,BCH,Privacy/Pay/Storage,paper,BCHUSDT,1.0
+2021-22,filecoin,FIL,Privacy/Pay/Storage,paper,FILUSDT,1.0
+2021-22,stellar,XLM,Large-Cap,substitute,XLMUSDT,1.0
+2021-22,just,JST,DeFi,substitute,JSTUSDT,1.0
+2021-22,hedera-hashgraph,HBAR,Infrastructure/L1-L2,substitute,HBARUSDT,1.0
+2021-22,internet-computer,ICP,Infrastructure/L1-L2,substitute,ICPUSDT,1.0
+2021-22,ethereum-classic,ETC,Infrastructure/L1-L2,substitute,ETCUSDT,1.0
+2021-22,decentraland,MANA,Exchange/GameFi,substitute,MANAUSDT,1.0
+2021-22,the-sandbox,SAND,Exchange/GameFi,substitute,SANDUSDT,1.0
+2021-22,superfarm,SUPER,Exchange/GameFi,substitute,SUPERUSDT,1.0
+2021-22,enjincoin,ENJ,Exchange/GameFi,substitute,ENJUSDT,1.0
+2021-22,dash,DASH,Privacy/Pay/Storage,substitute,DASHUSDT,1.0
+2021-22,injective-protocol,INJ,DeFi,substitute (fallback),INJUSDT,1.0
+2021-22,blockstack,STX,Infrastructure/L1-L2,substitute (fallback),STXUSDT,1.0
+2021-22,vechain,VET,Infrastructure/L1-L2,substitute (fallback),VETUSDT,1.0
+2021-22,sun-token,SUN,DeFi,substitute (fallback),SUNUSDT,1.0
+2021-22,tezos,XTZ,Infrastructure/L1-L2,substitute (fallback),XTZUSDT,1.0
+2021-22,thorchain,RUNE,DeFi,substitute (fallback),RUNEUSDT,1.0
+2021-22,arweave,AR,Privacy/Pay/Storage,substitute (fallback),ARUSDT,1.0
+2021-22,iota,IOTA,DeFi,substitute (fallback),IOTAUSDT,1.0
+2022-23,bitcoin,BTC,Large-Cap,paper,BTCUSDT,1.0
+2022-23,ethereum,ETH,Large-Cap,paper,ETHUSDT,1.0
+2022-23,solana,SOL,Large-Cap,paper,SOLUSDT,1.0
+2022-23,binancecoin,BNB,Large-Cap,paper,BNBUSDT,1.0
+2022-23,ripple,XRP,Large-Cap,paper,XRPUSDT,1.0
+2022-23,cardano,ADA,Large-Cap,paper,ADAUSDT,1.0
+2022-23,avalanche-2,AVAX,Large-Cap,paper,AVAXUSDT,1.0
+2022-23,polkadot,DOT,Large-Cap,paper,DOTUSDT,1.0
+2022-23,tron,TRX,Large-Cap,paper,TRXUSDT,1.0
+2022-23,uniswap,UNI,DeFi,paper,UNIUSDT,1.0
+2022-23,aave,AAVE,DeFi,paper,AAVEUSDT,1.0
+2022-23,curve-dao-token,CRV,DeFi,paper,CRVUSDT,1.0
+2022-23,maker,MKR,DeFi,paper,MKRUSDT,1.0
+2022-23,compound-governance-token,COMP,DeFi,paper,COMPUSDT,1.0
+2022-23,lido-dao,LDO,DeFi,paper,LDOUSDT,1.0
+2022-23,pancakeswap-token,CAKE,DeFi,paper,CAKEUSDT,1.0
+2022-23,havven,SNX,DeFi,paper,SNXUSDT,1.0
+2022-23,sushi,SUSHI,DeFi,paper,SUSHIUSDT,1.0
+2022-23,1inch,1INCH,DeFi,paper,1INCHUSDT,1.0
+2022-23,chainlink,LINK,Infrastructure/L1-L2,paper,LINKUSDT,1.0
+2022-23,the-graph,GRT,Infrastructure/L1-L2,paper,GRTUSDT,1.0
+2022-23,optimism,OP,Infrastructure/L1-L2,paper,OPUSDT,1.0
+2022-23,near,NEAR,Infrastructure/L1-L2,paper,NEARUSDT,1.0
+2022-23,cosmos,ATOM,Infrastructure/L1-L2,paper,ATOMUSDT,1.0
+2022-23,algorand,ALGO,Infrastructure/L1-L2,paper,ALGOUSDT,1.0
+2022-23,dogecoin,DOGE,Meme,paper,DOGEUSDT,1.0
+2022-23,shiba-inu,SHIB,Meme,paper,SHIBUSDT,1.0
+2022-23,gala,GALA,Exchange/GameFi,paper,GALAUSDT,1.0
+2022-23,axie-infinity,AXS,Exchange/GameFi,paper,AXSUSDT,1.0
+2022-23,immutable-x,IMX,Exchange/GameFi,paper,IMXUSDT,1.0
+2022-23,zcash,ZEC,Privacy/Pay/Storage,paper,ZECUSDT,1.0
+2022-23,litecoin,LTC,Privacy/Pay/Storage,paper,LTCUSDT,1.0
+2022-23,bitcoin-cash,BCH,Privacy/Pay/Storage,paper,BCHUSDT,1.0
+2022-23,filecoin,FIL,Privacy/Pay/Storage,paper,FILUSDT,1.0
+2022-23,stellar,XLM,Large-Cap,substitute,XLMUSDT,1.0
+2022-23,hedera-hashgraph,HBAR,Infrastructure/L1-L2,substitute,HBARUSDT,1.0
+2022-23,quant-network,QNT,Infrastructure/L1-L2,substitute,QNTUSDT,1.0
+2022-23,nexo,NEXO,Exchange/GameFi,substitute,NEXOUSDT,1.0
+2022-23,decentraland,MANA,Exchange/GameFi,substitute,MANAUSDT,1.0
+2022-23,the-sandbox,SAND,Exchange/GameFi,substitute,SANDUSDT,1.0
+2022-23,dash,DASH,Privacy/Pay/Storage,substitute,DASHUSDT,1.0
+2022-23,internet-computer,ICP,Infrastructure/L1-L2,substitute (fallback),ICPUSDT,1.0
+2022-23,ethereum-classic,ETC,Infrastructure/L1-L2,substitute (fallback),ETCUSDT,1.0
+2022-23,just,JST,DeFi,substitute (fallback),JSTUSDT,1.0
+2022-23,injective-protocol,INJ,DeFi,substitute (fallback),INJUSDT,1.0
+2022-23,blockstack,STX,Infrastructure/L1-L2,substitute (fallback),STXUSDT,1.0
+2022-23,vechain,VET,Infrastructure/L1-L2,substitute (fallback),VETUSDT,1.0
+2022-23,raydium,RAY,DeFi,substitute (fallback),RAYUSDT,1.0
+2022-23,sun-token,SUN,DeFi,substitute (fallback),SUNUSDT,1.0
+2022-23,tezos,XTZ,Infrastructure/L1-L2,substitute (fallback),XTZUSDT,1.0
+2023-24,bitcoin,BTC,Large-Cap,paper,BTCUSDT,1.0
+2023-24,ethereum,ETH,Large-Cap,paper,ETHUSDT,1.0
+2023-24,solana,SOL,Large-Cap,paper,SOLUSDT,1.0
+2023-24,binancecoin,BNB,Large-Cap,paper,BNBUSDT,1.0
+2023-24,ripple,XRP,Large-Cap,paper,XRPUSDT,1.0
+2023-24,cardano,ADA,Large-Cap,paper,ADAUSDT,1.0
+2023-24,avalanche-2,AVAX,Large-Cap,paper,AVAXUSDT,1.0
+2023-24,polkadot,DOT,Large-Cap,paper,DOTUSDT,1.0
+2023-24,tron,TRX,Large-Cap,paper,TRXUSDT,1.0
+2023-24,uniswap,UNI,DeFi,paper,UNIUSDT,1.0
+2023-24,aave,AAVE,DeFi,paper,AAVEUSDT,1.0
+2023-24,curve-dao-token,CRV,DeFi,paper,CRVUSDT,1.0
+2023-24,maker,MKR,DeFi,paper,MKRUSDT,1.0
+2023-24,compound-governance-token,COMP,DeFi,paper,COMPUSDT,1.0
+2023-24,lido-dao,LDO,DeFi,paper,LDOUSDT,1.0
+2023-24,pancakeswap-token,CAKE,DeFi,paper,CAKEUSDT,1.0
+2023-24,havven,SNX,DeFi,paper,SNXUSDT,1.0
+2023-24,sushi,SUSHI,DeFi,paper,SUSHIUSDT,1.0
+2023-24,1inch,1INCH,DeFi,paper,1INCHUSDT,1.0
+2023-24,chainlink,LINK,Infrastructure/L1-L2,paper,LINKUSDT,1.0
+2023-24,the-graph,GRT,Infrastructure/L1-L2,paper,GRTUSDT,1.0
+2023-24,arbitrum,ARB,Infrastructure/L1-L2,paper,ARBUSDT,1.0
+2023-24,optimism,OP,Infrastructure/L1-L2,paper,OPUSDT,1.0
+2023-24,near,NEAR,Infrastructure/L1-L2,paper,NEARUSDT,1.0
+2023-24,cosmos,ATOM,Infrastructure/L1-L2,paper,ATOMUSDT,1.0
+2023-24,algorand,ALGO,Infrastructure/L1-L2,paper,ALGOUSDT,1.0
+2023-24,usd-coin,USDC,Stablecoin,paper,USDCUSDT,1.0
+2023-24,true-usd,TUSD,Stablecoin,paper,TUSDUSDT,1.0
+2023-24,dogecoin,DOGE,Meme,paper,DOGEUSDT,1.0
+2023-24,shiba-inu,SHIB,Meme,paper,SHIBUSDT,1.0
+2023-24,pepe,PEPE,Meme,paper,PEPEUSDT,1.0
+2023-24,floki,FLOKI,Meme,paper,FLOKIUSDT,1.0
+2023-24,gala,GALA,Exchange/GameFi,paper,GALAUSDT,1.0
+2023-24,axie-infinity,AXS,Exchange/GameFi,paper,AXSUSDT,1.0
+2023-24,immutable-x,IMX,Exchange/GameFi,paper,IMXUSDT,1.0
+2023-24,zcash,ZEC,Privacy/Pay/Storage,paper,ZECUSDT,1.0
+2023-24,litecoin,LTC,Privacy/Pay/Storage,paper,LTCUSDT,1.0
+2023-24,bitcoin-cash,BCH,Privacy/Pay/Storage,paper,BCHUSDT,1.0
+2023-24,filecoin,FIL,Privacy/Pay/Storage,paper,FILUSDT,1.0
+2023-24,stellar,XLM,Large-Cap,substitute,XLMUSDT,1.0
+2023-24,sui,SUI,Infrastructure/L1-L2,substitute,SUIUSDT,1.0
+2023-24,nexo,NEXO,Exchange/GameFi,substitute,NEXOUSDT,1.0
+2023-24,decentraland,MANA,Exchange/GameFi,substitute,MANAUSDT,1.0
+2023-24,the-sandbox,SAND,Exchange/GameFi,substitute,SANDUSDT,1.0
+2023-24,dash,DASH,Privacy/Pay/Storage,substitute,DASHUSDT,1.0
+2023-24,hedera-hashgraph,HBAR,Infrastructure/L1-L2,substitute (fallback),HBARUSDT,1.0
+2023-24,quant-network,QNT,Infrastructure/L1-L2,substitute (fallback),QNTUSDT,1.0
+2023-24,internet-computer,ICP,Infrastructure/L1-L2,substitute (fallback),ICPUSDT,1.0
+2023-24,ethereum-classic,ETC,Infrastructure/L1-L2,substitute (fallback),ETCUSDT,1.0
+2023-24,just,JST,DeFi,substitute (fallback),JSTUSDT,1.0
+2024-25,bitcoin,BTC,Large-Cap,paper,BTCUSDT,1.0
+2024-25,ethereum,ETH,Large-Cap,paper,ETHUSDT,1.0
+2024-25,solana,SOL,Large-Cap,paper,SOLUSDT,1.0
+2024-25,binancecoin,BNB,Large-Cap,paper,BNBUSDT,1.0
+2024-25,ripple,XRP,Large-Cap,paper,XRPUSDT,1.0
+2024-25,cardano,ADA,Large-Cap,paper,ADAUSDT,1.0
+2024-25,avalanche-2,AVAX,Large-Cap,paper,AVAXUSDT,1.0
+2024-25,polkadot,DOT,Large-Cap,paper,DOTUSDT,1.0
+2024-25,tron,TRX,Large-Cap,paper,TRXUSDT,1.0
+2024-25,uniswap,UNI,DeFi,paper,UNIUSDT,1.0
+2024-25,aave,AAVE,DeFi,paper,AAVEUSDT,1.0
+2024-25,curve-dao-token,CRV,DeFi,paper,CRVUSDT,1.0
+2024-25,maker,MKR,DeFi,paper,MKRUSDT,1.0
+2024-25,compound-governance-token,COMP,DeFi,paper,COMPUSDT,1.0
+2024-25,lido-dao,LDO,DeFi,paper,LDOUSDT,1.0
+2024-25,pancakeswap-token,CAKE,DeFi,paper,CAKEUSDT,1.0
+2024-25,havven,SNX,DeFi,paper,SNXUSDT,1.0
+2024-25,sushi,SUSHI,DeFi,paper,SUSHIUSDT,1.0
+2024-25,1inch,1INCH,DeFi,paper,1INCHUSDT,1.0
+2024-25,chainlink,LINK,Infrastructure/L1-L2,paper,LINKUSDT,1.0
+2024-25,the-graph,GRT,Infrastructure/L1-L2,paper,GRTUSDT,1.0
+2024-25,arbitrum,ARB,Infrastructure/L1-L2,paper,ARBUSDT,1.0
+2024-25,optimism,OP,Infrastructure/L1-L2,paper,OPUSDT,1.0
+2024-25,near,NEAR,Infrastructure/L1-L2,paper,NEARUSDT,1.0
+2024-25,cosmos,ATOM,Infrastructure/L1-L2,paper,ATOMUSDT,1.0
+2024-25,algorand,ALGO,Infrastructure/L1-L2,paper,ALGOUSDT,1.0
+2024-25,usd-coin,USDC,Stablecoin,paper,USDCUSDT,1.0
+2024-25,true-usd,TUSD,Stablecoin,paper,TUSDUSDT,1.0
+2024-25,dogecoin,DOGE,Meme,paper,DOGEUSDT,1.0
+2024-25,shiba-inu,SHIB,Meme,paper,SHIBUSDT,1.0
+2024-25,pepe,PEPE,Meme,paper,PEPEUSDT,1.0
+2024-25,bonk,BONK,Meme,paper,BONKUSDT,1.0
+2024-25,dogwifcoin,WIF,Meme,paper,WIFUSDT,1.0
+2024-25,floki,FLOKI,Meme,paper,FLOKIUSDT,1.0
+2024-25,gala,GALA,Exchange/GameFi,paper,GALAUSDT,1.0
+2024-25,axie-infinity,AXS,Exchange/GameFi,paper,AXSUSDT,1.0
+2024-25,immutable-x,IMX,Exchange/GameFi,paper,IMXUSDT,1.0
+2024-25,zcash,ZEC,Privacy/Pay/Storage,paper,ZECUSDT,1.0
+2024-25,litecoin,LTC,Privacy/Pay/Storage,paper,LTCUSDT,1.0
+2024-25,bitcoin-cash,BCH,Privacy/Pay/Storage,paper,BCHUSDT,1.0
+2024-25,filecoin,FIL,Privacy/Pay/Storage,paper,FILUSDT,1.0
+2024-25,stellar,XLM,Large-Cap,substitute,XLMUSDT,1.0
+2024-25,sui,SUI,Infrastructure/L1-L2,substitute,SUIUSDT,1.0
+2024-25,first-digital-usd,FDUSD,Stablecoin,substitute,FDUSDUSDT,1.0
+2024-25,nexo,NEXO,Exchange/GameFi,substitute,NEXOUSDT,1.0
+2024-25,decentraland,MANA,Exchange/GameFi,substitute,MANAUSDT,1.0
+2024-25,the-sandbox,SAND,Exchange/GameFi,substitute,SANDUSDT,1.0
+2024-25,dash,DASH,Privacy/Pay/Storage,substitute,DASHUSDT,1.0
+2024-25,hedera-hashgraph,HBAR,Infrastructure/L1-L2,substitute (fallback),HBARUSDT,1.0
+2024-25,quant-network,QNT,Infrastructure/L1-L2,substitute (fallback),QNTUSDT,1.0

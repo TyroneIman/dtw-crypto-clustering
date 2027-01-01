@@ -1,0 +1,97 @@
+MEKANISME DAN VALIDITAS KATEGORI
+==============================================================================================================
+MAIN (50 coins) | T = 364
+  [A] MAIN (50 coins)        semua pasangan           n=1225 | puncak |korelasi silang| di lag 0:  86.7% | median r(lag 0) 0.592 | median maks |r| lag 1-7 0.118 | pasangan dgn lag lain > lag 0: 13.3%
+  [A] MAIN (50 coins)        pasangan non-stablecoin  n= 990 | puncak |korelasi silang| di lag 0: 100.0% | median r(lag 0) 0.654 | median maks |r| lag 1-7 0.121 | pasangan dgn lag lain > lag 0: 0.0%
+  [B] MAIN (50 coins)        pita 10% (36 hari) | pasangan non-stablecoin n=990: median rata-rata pergeseran 2.5 hari, median pergeseran maks 14 hari (P90 31), median porsi langkah di luar diagonal 56%; semua pasangan: median rata-rata pergeseran 3.6 hari
+  [B] MAIN (50 coins)        pita  2% ( 7 hari) | pasangan non-stablecoin n=990: median rata-rata pergeseran 1.2 hari, median pergeseran maks 7 hari (P90 7), median porsi langkah di luar diagonal 49%; semua pasangan: median rata-rata pergeseran 1.4 hari
+  [C] MAIN (50 coins)        50/semua koin    r di dalam kategori 0.621 vs antar kategori 0.497 | selisih +0.124 | permutasi p 0.0001
+  [C] MAIN (50 coins)        tanpa stablecoin r di dalam kategori 0.657 vs antar kategori 0.609 | selisih +0.048 | permutasi p 0.0005
+      DeFi                   n=10  r di dalam 0.627 | r dengan koin lain (non-stablecoin) 0.613
+      Exchange/GameFi        n= 6  r di dalam 0.417 | r dengan koin lain (non-stablecoin) 0.521
+      Infrastructure/L1-L2   n= 8  r di dalam 0.755 | r dengan koin lain (non-stablecoin) 0.660
+      Large-Cap              n=10  r di dalam 0.684 | r dengan koin lain (non-stablecoin) 0.630
+      Meme                   n= 6  r di dalam 0.872 | r dengan koin lain (non-stablecoin) 0.685
+      Privacy/Pay/Storage    n= 5  r di dalam 0.432 | r dengan koin lain (non-stablecoin) 0.504
+      Stablecoin             n= 5  r di dalam 0.063 | r dengan koin lain (non-stablecoin) 0.083
+  [C] MAIN (50 coins)        PC1 menjelaskan 58.5% varians (semua koin; PC2 3.6%)
+  [C] MAIN (50 coins)        PC1 menjelaskan 64.8% varians (tanpa stablecoin; PC2 3.3%)
+==============================================================================================================
+ROBUSTNESS (49 coins) | T = 364
+  [A] ROBUSTNESS (49 coins)  semua pasangan           n=1176 | puncak |korelasi silang| di lag 0:  86.1% | median r(lag 0) 0.598 | median maks |r| lag 1-7 0.126 | pasangan dgn lag lain > lag 0: 13.9%
+  [A] ROBUSTNESS (49 coins)  pasangan non-stablecoin  n= 946 | puncak |korelasi silang| di lag 0: 100.0% | median r(lag 0) 0.655 | median maks |r| lag 1-7 0.129 | pasangan dgn lag lain > lag 0: 0.0%
+  [B] ROBUSTNESS (49 coins)  pita 10% (36 hari) | pasangan non-stablecoin n=946: median rata-rata pergeseran 2.3 hari, median pergeseran maks 14 hari (P90 31), median porsi langkah di luar diagonal 54%; semua pasangan: median rata-rata pergeseran 3.6 hari
+  [B] ROBUSTNESS (49 coins)  pita  2% ( 7 hari) | pasangan non-stablecoin n=946: median rata-rata pergeseran 1.1 hari, median pergeseran maks 7 hari (P90 7), median porsi langkah di luar diagonal 47%; semua pasangan: median rata-rata pergeseran 1.4 hari
+  [C] ROBUSTNESS (49 coins)  50/semua koin    r di dalam kategori 0.624 vs antar kategori 0.498 | selisih +0.125 | permutasi p 0.0001
+  [C] ROBUSTNESS (49 coins)  tanpa stablecoin r di dalam kategori 0.661 vs antar kategori 0.613 | selisih +0.048 | permutasi p 0.0013
+      DeFi                   n=10  r di dalam 0.641 | r dengan koin lain (non-stablecoin) 0.621
+      Exchange/GameFi        n= 6  r di dalam 0.419 | r dengan koin lain (non-stablecoin) 0.527
+      Infrastructure/L1-L2   n= 7  r di dalam 0.782 | r dengan koin lain (non-stablecoin) 0.673
+      Large-Cap              n=10  r di dalam 0.691 | r dengan koin lain (non-stablecoin) 0.636
+      Meme                   n= 6  r di dalam 0.859 | r dengan koin lain (non-stablecoin) 0.680
+      Privacy/Pay/Storage    n= 5  r di dalam 0.427 | r dengan koin lain (non-stablecoin) 0.503
+      Stablecoin             n= 5  r di dalam 0.063 | r dengan koin lain (non-stablecoin) 0.083
+  [C] ROBUSTNESS (49 coins)  PC1 menjelaskan 58.8% varians (semua koin; PC2 3.6%)
+  [C] ROBUSTNESS (49 coins)  PC1 menjelaskan 65.3% varians (tanpa stablecoin; PC2 3.3%)
+==============================================================================================================
+2021-22 (Binance) | 50 koin, T = 364
+  [A] 2021-22 (Binance)      semua pasangan           n=1225 | puncak |korelasi silang| di lag 0:  99.2% | median r(lag 0) 0.615 | median maks |r| lag 1-7 0.103 | pasangan dgn lag lain > lag 0: 0.8%
+  [A] 2021-22 (Binance)      pasangan non-stablecoin  n=1128 | puncak |korelasi silang| di lag 0: 100.0% | median r(lag 0) 0.627 | median maks |r| lag 1-7 0.100 | pasangan dgn lag lain > lag 0: 0.0%
+  [C] 2021-22 (Binance)      50/semua koin    r di dalam kategori 0.652 vs antar kategori 0.531 | selisih +0.120 | permutasi p 0.0005
+  [C] 2021-22 (Binance)      tanpa stablecoin r di dalam kategori 0.651 vs antar kategori 0.611 | selisih +0.040 | permutasi p 0.0005
+      DeFi                   n=14  r di dalam 0.631 | r dengan koin lain (non-stablecoin) 0.614
+      Exchange/GameFi        n= 5  r di dalam 0.672 | r dengan koin lain (non-stablecoin) 0.554
+      Infrastructure/L1-L2   n=11  r di dalam 0.636 | r dengan koin lain (non-stablecoin) 0.619
+      Large-Cap              n=10  r di dalam 0.701 | r dengan koin lain (non-stablecoin) 0.644
+      Meme                   n= 2  r di dalam 0.530 | r dengan koin lain (non-stablecoin) 0.521
+      Privacy/Pay/Storage    n= 6  r di dalam 0.665 | r dengan koin lain (non-stablecoin) 0.624
+      Stablecoin             n= 2  r di dalam 0.904 | r dengan koin lain (non-stablecoin) -0.224
+  [C] 2021-22 (Binance)      PC1 menjelaskan 61.1% varians (semua koin; PC2 4.1%)
+  [C] 2021-22 (Binance)      PC1 menjelaskan 63.3% varians (tanpa stablecoin; PC2 3.0%)
+==============================================================================================================
+2022-23 (Binance) | 50 koin, T = 364
+  [A] 2022-23 (Binance)      semua pasangan           n=1225 | puncak |korelasi silang| di lag 0: 100.0% | median r(lag 0) 0.632 | median maks |r| lag 1-7 0.104 | pasangan dgn lag lain > lag 0: 0.0%
+  [A] 2022-23 (Binance)      pasangan non-stablecoin  n=1225 | puncak |korelasi silang| di lag 0: 100.0% | median r(lag 0) 0.632 | median maks |r| lag 1-7 0.104 | pasangan dgn lag lain > lag 0: 0.0%
+  [C] 2022-23 (Binance)      50/semua koin    r di dalam kategori 0.638 vs antar kategori 0.621 | selisih +0.017 | permutasi p 0.0385
+  [C] 2022-23 (Binance)      tanpa stablecoin r di dalam kategori 0.638 vs antar kategori 0.621 | selisih +0.017 | permutasi p 0.0390
+      DeFi                   n=14  r di dalam 0.578 | r dengan koin lain (non-stablecoin) 0.601
+      Exchange/GameFi        n= 6  r di dalam 0.679 | r dengan koin lain (non-stablecoin) 0.632
+      Infrastructure/L1-L2   n=13  r di dalam 0.664 | r dengan koin lain (non-stablecoin) 0.634
+      Large-Cap              n=10  r di dalam 0.695 | r dengan koin lain (non-stablecoin) 0.638
+      Meme                   n= 2  r di dalam 0.767 | r dengan koin lain (non-stablecoin) 0.571
+      Privacy/Pay/Storage    n= 5  r di dalam 0.667 | r dengan koin lain (non-stablecoin) 0.617
+  [C] 2022-23 (Binance)      PC1 menjelaskan 63.9% varians (semua koin; PC2 2.4%)
+  [C] 2022-23 (Binance)      PC1 menjelaskan 63.9% varians (tanpa stablecoin; PC2 2.4%)
+==============================================================================================================
+2023-24 (Binance) | 50 koin, T = 365
+  [A] 2023-24 (Binance)      semua pasangan           n=1225 | puncak |korelasi silang| di lag 0:  94.6% | median r(lag 0) 0.524 | median maks |r| lag 1-7 0.109 | pasangan dgn lag lain > lag 0: 5.4%
+  [A] 2023-24 (Binance)      pasangan non-stablecoin  n=1128 | puncak |korelasi silang| di lag 0: 100.0% | median r(lag 0) 0.538 | median maks |r| lag 1-7 0.108 | pasangan dgn lag lain > lag 0: 0.0%
+  [C] 2023-24 (Binance)      50/semua koin    r di dalam kategori 0.560 vs antar kategori 0.486 | selisih +0.074 | permutasi p 0.0005
+  [C] 2023-24 (Binance)      tanpa stablecoin r di dalam kategori 0.564 vs antar kategori 0.537 | selisih +0.026 | permutasi p 0.0030
+      DeFi                   n=11  r di dalam 0.532 | r dengan koin lain (non-stablecoin) 0.524
+      Exchange/GameFi        n= 6  r di dalam 0.674 | r dengan koin lain (non-stablecoin) 0.578
+      Infrastructure/L1-L2   n=12  r di dalam 0.523 | r dengan koin lain (non-stablecoin) 0.527
+      Large-Cap              n=10  r di dalam 0.588 | r dengan koin lain (non-stablecoin) 0.545
+      Meme                   n= 4  r di dalam 0.676 | r dengan koin lain (non-stablecoin) 0.499
+      Privacy/Pay/Storage    n= 5  r di dalam 0.658 | r dengan koin lain (non-stablecoin) 0.554
+      Stablecoin             n= 2  r di dalam -0.046 | r dengan koin lain (non-stablecoin) -0.013
+  [C] 2023-24 (Binance)      PC1 menjelaskan 53.8% varians (semua koin; PC2 3.3%)
+  [C] 2023-24 (Binance)      PC1 menjelaskan 56.0% varians (tanpa stablecoin; PC2 3.5%)
+==============================================================================================================
+2024-25 (Binance) | 50 koin, T = 364
+  [A] 2024-25 (Binance)      semua pasangan           n=1225 | puncak |korelasi silang| di lag 0:  95.6% | median r(lag 0) 0.642 | median maks |r| lag 1-7 0.103 | pasangan dgn lag lain > lag 0: 4.4%
+  [A] 2024-25 (Binance)      pasangan non-stablecoin  n=1081 | puncak |korelasi silang| di lag 0:  99.5% | median r(lag 0) 0.659 | median maks |r| lag 1-7 0.100 | pasangan dgn lag lain > lag 0: 0.5%
+  [C] 2024-25 (Binance)      50/semua koin    r di dalam kategori 0.667 vs antar kategori 0.550 | selisih +0.117 | permutasi p 0.0005
+  [C] 2024-25 (Binance)      tanpa stablecoin r di dalam kategori 0.678 vs antar kategori 0.637 | selisih +0.040 | permutasi p 0.0005
+      DeFi                   n=10  r di dalam 0.690 | r dengan koin lain (non-stablecoin) 0.636
+      Exchange/GameFi        n= 6  r di dalam 0.788 | r dengan koin lain (non-stablecoin) 0.683
+      Infrastructure/L1-L2   n=10  r di dalam 0.715 | r dengan koin lain (non-stablecoin) 0.662
+      Large-Cap              n=10  r di dalam 0.569 | r dengan koin lain (non-stablecoin) 0.604
+      Meme                   n= 6  r di dalam 0.758 | r dengan koin lain (non-stablecoin) 0.611
+      Privacy/Pay/Storage    n= 5  r di dalam 0.662 | r dengan koin lain (non-stablecoin) 0.633
+      Stablecoin             n= 3  r di dalam 0.022 | r dengan koin lain (non-stablecoin) -0.012
+  [C] 2024-25 (Binance)      PC1 menjelaskan 62.7% varians (semua koin; PC2 3.8%)
+  [C] 2024-25 (Binance)      PC1 menjelaskan 66.2% varians (tanpa stablecoin; PC2 4.0%)
+==============================================================================================================
+[D] Python 3.11.9 | NumPy 1.26.4 | pandas 2.2.3 | SciPy 1.16.0 | scikit-learn 1.6.1 | tslearn 0.8.1 | Numba 0.65.1
+exit r5 0
